@@ -291,14 +291,14 @@ export abstract class BasePropertyPortalConnector implements PropertyPortalConne
       errors.push(`${this.name} connection status is "${this.status}". Distribution requires an active, connected state.`);
     }
 
-    const isValid = errors.length === 0;
+    const valid = errors.length === 0;
 
     return {
-      isValid,
-      missingFields,
+      valid,
       errors,
       warnings,
-      checkedAt: new Date().toISOString()
+      portalId: this.id,
+      portalName: this.name
     };
   }
 

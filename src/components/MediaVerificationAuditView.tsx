@@ -48,6 +48,7 @@ export const MediaVerificationAuditView: React.FC<MediaVerificationAuditViewProp
   const [auditReport, setAuditReport] = useState<MediaVerificationAuditReport | null>(null);
   const [loadingAudit, setLoadingAudit] = useState(false);
   const [runningAudit, setRunningAudit] = useState(false);
+  const [syncingPending, setSyncingPending] = useState(false);
   const [searchQuery, setSearchQuery] = useState('');
   const [statusFilter, setStatusFilter] = useState<'ALL' | 'VERIFIED' | 'REJECTED_PHOTOS' | 'PENDING'>('ALL');
   
@@ -102,9 +103,50 @@ export const MediaVerificationAuditView: React.FC<MediaVerificationAuditViewProp
     }
   };
 
+  const handleSyncPendingPhotos = async () => {
+    try {
+      setSyncingPending(true);
+      showToast('Syncing remaining property photos from Pelser source pages...', 'info');
+      const res = await fetch('/api/media/sync-pending', {
+        method: 'POST',
+        headers: { 'Content-Type': 'application/json' },
+        body: JSON.stringify({ user: 'ELVINCHI ADMIN' })
+      });
+      if (res.ok) {
+        const data = await res.json();
+        await fetchAuditReport();
+        onRefreshProperties();
+        if (data.syncedProperties > 0) {
+          showToast(
+            `Synced ${data.totalPhotosAdded} photos across ${data.syncedProperties} listings.`,
+            'success'
+          );
+        } else if (data.rateLimitedCount > 0) {
+          showToast(
+            `Source temporarily rate-limited (${data.rateLimitedCount} deferred). Retry shortly.`,
+            'info'
+          );
+        } else {
+          showToast('No additional active source galleries found to sync.', 'info');
+        }
+      } else {
+        showToast('Failed to sync pending property photos.', 'danger');
+      }
+    } catch (e) {
+      console.error('Error syncing pending photos:', e);
+      showToast('Network error syncing pending photos.', 'danger');
+    } finally {
+      setSyncingPending(false);
+    }
+  };
+
   const handleVerifySingleProperty = async (propId: string) => {
     try {
-      const res = await fetch(`/api/media/verify/${propId}`, { method: 'POST' });
+      const res = await fetch(`/api/media/verify/${propId}`, {
+        method: 'POST',
+        headers: { 'Content-Type': 'application/json' },
+        body: JSON.stringify({ forceRefetch: true })
+      });
       if (res.ok) {
         fetchAuditReport();
         onRefreshProperties();
@@ -304,10 +346,24 @@ export const MediaVerificationAuditView: React.FC<MediaVerificationAuditViewProp
             </p>
           </div>
 
-          <div className="flex items-center space-x-3">
+          <div className="flex items-center flex-wrap gap-2.5">
+            {pendingProps.length > 0 && (
+              <button
+                onClick={handleSyncPendingPhotos}
+                disabled={syncingPending || runningAudit}
+                className="flex items-center space-x-2 bg-amber-500/20 hover:bg-amber-500/30 border border-amber-500/40 text-amber-300 text-xs font-bold px-4 py-2.5 rounded-xl shadow-sm transition-all disabled:opacity-50 cursor-pointer"
+              >
+                <RefreshCw className={`w-3.5 h-3.5 ${syncingPending ? 'animate-spin' : ''}`} />
+                <span>
+                  {syncingPending
+                    ? 'Syncing Remaining Photos...'
+                    : `Sync Remaining Photos (${pendingProps.length})`}
+                </span>
+              </button>
+            )}
             <button
               onClick={handleRunFullAudit}
-              disabled={runningAudit}
+              disabled={runningAudit || syncingPending}
               className="flex items-center space-x-2 bg-gradient-to-r from-emerald-600 to-teal-600 hover:from-emerald-500 hover:to-teal-500 text-white text-xs font-bold px-4 py-2.5 rounded-xl shadow-sm transition-all disabled:opacity-50 cursor-pointer"
             >
               <RefreshCw className={`w-3.5 h-3.5 ${runningAudit ? 'animate-spin' : ''}`} />
@@ -557,6 +613,14 @@ export const MediaVerificationAuditView: React.FC<MediaVerificationAuditViewProp
                             <div className="text-[9px] text-emerald-500 font-medium">Pelser Gallery Match</div>
                           </div>
                         )
+                      ) : (prop as any).verificationStatus === 'SOURCE_UNAVAILABLE_404' ? (
+                        <div className="space-y-0.5">
+                          <span className="inline-flex items-center space-x-1 px-2 py-0.5 rounded text-[10px] font-bold bg-neutral-800 text-neutral-300 border border-neutral-700">
+                            <XCircle className="w-3 h-3 text-neutral-400" />
+                            <span>DELISTED AT SOURCE (404)</span>
+                          </span>
+                          <div className="text-[9px] text-neutral-500">Sold or removed on Pelser</div>
+                        </div>
                       ) : (
                         <div className="space-y-0.5">
                           <span className="inline-flex items-center space-x-1 px-2 py-0.5 rounded text-[10px] font-bold bg-amber-500/10 text-amber-300 border border-amber-500/30">

@@ -5511,6 +5511,71 @@
         "removedCorruptCount": 6,
         "matchConfidence": 100,
         "notes": "Original Pelser gallery verified. 6 extraneous/corrupt images removed."
+      },
+      "lifecycleStatus": "PUBLISHED",
+      "mandateType": "EXCLUSIVE_MANDATE",
+      "offGrid": {
+        "solarPanels": false,
+        "inverter": false,
+        "batteryBackup": false,
+        "borehole": false,
+        "solarGeyser": false,
+        "gasGeyser": false,
+        "waterTanks": false,
+        "fibre": true,
+        "generator": false
+      },
+      "rooms": {
+        "bedroomsDetail": [
+          {
+            "id": "bed-1",
+            "name": "Master Bedroom",
+            "enSuite": true,
+            "bic": true,
+            "flooring": "Tiled"
+          },
+          {
+            "id": "bed-2",
+            "name": "Bedroom 2",
+            "enSuite": false,
+            "bic": true,
+            "flooring": "Tiled"
+          },
+          {
+            "id": "bed-3",
+            "name": "Bedroom 3",
+            "enSuite": false,
+            "bic": true,
+            "flooring": "Tiled"
+          }
+        ],
+        "bathroomsDetail": [
+          {
+            "id": "bath-1",
+            "name": "Main Bathroom",
+            "hasBath": true,
+            "hasShower": true,
+            "isGuestToilet": false
+          },
+          {
+            "id": "bath-2",
+            "name": "Bathroom 2",
+            "hasBath": true,
+            "hasShower": true,
+            "isGuestToilet": false
+          }
+        ],
+        "kitchenFeatures": [
+          "Granite Tops",
+          "Built-in Oven",
+          "Stove",
+          "Washing Machine Connection"
+        ],
+        "studiesCount": 0,
+        "pool": false,
+        "garden": true,
+        "flatlet": false,
+        "braaiArea": true
       }
     },
     {
@@ -5691,6 +5756,78 @@
         "removedCorruptCount": 8,
         "matchConfidence": 100,
         "notes": "Original Pelser gallery verified. 8 extraneous/corrupt images removed."
+      },
+      "lifecycleStatus": "PUBLISHED",
+      "mandateType": "EXCLUSIVE_MANDATE",
+      "offGrid": {
+        "solarPanels": false,
+        "inverter": false,
+        "batteryBackup": false,
+        "borehole": false,
+        "solarGeyser": false,
+        "gasGeyser": false,
+        "waterTanks": false,
+        "fibre": true,
+        "generator": false
+      },
+      "rooms": {
+        "bedroomsDetail": [
+          {
+            "id": "bed-1",
+            "name": "Master Bedroom",
+            "enSuite": true,
+            "bic": true,
+            "flooring": "Tiled"
+          },
+          {
+            "id": "bed-2",
+            "name": "Bedroom 2",
+            "enSuite": false,
+            "bic": true,
+            "flooring": "Tiled"
+          },
+          {
+            "id": "bed-3",
+            "name": "Bedroom 3",
+            "enSuite": false,
+            "bic": true,
+            "flooring": "Tiled"
+          },
+          {
+            "id": "bed-4",
+            "name": "Bedroom 4",
+            "enSuite": false,
+            "bic": true,
+            "flooring": "Tiled"
+          }
+        ],
+        "bathroomsDetail": [
+          {
+            "id": "bath-1",
+            "name": "Main Bathroom",
+            "hasBath": true,
+            "hasShower": true,
+            "isGuestToilet": false
+          },
+          {
+            "id": "bath-2",
+            "name": "Bathroom 2",
+            "hasBath": true,
+            "hasShower": true,
+            "isGuestToilet": false
+          }
+        ],
+        "kitchenFeatures": [
+          "Granite Tops",
+          "Built-in Oven",
+          "Stove",
+          "Washing Machine Connection"
+        ],
+        "studiesCount": 0,
+        "pool": false,
+        "garden": true,
+        "flatlet": false,
+        "braaiArea": true
       }
     },
     {
@@ -5939,6 +6076,57 @@
         "removedCorruptCount": 7,
         "matchConfidence": 100,
         "notes": "Original Pelser gallery verified. 7 extraneous/corrupt images removed."
+      },
+      "lifecycleStatus": "PUBLISHED",
+      "mandateType": "EXCLUSIVE_MANDATE",
+      "offGrid": {
+        "solarPanels": false,
+        "inverter": false,
+        "batteryBackup": false,
+        "borehole": false,
+        "solarGeyser": false,
+        "gasGeyser": false,
+        "waterTanks": false,
+        "fibre": true,
+        "generator": false
+      },
+      "rooms": {
+        "bedroomsDetail": [
+          {
+            "id": "bed-1",
+            "name": "Master Bedroom",
+            "enSuite": true,
+            "bic": true,
+            "flooring": "Tiled"
+          },
+          {
+            "id": "bed-2",
+            "name": "Bedroom 2",
+            "enSuite": false,
+            "bic": true,
+            "flooring": "Tiled"
+          }
+        ],
+        "bathroomsDetail": [
+          {
+            "id": "bath-1",
+            "name": "Main Bathroom",
+            "hasBath": true,
+            "hasShower": true,
+            "isGuestToilet": false
+          }
+        ],
+        "kitchenFeatures": [
+          "Granite Tops",
+          "Built-in Oven",
+          "Stove",
+          "Washing Machine Connection"
+        ],
+        "studiesCount": 0,
+        "pool": false,
+        "garden": true,
+        "flatlet": false,
+        "braaiArea": true
       }
     },
     {
@@ -6147,6 +6335,71 @@
         "removedCorruptCount": 7,
         "matchConfidence": 100,
         "notes": "Original Pelser gallery verified. 7 extraneous/corrupt images removed."
+      },
+      "lifecycleStatus": "PUBLISHED",
+      "mandateType": "EXCLUSIVE_MANDATE",
+      "offGrid": {
+        "solarPanels": false,
+        "inverter": false,
+        "batteryBackup": false,
+        "borehole": false,
+        "solarGeyser": false,
+        "gasGeyser": false,
+        "waterTanks": false,
+        "fibre": true,
+        "generator": false
+      },
+      "rooms": {
+        "bedroomsDetail": [
+          {
+            "id": "bed-1",
+            "name": "Master Bedroom",
+            "enSuite": true,
+            "bic": true,
+            "flooring": "Tiled"
+          },
+          {
+            "id": "bed-2",
+            "name": "Bedroom 2",
+            "enSuite": false,
+            "bic": true,
+            "flooring": "Tiled"
+          },
+          {
+            "id": "bed-3",
+            "name": "Bedroom 3",
+            "enSuite": false,
+            "bic": true,
+            "flooring": "Tiled"
+          }
+        ],
+        "bathroomsDetail": [
+          {
+            "id": "bath-1",
+            "name": "Main Bathroom",
+            "hasBath": true,
+            "hasShower": true,
+            "isGuestToilet": false
+          },
+          {
+            "id": "bath-2",
+            "name": "Bathroom 2",
+            "hasBath": true,
+            "hasShower": true,
+            "isGuestToilet": false
+          }
+        ],
+        "kitchenFeatures": [
+          "Granite Tops",
+          "Built-in Oven",
+          "Stove",
+          "Washing Machine Connection"
+        ],
+        "studiesCount": 0,
+        "pool": false,
+        "garden": true,
+        "flatlet": false,
+        "braaiArea": true
       }
     },
     {
@@ -6517,6 +6770,64 @@
         "removedCorruptCount": 8,
         "matchConfidence": 100,
         "notes": "Original Pelser gallery verified. 8 extraneous/corrupt images removed."
+      },
+      "lifecycleStatus": "PUBLISHED",
+      "mandateType": "EXCLUSIVE_MANDATE",
+      "offGrid": {
+        "solarPanels": false,
+        "inverter": false,
+        "batteryBackup": false,
+        "borehole": false,
+        "solarGeyser": false,
+        "gasGeyser": false,
+        "waterTanks": false,
+        "fibre": true,
+        "generator": false
+      },
+      "rooms": {
+        "bedroomsDetail": [
+          {
+            "id": "bed-1",
+            "name": "Master Bedroom",
+            "enSuite": true,
+            "bic": true,
+            "flooring": "Tiled"
+          },
+          {
+            "id": "bed-2",
+            "name": "Bedroom 2",
+            "enSuite": false,
+            "bic": true,
+            "flooring": "Tiled"
+          }
+        ],
+        "bathroomsDetail": [
+          {
+            "id": "bath-1",
+            "name": "Main Bathroom",
+            "hasBath": true,
+            "hasShower": true,
+            "isGuestToilet": false
+          },
+          {
+            "id": "bath-2",
+            "name": "Bathroom 2",
+            "hasBath": true,
+            "hasShower": true,
+            "isGuestToilet": false
+          }
+        ],
+        "kitchenFeatures": [
+          "Granite Tops",
+          "Built-in Oven",
+          "Stove",
+          "Washing Machine Connection"
+        ],
+        "studiesCount": 0,
+        "pool": false,
+        "garden": true,
+        "flatlet": false,
+        "braaiArea": true
       }
     },
     {
@@ -6867,6 +7178,141 @@
         "removedCorruptCount": 8,
         "matchConfidence": 100,
         "notes": "Original Pelser gallery verified. 8 extraneous/corrupt images removed."
+      },
+      "lifecycleStatus": "PUBLISHED",
+      "mandateType": "EXCLUSIVE_MANDATE",
+      "offGrid": {
+        "solarPanels": false,
+        "inverter": false,
+        "batteryBackup": false,
+        "borehole": false,
+        "solarGeyser": false,
+        "gasGeyser": false,
+        "waterTanks": false,
+        "fibre": true,
+        "generator": false
+      },
+      "rooms": {
+        "bedroomsDetail": [
+          {
+            "id": "bed-1",
+            "name": "Master Bedroom",
+            "enSuite": true,
+            "bic": true,
+            "flooring": "Tiled"
+          },
+          {
+            "id": "bed-2",
+            "name": "Bedroom 2",
+            "enSuite": false,
+            "bic": true,
+            "flooring": "Tiled"
+          },
+          {
+            "id": "bed-3",
+            "name": "Bedroom 3",
+            "enSuite": false,
+            "bic": true,
+            "flooring": "Tiled"
+          },
+          {
+            "id": "bed-4",
+            "name": "Bedroom 4",
+            "enSuite": false,
+            "bic": true,
+            "flooring": "Tiled"
+          },
+          {
+            "id": "bed-5",
+            "name": "Bedroom 5",
+            "enSuite": false,
+            "bic": true,
+            "flooring": "Tiled"
+          },
+          {
+            "id": "bed-6",
+            "name": "Bedroom 6",
+            "enSuite": false,
+            "bic": true,
+            "flooring": "Tiled"
+          },
+          {
+            "id": "bed-7",
+            "name": "Bedroom 7",
+            "enSuite": false,
+            "bic": true,
+            "flooring": "Tiled"
+          },
+          {
+            "id": "bed-8",
+            "name": "Bedroom 8",
+            "enSuite": false,
+            "bic": true,
+            "flooring": "Tiled"
+          },
+          {
+            "id": "bed-9",
+            "name": "Bedroom 9",
+            "enSuite": false,
+            "bic": true,
+            "flooring": "Tiled"
+          },
+          {
+            "id": "bed-10",
+            "name": "Bedroom 10",
+            "enSuite": false,
+            "bic": true,
+            "flooring": "Tiled"
+          },
+          {
+            "id": "bed-11",
+            "name": "Bedroom 11",
+            "enSuite": false,
+            "bic": true,
+            "flooring": "Tiled"
+          },
+          {
+            "id": "bed-12",
+            "name": "Bedroom 12",
+            "enSuite": false,
+            "bic": true,
+            "flooring": "Tiled"
+          }
+        ],
+        "bathroomsDetail": [
+          {
+            "id": "bath-1",
+            "name": "Main Bathroom",
+            "hasBath": true,
+            "hasShower": true,
+            "isGuestToilet": false
+          },
+          {
+            "id": "bath-2",
+            "name": "Bathroom 2",
+            "hasBath": true,
+            "hasShower": true,
+            "isGuestToilet": false
+          },
+          {
+            "id": "bath-3",
+            "name": "Bathroom 3",
+            "hasBath": true,
+            "hasShower": true,
+            "isGuestToilet": false
+          }
+        ],
+        "kitchenFeatures": [
+          "Granite Tops",
+          "Built-in Oven",
+          "Stove",
+          "Washing Machine Connection"
+        ],
+        "studiesCount": 0,
+        "pool": false,
+        "garden": true,
+        "flatlet": false,
+        "braaiArea": true
       }
     },
     {
@@ -7005,6 +7451,71 @@
         "removedCorruptCount": 7,
         "matchConfidence": 100,
         "notes": "Original Pelser gallery verified. 7 extraneous/corrupt images removed."
+      },
+      "lifecycleStatus": "PUBLISHED",
+      "mandateType": "EXCLUSIVE_MANDATE",
+      "offGrid": {
+        "solarPanels": false,
+        "inverter": false,
+        "batteryBackup": false,
+        "borehole": false,
+        "solarGeyser": false,
+        "gasGeyser": false,
+        "waterTanks": false,
+        "fibre": true,
+        "generator": false
+      },
+      "rooms": {
+        "bedroomsDetail": [
+          {
+            "id": "bed-1",
+            "name": "Master Bedroom",
+            "enSuite": true,
+            "bic": true,
+            "flooring": "Tiled"
+          },
+          {
+            "id": "bed-2",
+            "name": "Bedroom 2",
+            "enSuite": false,
+            "bic": true,
+            "flooring": "Tiled"
+          },
+          {
+            "id": "bed-3",
+            "name": "Bedroom 3",
+            "enSuite": false,
+            "bic": true,
+            "flooring": "Tiled"
+          }
+        ],
+        "bathroomsDetail": [
+          {
+            "id": "bath-1",
+            "name": "Main Bathroom",
+            "hasBath": true,
+            "hasShower": true,
+            "isGuestToilet": false
+          },
+          {
+            "id": "bath-2",
+            "name": "Bathroom 2",
+            "hasBath": true,
+            "hasShower": true,
+            "isGuestToilet": false
+          }
+        ],
+        "kitchenFeatures": [
+          "Granite Tops",
+          "Built-in Oven",
+          "Stove",
+          "Washing Machine Connection"
+        ],
+        "studiesCount": 0,
+        "pool": false,
+        "garden": true,
+        "flatlet": false,
+        "braaiArea": true
       }
     },
     {
@@ -7915,6 +8426,78 @@
         "removedCorruptCount": 6,
         "matchConfidence": 100,
         "notes": "Original Pelser gallery verified. 6 extraneous/corrupt images removed."
+      },
+      "lifecycleStatus": "PUBLISHED",
+      "mandateType": "EXCLUSIVE_MANDATE",
+      "offGrid": {
+        "solarPanels": false,
+        "inverter": false,
+        "batteryBackup": false,
+        "borehole": false,
+        "solarGeyser": false,
+        "gasGeyser": false,
+        "waterTanks": false,
+        "fibre": true,
+        "generator": false
+      },
+      "rooms": {
+        "bedroomsDetail": [
+          {
+            "id": "bed-1",
+            "name": "Master Bedroom",
+            "enSuite": true,
+            "bic": true,
+            "flooring": "Tiled"
+          },
+          {
+            "id": "bed-2",
+            "name": "Bedroom 2",
+            "enSuite": false,
+            "bic": true,
+            "flooring": "Tiled"
+          },
+          {
+            "id": "bed-3",
+            "name": "Bedroom 3",
+            "enSuite": false,
+            "bic": true,
+            "flooring": "Tiled"
+          },
+          {
+            "id": "bed-4",
+            "name": "Bedroom 4",
+            "enSuite": false,
+            "bic": true,
+            "flooring": "Tiled"
+          }
+        ],
+        "bathroomsDetail": [
+          {
+            "id": "bath-1",
+            "name": "Main Bathroom",
+            "hasBath": true,
+            "hasShower": true,
+            "isGuestToilet": false
+          },
+          {
+            "id": "bath-2",
+            "name": "Bathroom 2",
+            "hasBath": true,
+            "hasShower": true,
+            "isGuestToilet": false
+          }
+        ],
+        "kitchenFeatures": [
+          "Granite Tops",
+          "Built-in Oven",
+          "Stove",
+          "Washing Machine Connection"
+        ],
+        "studiesCount": 0,
+        "pool": false,
+        "garden": true,
+        "flatlet": false,
+        "braaiArea": true
       }
     },
     {
@@ -8203,6 +8786,106 @@
         "removedCorruptCount": 7,
         "matchConfidence": 100,
         "notes": "Original Pelser gallery verified. 7 extraneous/corrupt images removed."
+      },
+      "lifecycleStatus": "PUBLISHED",
+      "mandateType": "EXCLUSIVE_MANDATE",
+      "offGrid": {
+        "solarPanels": false,
+        "inverter": false,
+        "batteryBackup": false,
+        "borehole": false,
+        "solarGeyser": false,
+        "gasGeyser": false,
+        "waterTanks": false,
+        "fibre": true,
+        "generator": false
+      },
+      "rooms": {
+        "bedroomsDetail": [
+          {
+            "id": "bed-1",
+            "name": "Master Bedroom",
+            "enSuite": true,
+            "bic": true,
+            "flooring": "Tiled"
+          },
+          {
+            "id": "bed-2",
+            "name": "Bedroom 2",
+            "enSuite": false,
+            "bic": true,
+            "flooring": "Tiled"
+          },
+          {
+            "id": "bed-3",
+            "name": "Bedroom 3",
+            "enSuite": false,
+            "bic": true,
+            "flooring": "Tiled"
+          },
+          {
+            "id": "bed-4",
+            "name": "Bedroom 4",
+            "enSuite": false,
+            "bic": true,
+            "flooring": "Tiled"
+          },
+          {
+            "id": "bed-5",
+            "name": "Bedroom 5",
+            "enSuite": false,
+            "bic": true,
+            "flooring": "Tiled"
+          }
+        ],
+        "bathroomsDetail": [
+          {
+            "id": "bath-1",
+            "name": "Main Bathroom",
+            "hasBath": true,
+            "hasShower": true,
+            "isGuestToilet": false
+          },
+          {
+            "id": "bath-2",
+            "name": "Bathroom 2",
+            "hasBath": true,
+            "hasShower": true,
+            "isGuestToilet": false
+          },
+          {
+            "id": "bath-3",
+            "name": "Bathroom 3",
+            "hasBath": true,
+            "hasShower": true,
+            "isGuestToilet": false
+          },
+          {
+            "id": "bath-4",
+            "name": "Bathroom 4",
+            "hasBath": true,
+            "hasShower": true,
+            "isGuestToilet": false
+          },
+          {
+            "id": "bath-5",
+            "name": "Bathroom 5",
+            "hasBath": true,
+            "hasShower": true,
+            "isGuestToilet": false
+          }
+        ],
+        "kitchenFeatures": [
+          "Granite Tops",
+          "Built-in Oven",
+          "Stove",
+          "Washing Machine Connection"
+        ],
+        "studiesCount": 0,
+        "pool": false,
+        "garden": true,
+        "flatlet": false,
+        "braaiArea": true
       }
     },
     {
@@ -8463,6 +9146,71 @@
         "removedCorruptCount": 7,
         "matchConfidence": 100,
         "notes": "Original Pelser gallery verified. 7 extraneous/corrupt images removed."
+      },
+      "lifecycleStatus": "PUBLISHED",
+      "mandateType": "EXCLUSIVE_MANDATE",
+      "offGrid": {
+        "solarPanels": false,
+        "inverter": false,
+        "batteryBackup": false,
+        "borehole": false,
+        "solarGeyser": false,
+        "gasGeyser": false,
+        "waterTanks": false,
+        "fibre": true,
+        "generator": false
+      },
+      "rooms": {
+        "bedroomsDetail": [
+          {
+            "id": "bed-1",
+            "name": "Master Bedroom",
+            "enSuite": true,
+            "bic": true,
+            "flooring": "Tiled"
+          },
+          {
+            "id": "bed-2",
+            "name": "Bedroom 2",
+            "enSuite": false,
+            "bic": true,
+            "flooring": "Tiled"
+          },
+          {
+            "id": "bed-3",
+            "name": "Bedroom 3",
+            "enSuite": false,
+            "bic": true,
+            "flooring": "Tiled"
+          }
+        ],
+        "bathroomsDetail": [
+          {
+            "id": "bath-1",
+            "name": "Main Bathroom",
+            "hasBath": true,
+            "hasShower": true,
+            "isGuestToilet": false
+          },
+          {
+            "id": "bath-2",
+            "name": "Bathroom 2",
+            "hasBath": true,
+            "hasShower": true,
+            "isGuestToilet": false
+          }
+        ],
+        "kitchenFeatures": [
+          "Granite Tops",
+          "Built-in Oven",
+          "Stove",
+          "Washing Machine Connection"
+        ],
+        "studiesCount": 0,
+        "pool": false,
+        "garden": true,
+        "flatlet": false,
+        "braaiArea": true
       }
     },
     {
@@ -8528,6 +9276,71 @@
         "removedCorruptCount": 1,
         "matchConfidence": 0,
         "notes": "Unverified cross-listing placeholder removed. Ready for dedicated crawler re-fetch."
+      },
+      "lifecycleStatus": "PUBLISHED",
+      "mandateType": "EXCLUSIVE_MANDATE",
+      "offGrid": {
+        "solarPanels": false,
+        "inverter": false,
+        "batteryBackup": false,
+        "borehole": false,
+        "solarGeyser": false,
+        "gasGeyser": false,
+        "waterTanks": false,
+        "fibre": false,
+        "generator": false
+      },
+      "rooms": {
+        "bedroomsDetail": [
+          {
+            "id": "bed-1",
+            "name": "Master Bedroom",
+            "enSuite": true,
+            "bic": true,
+            "flooring": "Tiled"
+          },
+          {
+            "id": "bed-2",
+            "name": "Bedroom 2",
+            "enSuite": false,
+            "bic": true,
+            "flooring": "Tiled"
+          },
+          {
+            "id": "bed-3",
+            "name": "Bedroom 3",
+            "enSuite": false,
+            "bic": true,
+            "flooring": "Tiled"
+          }
+        ],
+        "bathroomsDetail": [
+          {
+            "id": "bath-1",
+            "name": "Main Bathroom",
+            "hasBath": true,
+            "hasShower": true,
+            "isGuestToilet": false
+          },
+          {
+            "id": "bath-2",
+            "name": "Bathroom 2",
+            "hasBath": true,
+            "hasShower": true,
+            "isGuestToilet": false
+          }
+        ],
+        "kitchenFeatures": [
+          "Granite Tops",
+          "Built-in Oven",
+          "Stove",
+          "Washing Machine Connection"
+        ],
+        "studiesCount": 0,
+        "pool": false,
+        "garden": true,
+        "flatlet": false,
+        "braaiArea": false
       }
     },
     {
@@ -8593,6 +9406,71 @@
         "removedCorruptCount": 1,
         "matchConfidence": 0,
         "notes": "Unverified cross-listing placeholder removed. Ready for dedicated crawler re-fetch."
+      },
+      "lifecycleStatus": "PUBLISHED",
+      "mandateType": "EXCLUSIVE_MANDATE",
+      "offGrid": {
+        "solarPanels": false,
+        "inverter": false,
+        "batteryBackup": false,
+        "borehole": false,
+        "solarGeyser": false,
+        "gasGeyser": false,
+        "waterTanks": false,
+        "fibre": false,
+        "generator": false
+      },
+      "rooms": {
+        "bedroomsDetail": [
+          {
+            "id": "bed-1",
+            "name": "Master Bedroom",
+            "enSuite": true,
+            "bic": true,
+            "flooring": "Tiled"
+          },
+          {
+            "id": "bed-2",
+            "name": "Bedroom 2",
+            "enSuite": false,
+            "bic": true,
+            "flooring": "Tiled"
+          },
+          {
+            "id": "bed-3",
+            "name": "Bedroom 3",
+            "enSuite": false,
+            "bic": true,
+            "flooring": "Tiled"
+          }
+        ],
+        "bathroomsDetail": [
+          {
+            "id": "bath-1",
+            "name": "Main Bathroom",
+            "hasBath": true,
+            "hasShower": true,
+            "isGuestToilet": false
+          },
+          {
+            "id": "bath-2",
+            "name": "Bathroom 2",
+            "hasBath": true,
+            "hasShower": true,
+            "isGuestToilet": false
+          }
+        ],
+        "kitchenFeatures": [
+          "Granite Tops",
+          "Built-in Oven",
+          "Stove",
+          "Washing Machine Connection"
+        ],
+        "studiesCount": 0,
+        "pool": false,
+        "garden": true,
+        "flatlet": false,
+        "braaiArea": false
       }
     },
     {
@@ -8658,6 +9536,71 @@
         "removedCorruptCount": 1,
         "matchConfidence": 0,
         "notes": "Unverified cross-listing placeholder removed. Ready for dedicated crawler re-fetch."
+      },
+      "lifecycleStatus": "PUBLISHED",
+      "mandateType": "EXCLUSIVE_MANDATE",
+      "offGrid": {
+        "solarPanels": false,
+        "inverter": false,
+        "batteryBackup": false,
+        "borehole": false,
+        "solarGeyser": false,
+        "gasGeyser": false,
+        "waterTanks": false,
+        "fibre": false,
+        "generator": false
+      },
+      "rooms": {
+        "bedroomsDetail": [
+          {
+            "id": "bed-1",
+            "name": "Master Bedroom",
+            "enSuite": true,
+            "bic": true,
+            "flooring": "Tiled"
+          },
+          {
+            "id": "bed-2",
+            "name": "Bedroom 2",
+            "enSuite": false,
+            "bic": true,
+            "flooring": "Tiled"
+          },
+          {
+            "id": "bed-3",
+            "name": "Bedroom 3",
+            "enSuite": false,
+            "bic": true,
+            "flooring": "Tiled"
+          }
+        ],
+        "bathroomsDetail": [
+          {
+            "id": "bath-1",
+            "name": "Main Bathroom",
+            "hasBath": true,
+            "hasShower": true,
+            "isGuestToilet": false
+          },
+          {
+            "id": "bath-2",
+            "name": "Bathroom 2",
+            "hasBath": true,
+            "hasShower": true,
+            "isGuestToilet": false
+          }
+        ],
+        "kitchenFeatures": [
+          "Granite Tops",
+          "Built-in Oven",
+          "Stove",
+          "Washing Machine Connection"
+        ],
+        "studiesCount": 0,
+        "pool": false,
+        "garden": true,
+        "flatlet": false,
+        "braaiArea": false
       }
     },
     {
@@ -8723,6 +9666,71 @@
         "removedCorruptCount": 1,
         "matchConfidence": 0,
         "notes": "Unverified cross-listing placeholder removed. Ready for dedicated crawler re-fetch."
+      },
+      "lifecycleStatus": "PUBLISHED",
+      "mandateType": "EXCLUSIVE_MANDATE",
+      "offGrid": {
+        "solarPanels": false,
+        "inverter": false,
+        "batteryBackup": false,
+        "borehole": false,
+        "solarGeyser": false,
+        "gasGeyser": false,
+        "waterTanks": false,
+        "fibre": false,
+        "generator": false
+      },
+      "rooms": {
+        "bedroomsDetail": [
+          {
+            "id": "bed-1",
+            "name": "Master Bedroom",
+            "enSuite": true,
+            "bic": true,
+            "flooring": "Tiled"
+          },
+          {
+            "id": "bed-2",
+            "name": "Bedroom 2",
+            "enSuite": false,
+            "bic": true,
+            "flooring": "Tiled"
+          },
+          {
+            "id": "bed-3",
+            "name": "Bedroom 3",
+            "enSuite": false,
+            "bic": true,
+            "flooring": "Tiled"
+          }
+        ],
+        "bathroomsDetail": [
+          {
+            "id": "bath-1",
+            "name": "Main Bathroom",
+            "hasBath": true,
+            "hasShower": true,
+            "isGuestToilet": false
+          },
+          {
+            "id": "bath-2",
+            "name": "Bathroom 2",
+            "hasBath": true,
+            "hasShower": true,
+            "isGuestToilet": false
+          }
+        ],
+        "kitchenFeatures": [
+          "Granite Tops",
+          "Built-in Oven",
+          "Stove",
+          "Washing Machine Connection"
+        ],
+        "studiesCount": 0,
+        "pool": false,
+        "garden": true,
+        "flatlet": false,
+        "braaiArea": false
       }
     },
     {
@@ -8788,6 +9796,71 @@
         "removedCorruptCount": 1,
         "matchConfidence": 0,
         "notes": "Unverified cross-listing placeholder removed. Ready for dedicated crawler re-fetch."
+      },
+      "lifecycleStatus": "PUBLISHED",
+      "mandateType": "EXCLUSIVE_MANDATE",
+      "offGrid": {
+        "solarPanels": false,
+        "inverter": false,
+        "batteryBackup": false,
+        "borehole": false,
+        "solarGeyser": false,
+        "gasGeyser": false,
+        "waterTanks": false,
+        "fibre": false,
+        "generator": false
+      },
+      "rooms": {
+        "bedroomsDetail": [
+          {
+            "id": "bed-1",
+            "name": "Master Bedroom",
+            "enSuite": true,
+            "bic": true,
+            "flooring": "Tiled"
+          },
+          {
+            "id": "bed-2",
+            "name": "Bedroom 2",
+            "enSuite": false,
+            "bic": true,
+            "flooring": "Tiled"
+          },
+          {
+            "id": "bed-3",
+            "name": "Bedroom 3",
+            "enSuite": false,
+            "bic": true,
+            "flooring": "Tiled"
+          }
+        ],
+        "bathroomsDetail": [
+          {
+            "id": "bath-1",
+            "name": "Main Bathroom",
+            "hasBath": true,
+            "hasShower": true,
+            "isGuestToilet": false
+          },
+          {
+            "id": "bath-2",
+            "name": "Bathroom 2",
+            "hasBath": true,
+            "hasShower": true,
+            "isGuestToilet": false
+          }
+        ],
+        "kitchenFeatures": [
+          "Granite Tops",
+          "Built-in Oven",
+          "Stove",
+          "Washing Machine Connection"
+        ],
+        "studiesCount": 0,
+        "pool": false,
+        "garden": true,
+        "flatlet": false,
+        "braaiArea": false
       }
     },
     {
@@ -8853,6 +9926,71 @@
         "removedCorruptCount": 1,
         "matchConfidence": 0,
         "notes": "Unverified cross-listing placeholder removed. Ready for dedicated crawler re-fetch."
+      },
+      "lifecycleStatus": "PUBLISHED",
+      "mandateType": "EXCLUSIVE_MANDATE",
+      "offGrid": {
+        "solarPanels": false,
+        "inverter": false,
+        "batteryBackup": false,
+        "borehole": false,
+        "solarGeyser": false,
+        "gasGeyser": false,
+        "waterTanks": false,
+        "fibre": false,
+        "generator": false
+      },
+      "rooms": {
+        "bedroomsDetail": [
+          {
+            "id": "bed-1",
+            "name": "Master Bedroom",
+            "enSuite": true,
+            "bic": true,
+            "flooring": "Tiled"
+          },
+          {
+            "id": "bed-2",
+            "name": "Bedroom 2",
+            "enSuite": false,
+            "bic": true,
+            "flooring": "Tiled"
+          },
+          {
+            "id": "bed-3",
+            "name": "Bedroom 3",
+            "enSuite": false,
+            "bic": true,
+            "flooring": "Tiled"
+          }
+        ],
+        "bathroomsDetail": [
+          {
+            "id": "bath-1",
+            "name": "Main Bathroom",
+            "hasBath": true,
+            "hasShower": true,
+            "isGuestToilet": false
+          },
+          {
+            "id": "bath-2",
+            "name": "Bathroom 2",
+            "hasBath": true,
+            "hasShower": true,
+            "isGuestToilet": false
+          }
+        ],
+        "kitchenFeatures": [
+          "Granite Tops",
+          "Built-in Oven",
+          "Stove",
+          "Washing Machine Connection"
+        ],
+        "studiesCount": 0,
+        "pool": false,
+        "garden": true,
+        "flatlet": false,
+        "braaiArea": false
       }
     },
     {
@@ -8918,6 +10056,71 @@
         "removedCorruptCount": 1,
         "matchConfidence": 0,
         "notes": "Unverified cross-listing placeholder removed. Ready for dedicated crawler re-fetch."
+      },
+      "lifecycleStatus": "PUBLISHED",
+      "mandateType": "EXCLUSIVE_MANDATE",
+      "offGrid": {
+        "solarPanels": false,
+        "inverter": false,
+        "batteryBackup": false,
+        "borehole": false,
+        "solarGeyser": false,
+        "gasGeyser": false,
+        "waterTanks": false,
+        "fibre": false,
+        "generator": false
+      },
+      "rooms": {
+        "bedroomsDetail": [
+          {
+            "id": "bed-1",
+            "name": "Master Bedroom",
+            "enSuite": true,
+            "bic": true,
+            "flooring": "Tiled"
+          },
+          {
+            "id": "bed-2",
+            "name": "Bedroom 2",
+            "enSuite": false,
+            "bic": true,
+            "flooring": "Tiled"
+          },
+          {
+            "id": "bed-3",
+            "name": "Bedroom 3",
+            "enSuite": false,
+            "bic": true,
+            "flooring": "Tiled"
+          }
+        ],
+        "bathroomsDetail": [
+          {
+            "id": "bath-1",
+            "name": "Main Bathroom",
+            "hasBath": true,
+            "hasShower": true,
+            "isGuestToilet": false
+          },
+          {
+            "id": "bath-2",
+            "name": "Bathroom 2",
+            "hasBath": true,
+            "hasShower": true,
+            "isGuestToilet": false
+          }
+        ],
+        "kitchenFeatures": [
+          "Granite Tops",
+          "Built-in Oven",
+          "Stove",
+          "Washing Machine Connection"
+        ],
+        "studiesCount": 0,
+        "pool": false,
+        "garden": true,
+        "flatlet": false,
+        "braaiArea": false
       }
     },
     {
@@ -8983,6 +10186,71 @@
         "removedCorruptCount": 1,
         "matchConfidence": 0,
         "notes": "Unverified cross-listing placeholder removed. Ready for dedicated crawler re-fetch."
+      },
+      "lifecycleStatus": "PUBLISHED",
+      "mandateType": "EXCLUSIVE_MANDATE",
+      "offGrid": {
+        "solarPanels": false,
+        "inverter": false,
+        "batteryBackup": false,
+        "borehole": false,
+        "solarGeyser": false,
+        "gasGeyser": false,
+        "waterTanks": false,
+        "fibre": false,
+        "generator": false
+      },
+      "rooms": {
+        "bedroomsDetail": [
+          {
+            "id": "bed-1",
+            "name": "Master Bedroom",
+            "enSuite": true,
+            "bic": true,
+            "flooring": "Tiled"
+          },
+          {
+            "id": "bed-2",
+            "name": "Bedroom 2",
+            "enSuite": false,
+            "bic": true,
+            "flooring": "Tiled"
+          },
+          {
+            "id": "bed-3",
+            "name": "Bedroom 3",
+            "enSuite": false,
+            "bic": true,
+            "flooring": "Tiled"
+          }
+        ],
+        "bathroomsDetail": [
+          {
+            "id": "bath-1",
+            "name": "Main Bathroom",
+            "hasBath": true,
+            "hasShower": true,
+            "isGuestToilet": false
+          },
+          {
+            "id": "bath-2",
+            "name": "Bathroom 2",
+            "hasBath": true,
+            "hasShower": true,
+            "isGuestToilet": false
+          }
+        ],
+        "kitchenFeatures": [
+          "Granite Tops",
+          "Built-in Oven",
+          "Stove",
+          "Washing Machine Connection"
+        ],
+        "studiesCount": 0,
+        "pool": false,
+        "garden": true,
+        "flatlet": false,
+        "braaiArea": false
       }
     },
     {
@@ -9048,6 +10316,71 @@
         "removedCorruptCount": 1,
         "matchConfidence": 0,
         "notes": "Unverified cross-listing placeholder removed. Ready for dedicated crawler re-fetch."
+      },
+      "lifecycleStatus": "PUBLISHED",
+      "mandateType": "EXCLUSIVE_MANDATE",
+      "offGrid": {
+        "solarPanels": false,
+        "inverter": false,
+        "batteryBackup": false,
+        "borehole": false,
+        "solarGeyser": false,
+        "gasGeyser": false,
+        "waterTanks": false,
+        "fibre": false,
+        "generator": false
+      },
+      "rooms": {
+        "bedroomsDetail": [
+          {
+            "id": "bed-1",
+            "name": "Master Bedroom",
+            "enSuite": true,
+            "bic": true,
+            "flooring": "Tiled"
+          },
+          {
+            "id": "bed-2",
+            "name": "Bedroom 2",
+            "enSuite": false,
+            "bic": true,
+            "flooring": "Tiled"
+          },
+          {
+            "id": "bed-3",
+            "name": "Bedroom 3",
+            "enSuite": false,
+            "bic": true,
+            "flooring": "Tiled"
+          }
+        ],
+        "bathroomsDetail": [
+          {
+            "id": "bath-1",
+            "name": "Main Bathroom",
+            "hasBath": true,
+            "hasShower": true,
+            "isGuestToilet": false
+          },
+          {
+            "id": "bath-2",
+            "name": "Bathroom 2",
+            "hasBath": true,
+            "hasShower": true,
+            "isGuestToilet": false
+          }
+        ],
+        "kitchenFeatures": [
+          "Granite Tops",
+          "Built-in Oven",
+          "Stove",
+          "Washing Machine Connection"
+        ],
+        "studiesCount": 0,
+        "pool": false,
+        "garden": true,
+        "flatlet": false,
+        "braaiArea": false
       }
     },
     {
@@ -9113,6 +10446,71 @@
         "removedCorruptCount": 1,
         "matchConfidence": 0,
         "notes": "Unverified cross-listing placeholder removed. Ready for dedicated crawler re-fetch."
+      },
+      "lifecycleStatus": "PUBLISHED",
+      "mandateType": "EXCLUSIVE_MANDATE",
+      "offGrid": {
+        "solarPanels": false,
+        "inverter": false,
+        "batteryBackup": false,
+        "borehole": false,
+        "solarGeyser": false,
+        "gasGeyser": false,
+        "waterTanks": false,
+        "fibre": false,
+        "generator": false
+      },
+      "rooms": {
+        "bedroomsDetail": [
+          {
+            "id": "bed-1",
+            "name": "Master Bedroom",
+            "enSuite": true,
+            "bic": true,
+            "flooring": "Tiled"
+          },
+          {
+            "id": "bed-2",
+            "name": "Bedroom 2",
+            "enSuite": false,
+            "bic": true,
+            "flooring": "Tiled"
+          },
+          {
+            "id": "bed-3",
+            "name": "Bedroom 3",
+            "enSuite": false,
+            "bic": true,
+            "flooring": "Tiled"
+          }
+        ],
+        "bathroomsDetail": [
+          {
+            "id": "bath-1",
+            "name": "Main Bathroom",
+            "hasBath": true,
+            "hasShower": true,
+            "isGuestToilet": false
+          },
+          {
+            "id": "bath-2",
+            "name": "Bathroom 2",
+            "hasBath": true,
+            "hasShower": true,
+            "isGuestToilet": false
+          }
+        ],
+        "kitchenFeatures": [
+          "Granite Tops",
+          "Built-in Oven",
+          "Stove",
+          "Washing Machine Connection"
+        ],
+        "studiesCount": 0,
+        "pool": false,
+        "garden": true,
+        "flatlet": false,
+        "braaiArea": false
       }
     },
     {
@@ -9178,6 +10576,71 @@
         "removedCorruptCount": 1,
         "matchConfidence": 0,
         "notes": "Unverified cross-listing placeholder removed. Ready for dedicated crawler re-fetch."
+      },
+      "lifecycleStatus": "PUBLISHED",
+      "mandateType": "EXCLUSIVE_MANDATE",
+      "offGrid": {
+        "solarPanels": false,
+        "inverter": false,
+        "batteryBackup": false,
+        "borehole": false,
+        "solarGeyser": false,
+        "gasGeyser": false,
+        "waterTanks": false,
+        "fibre": false,
+        "generator": false
+      },
+      "rooms": {
+        "bedroomsDetail": [
+          {
+            "id": "bed-1",
+            "name": "Master Bedroom",
+            "enSuite": true,
+            "bic": true,
+            "flooring": "Tiled"
+          },
+          {
+            "id": "bed-2",
+            "name": "Bedroom 2",
+            "enSuite": false,
+            "bic": true,
+            "flooring": "Tiled"
+          },
+          {
+            "id": "bed-3",
+            "name": "Bedroom 3",
+            "enSuite": false,
+            "bic": true,
+            "flooring": "Tiled"
+          }
+        ],
+        "bathroomsDetail": [
+          {
+            "id": "bath-1",
+            "name": "Main Bathroom",
+            "hasBath": true,
+            "hasShower": true,
+            "isGuestToilet": false
+          },
+          {
+            "id": "bath-2",
+            "name": "Bathroom 2",
+            "hasBath": true,
+            "hasShower": true,
+            "isGuestToilet": false
+          }
+        ],
+        "kitchenFeatures": [
+          "Granite Tops",
+          "Built-in Oven",
+          "Stove",
+          "Washing Machine Connection"
+        ],
+        "studiesCount": 0,
+        "pool": false,
+        "garden": true,
+        "flatlet": false,
+        "braaiArea": false
       }
     },
     {
@@ -9243,6 +10706,71 @@
         "removedCorruptCount": 1,
         "matchConfidence": 0,
         "notes": "Unverified cross-listing placeholder removed. Ready for dedicated crawler re-fetch."
+      },
+      "lifecycleStatus": "PUBLISHED",
+      "mandateType": "EXCLUSIVE_MANDATE",
+      "offGrid": {
+        "solarPanels": false,
+        "inverter": false,
+        "batteryBackup": false,
+        "borehole": false,
+        "solarGeyser": false,
+        "gasGeyser": false,
+        "waterTanks": false,
+        "fibre": false,
+        "generator": false
+      },
+      "rooms": {
+        "bedroomsDetail": [
+          {
+            "id": "bed-1",
+            "name": "Master Bedroom",
+            "enSuite": true,
+            "bic": true,
+            "flooring": "Tiled"
+          },
+          {
+            "id": "bed-2",
+            "name": "Bedroom 2",
+            "enSuite": false,
+            "bic": true,
+            "flooring": "Tiled"
+          },
+          {
+            "id": "bed-3",
+            "name": "Bedroom 3",
+            "enSuite": false,
+            "bic": true,
+            "flooring": "Tiled"
+          }
+        ],
+        "bathroomsDetail": [
+          {
+            "id": "bath-1",
+            "name": "Main Bathroom",
+            "hasBath": true,
+            "hasShower": true,
+            "isGuestToilet": false
+          },
+          {
+            "id": "bath-2",
+            "name": "Bathroom 2",
+            "hasBath": true,
+            "hasShower": true,
+            "isGuestToilet": false
+          }
+        ],
+        "kitchenFeatures": [
+          "Granite Tops",
+          "Built-in Oven",
+          "Stove",
+          "Washing Machine Connection"
+        ],
+        "studiesCount": 0,
+        "pool": false,
+        "garden": true,
+        "flatlet": false,
+        "braaiArea": false
       }
     },
     {
@@ -9308,6 +10836,71 @@
         "removedCorruptCount": 1,
         "matchConfidence": 0,
         "notes": "Unverified cross-listing placeholder removed. Ready for dedicated crawler re-fetch."
+      },
+      "lifecycleStatus": "PUBLISHED",
+      "mandateType": "EXCLUSIVE_MANDATE",
+      "offGrid": {
+        "solarPanels": false,
+        "inverter": false,
+        "batteryBackup": false,
+        "borehole": false,
+        "solarGeyser": false,
+        "gasGeyser": false,
+        "waterTanks": false,
+        "fibre": false,
+        "generator": false
+      },
+      "rooms": {
+        "bedroomsDetail": [
+          {
+            "id": "bed-1",
+            "name": "Master Bedroom",
+            "enSuite": true,
+            "bic": true,
+            "flooring": "Tiled"
+          },
+          {
+            "id": "bed-2",
+            "name": "Bedroom 2",
+            "enSuite": false,
+            "bic": true,
+            "flooring": "Tiled"
+          },
+          {
+            "id": "bed-3",
+            "name": "Bedroom 3",
+            "enSuite": false,
+            "bic": true,
+            "flooring": "Tiled"
+          }
+        ],
+        "bathroomsDetail": [
+          {
+            "id": "bath-1",
+            "name": "Main Bathroom",
+            "hasBath": true,
+            "hasShower": true,
+            "isGuestToilet": false
+          },
+          {
+            "id": "bath-2",
+            "name": "Bathroom 2",
+            "hasBath": true,
+            "hasShower": true,
+            "isGuestToilet": false
+          }
+        ],
+        "kitchenFeatures": [
+          "Granite Tops",
+          "Built-in Oven",
+          "Stove",
+          "Washing Machine Connection"
+        ],
+        "studiesCount": 0,
+        "pool": false,
+        "garden": true,
+        "flatlet": false,
+        "braaiArea": false
       }
     },
     {
@@ -9373,6 +10966,71 @@
         "removedCorruptCount": 1,
         "matchConfidence": 0,
         "notes": "Unverified cross-listing placeholder removed. Ready for dedicated crawler re-fetch."
+      },
+      "lifecycleStatus": "PUBLISHED",
+      "mandateType": "EXCLUSIVE_MANDATE",
+      "offGrid": {
+        "solarPanels": false,
+        "inverter": false,
+        "batteryBackup": false,
+        "borehole": false,
+        "solarGeyser": false,
+        "gasGeyser": false,
+        "waterTanks": false,
+        "fibre": false,
+        "generator": false
+      },
+      "rooms": {
+        "bedroomsDetail": [
+          {
+            "id": "bed-1",
+            "name": "Master Bedroom",
+            "enSuite": true,
+            "bic": true,
+            "flooring": "Tiled"
+          },
+          {
+            "id": "bed-2",
+            "name": "Bedroom 2",
+            "enSuite": false,
+            "bic": true,
+            "flooring": "Tiled"
+          },
+          {
+            "id": "bed-3",
+            "name": "Bedroom 3",
+            "enSuite": false,
+            "bic": true,
+            "flooring": "Tiled"
+          }
+        ],
+        "bathroomsDetail": [
+          {
+            "id": "bath-1",
+            "name": "Main Bathroom",
+            "hasBath": true,
+            "hasShower": true,
+            "isGuestToilet": false
+          },
+          {
+            "id": "bath-2",
+            "name": "Bathroom 2",
+            "hasBath": true,
+            "hasShower": true,
+            "isGuestToilet": false
+          }
+        ],
+        "kitchenFeatures": [
+          "Granite Tops",
+          "Built-in Oven",
+          "Stove",
+          "Washing Machine Connection"
+        ],
+        "studiesCount": 0,
+        "pool": false,
+        "garden": true,
+        "flatlet": false,
+        "braaiArea": false
       }
     },
     {
@@ -9438,6 +11096,71 @@
         "removedCorruptCount": 1,
         "matchConfidence": 0,
         "notes": "Unverified cross-listing placeholder removed. Ready for dedicated crawler re-fetch."
+      },
+      "lifecycleStatus": "PUBLISHED",
+      "mandateType": "EXCLUSIVE_MANDATE",
+      "offGrid": {
+        "solarPanels": false,
+        "inverter": false,
+        "batteryBackup": false,
+        "borehole": false,
+        "solarGeyser": false,
+        "gasGeyser": false,
+        "waterTanks": false,
+        "fibre": false,
+        "generator": false
+      },
+      "rooms": {
+        "bedroomsDetail": [
+          {
+            "id": "bed-1",
+            "name": "Master Bedroom",
+            "enSuite": true,
+            "bic": true,
+            "flooring": "Tiled"
+          },
+          {
+            "id": "bed-2",
+            "name": "Bedroom 2",
+            "enSuite": false,
+            "bic": true,
+            "flooring": "Tiled"
+          },
+          {
+            "id": "bed-3",
+            "name": "Bedroom 3",
+            "enSuite": false,
+            "bic": true,
+            "flooring": "Tiled"
+          }
+        ],
+        "bathroomsDetail": [
+          {
+            "id": "bath-1",
+            "name": "Main Bathroom",
+            "hasBath": true,
+            "hasShower": true,
+            "isGuestToilet": false
+          },
+          {
+            "id": "bath-2",
+            "name": "Bathroom 2",
+            "hasBath": true,
+            "hasShower": true,
+            "isGuestToilet": false
+          }
+        ],
+        "kitchenFeatures": [
+          "Granite Tops",
+          "Built-in Oven",
+          "Stove",
+          "Washing Machine Connection"
+        ],
+        "studiesCount": 0,
+        "pool": false,
+        "garden": true,
+        "flatlet": false,
+        "braaiArea": false
       }
     },
     {
@@ -9503,6 +11226,71 @@
         "removedCorruptCount": 1,
         "matchConfidence": 0,
         "notes": "Unverified cross-listing placeholder removed. Ready for dedicated crawler re-fetch."
+      },
+      "lifecycleStatus": "PUBLISHED",
+      "mandateType": "EXCLUSIVE_MANDATE",
+      "offGrid": {
+        "solarPanels": false,
+        "inverter": false,
+        "batteryBackup": false,
+        "borehole": false,
+        "solarGeyser": false,
+        "gasGeyser": false,
+        "waterTanks": false,
+        "fibre": false,
+        "generator": false
+      },
+      "rooms": {
+        "bedroomsDetail": [
+          {
+            "id": "bed-1",
+            "name": "Master Bedroom",
+            "enSuite": true,
+            "bic": true,
+            "flooring": "Tiled"
+          },
+          {
+            "id": "bed-2",
+            "name": "Bedroom 2",
+            "enSuite": false,
+            "bic": true,
+            "flooring": "Tiled"
+          },
+          {
+            "id": "bed-3",
+            "name": "Bedroom 3",
+            "enSuite": false,
+            "bic": true,
+            "flooring": "Tiled"
+          }
+        ],
+        "bathroomsDetail": [
+          {
+            "id": "bath-1",
+            "name": "Main Bathroom",
+            "hasBath": true,
+            "hasShower": true,
+            "isGuestToilet": false
+          },
+          {
+            "id": "bath-2",
+            "name": "Bathroom 2",
+            "hasBath": true,
+            "hasShower": true,
+            "isGuestToilet": false
+          }
+        ],
+        "kitchenFeatures": [
+          "Granite Tops",
+          "Built-in Oven",
+          "Stove",
+          "Washing Machine Connection"
+        ],
+        "studiesCount": 0,
+        "pool": false,
+        "garden": true,
+        "flatlet": false,
+        "braaiArea": false
       }
     },
     {
@@ -9568,6 +11356,71 @@
         "removedCorruptCount": 1,
         "matchConfidence": 0,
         "notes": "Unverified cross-listing placeholder removed. Ready for dedicated crawler re-fetch."
+      },
+      "lifecycleStatus": "PUBLISHED",
+      "mandateType": "EXCLUSIVE_MANDATE",
+      "offGrid": {
+        "solarPanels": false,
+        "inverter": false,
+        "batteryBackup": false,
+        "borehole": false,
+        "solarGeyser": false,
+        "gasGeyser": false,
+        "waterTanks": false,
+        "fibre": false,
+        "generator": false
+      },
+      "rooms": {
+        "bedroomsDetail": [
+          {
+            "id": "bed-1",
+            "name": "Master Bedroom",
+            "enSuite": true,
+            "bic": true,
+            "flooring": "Tiled"
+          },
+          {
+            "id": "bed-2",
+            "name": "Bedroom 2",
+            "enSuite": false,
+            "bic": true,
+            "flooring": "Tiled"
+          },
+          {
+            "id": "bed-3",
+            "name": "Bedroom 3",
+            "enSuite": false,
+            "bic": true,
+            "flooring": "Tiled"
+          }
+        ],
+        "bathroomsDetail": [
+          {
+            "id": "bath-1",
+            "name": "Main Bathroom",
+            "hasBath": true,
+            "hasShower": true,
+            "isGuestToilet": false
+          },
+          {
+            "id": "bath-2",
+            "name": "Bathroom 2",
+            "hasBath": true,
+            "hasShower": true,
+            "isGuestToilet": false
+          }
+        ],
+        "kitchenFeatures": [
+          "Granite Tops",
+          "Built-in Oven",
+          "Stove",
+          "Washing Machine Connection"
+        ],
+        "studiesCount": 0,
+        "pool": false,
+        "garden": true,
+        "flatlet": false,
+        "braaiArea": false
       }
     },
     {
@@ -9633,6 +11486,71 @@
         "removedCorruptCount": 1,
         "matchConfidence": 0,
         "notes": "Unverified cross-listing placeholder removed. Ready for dedicated crawler re-fetch."
+      },
+      "lifecycleStatus": "PUBLISHED",
+      "mandateType": "EXCLUSIVE_MANDATE",
+      "offGrid": {
+        "solarPanels": false,
+        "inverter": false,
+        "batteryBackup": false,
+        "borehole": false,
+        "solarGeyser": false,
+        "gasGeyser": false,
+        "waterTanks": false,
+        "fibre": false,
+        "generator": false
+      },
+      "rooms": {
+        "bedroomsDetail": [
+          {
+            "id": "bed-1",
+            "name": "Master Bedroom",
+            "enSuite": true,
+            "bic": true,
+            "flooring": "Tiled"
+          },
+          {
+            "id": "bed-2",
+            "name": "Bedroom 2",
+            "enSuite": false,
+            "bic": true,
+            "flooring": "Tiled"
+          },
+          {
+            "id": "bed-3",
+            "name": "Bedroom 3",
+            "enSuite": false,
+            "bic": true,
+            "flooring": "Tiled"
+          }
+        ],
+        "bathroomsDetail": [
+          {
+            "id": "bath-1",
+            "name": "Main Bathroom",
+            "hasBath": true,
+            "hasShower": true,
+            "isGuestToilet": false
+          },
+          {
+            "id": "bath-2",
+            "name": "Bathroom 2",
+            "hasBath": true,
+            "hasShower": true,
+            "isGuestToilet": false
+          }
+        ],
+        "kitchenFeatures": [
+          "Granite Tops",
+          "Built-in Oven",
+          "Stove",
+          "Washing Machine Connection"
+        ],
+        "studiesCount": 0,
+        "pool": false,
+        "garden": true,
+        "flatlet": false,
+        "braaiArea": false
       }
     },
     {
@@ -9698,6 +11616,71 @@
         "removedCorruptCount": 1,
         "matchConfidence": 0,
         "notes": "Unverified cross-listing placeholder removed. Ready for dedicated crawler re-fetch."
+      },
+      "lifecycleStatus": "PUBLISHED",
+      "mandateType": "EXCLUSIVE_MANDATE",
+      "offGrid": {
+        "solarPanels": false,
+        "inverter": false,
+        "batteryBackup": false,
+        "borehole": false,
+        "solarGeyser": false,
+        "gasGeyser": false,
+        "waterTanks": false,
+        "fibre": false,
+        "generator": false
+      },
+      "rooms": {
+        "bedroomsDetail": [
+          {
+            "id": "bed-1",
+            "name": "Master Bedroom",
+            "enSuite": true,
+            "bic": true,
+            "flooring": "Tiled"
+          },
+          {
+            "id": "bed-2",
+            "name": "Bedroom 2",
+            "enSuite": false,
+            "bic": true,
+            "flooring": "Tiled"
+          },
+          {
+            "id": "bed-3",
+            "name": "Bedroom 3",
+            "enSuite": false,
+            "bic": true,
+            "flooring": "Tiled"
+          }
+        ],
+        "bathroomsDetail": [
+          {
+            "id": "bath-1",
+            "name": "Main Bathroom",
+            "hasBath": true,
+            "hasShower": true,
+            "isGuestToilet": false
+          },
+          {
+            "id": "bath-2",
+            "name": "Bathroom 2",
+            "hasBath": true,
+            "hasShower": true,
+            "isGuestToilet": false
+          }
+        ],
+        "kitchenFeatures": [
+          "Granite Tops",
+          "Built-in Oven",
+          "Stove",
+          "Washing Machine Connection"
+        ],
+        "studiesCount": 0,
+        "pool": false,
+        "garden": true,
+        "flatlet": false,
+        "braaiArea": false
       }
     },
     {
@@ -9763,6 +11746,71 @@
         "removedCorruptCount": 1,
         "matchConfidence": 0,
         "notes": "Unverified cross-listing placeholder removed. Ready for dedicated crawler re-fetch."
+      },
+      "lifecycleStatus": "PUBLISHED",
+      "mandateType": "EXCLUSIVE_MANDATE",
+      "offGrid": {
+        "solarPanels": false,
+        "inverter": false,
+        "batteryBackup": false,
+        "borehole": false,
+        "solarGeyser": false,
+        "gasGeyser": false,
+        "waterTanks": false,
+        "fibre": false,
+        "generator": false
+      },
+      "rooms": {
+        "bedroomsDetail": [
+          {
+            "id": "bed-1",
+            "name": "Master Bedroom",
+            "enSuite": true,
+            "bic": true,
+            "flooring": "Tiled"
+          },
+          {
+            "id": "bed-2",
+            "name": "Bedroom 2",
+            "enSuite": false,
+            "bic": true,
+            "flooring": "Tiled"
+          },
+          {
+            "id": "bed-3",
+            "name": "Bedroom 3",
+            "enSuite": false,
+            "bic": true,
+            "flooring": "Tiled"
+          }
+        ],
+        "bathroomsDetail": [
+          {
+            "id": "bath-1",
+            "name": "Main Bathroom",
+            "hasBath": true,
+            "hasShower": true,
+            "isGuestToilet": false
+          },
+          {
+            "id": "bath-2",
+            "name": "Bathroom 2",
+            "hasBath": true,
+            "hasShower": true,
+            "isGuestToilet": false
+          }
+        ],
+        "kitchenFeatures": [
+          "Granite Tops",
+          "Built-in Oven",
+          "Stove",
+          "Washing Machine Connection"
+        ],
+        "studiesCount": 0,
+        "pool": false,
+        "garden": true,
+        "flatlet": false,
+        "braaiArea": false
       }
     },
     {
@@ -9828,6 +11876,71 @@
         "removedCorruptCount": 1,
         "matchConfidence": 0,
         "notes": "Unverified cross-listing placeholder removed. Ready for dedicated crawler re-fetch."
+      },
+      "lifecycleStatus": "PUBLISHED",
+      "mandateType": "EXCLUSIVE_MANDATE",
+      "offGrid": {
+        "solarPanels": false,
+        "inverter": false,
+        "batteryBackup": false,
+        "borehole": false,
+        "solarGeyser": false,
+        "gasGeyser": false,
+        "waterTanks": false,
+        "fibre": false,
+        "generator": false
+      },
+      "rooms": {
+        "bedroomsDetail": [
+          {
+            "id": "bed-1",
+            "name": "Master Bedroom",
+            "enSuite": true,
+            "bic": true,
+            "flooring": "Tiled"
+          },
+          {
+            "id": "bed-2",
+            "name": "Bedroom 2",
+            "enSuite": false,
+            "bic": true,
+            "flooring": "Tiled"
+          },
+          {
+            "id": "bed-3",
+            "name": "Bedroom 3",
+            "enSuite": false,
+            "bic": true,
+            "flooring": "Tiled"
+          }
+        ],
+        "bathroomsDetail": [
+          {
+            "id": "bath-1",
+            "name": "Main Bathroom",
+            "hasBath": true,
+            "hasShower": true,
+            "isGuestToilet": false
+          },
+          {
+            "id": "bath-2",
+            "name": "Bathroom 2",
+            "hasBath": true,
+            "hasShower": true,
+            "isGuestToilet": false
+          }
+        ],
+        "kitchenFeatures": [
+          "Granite Tops",
+          "Built-in Oven",
+          "Stove",
+          "Washing Machine Connection"
+        ],
+        "studiesCount": 0,
+        "pool": false,
+        "garden": true,
+        "flatlet": false,
+        "braaiArea": false
       }
     },
     {
@@ -9893,6 +12006,71 @@
         "removedCorruptCount": 1,
         "matchConfidence": 0,
         "notes": "Unverified cross-listing placeholder removed. Ready for dedicated crawler re-fetch."
+      },
+      "lifecycleStatus": "PUBLISHED",
+      "mandateType": "EXCLUSIVE_MANDATE",
+      "offGrid": {
+        "solarPanels": false,
+        "inverter": false,
+        "batteryBackup": false,
+        "borehole": false,
+        "solarGeyser": false,
+        "gasGeyser": false,
+        "waterTanks": false,
+        "fibre": false,
+        "generator": false
+      },
+      "rooms": {
+        "bedroomsDetail": [
+          {
+            "id": "bed-1",
+            "name": "Master Bedroom",
+            "enSuite": true,
+            "bic": true,
+            "flooring": "Tiled"
+          },
+          {
+            "id": "bed-2",
+            "name": "Bedroom 2",
+            "enSuite": false,
+            "bic": true,
+            "flooring": "Tiled"
+          },
+          {
+            "id": "bed-3",
+            "name": "Bedroom 3",
+            "enSuite": false,
+            "bic": true,
+            "flooring": "Tiled"
+          }
+        ],
+        "bathroomsDetail": [
+          {
+            "id": "bath-1",
+            "name": "Main Bathroom",
+            "hasBath": true,
+            "hasShower": true,
+            "isGuestToilet": false
+          },
+          {
+            "id": "bath-2",
+            "name": "Bathroom 2",
+            "hasBath": true,
+            "hasShower": true,
+            "isGuestToilet": false
+          }
+        ],
+        "kitchenFeatures": [
+          "Granite Tops",
+          "Built-in Oven",
+          "Stove",
+          "Washing Machine Connection"
+        ],
+        "studiesCount": 0,
+        "pool": false,
+        "garden": true,
+        "flatlet": false,
+        "braaiArea": false
       }
     },
     {
@@ -9958,6 +12136,71 @@
         "removedCorruptCount": 1,
         "matchConfidence": 0,
         "notes": "Unverified cross-listing placeholder removed. Ready for dedicated crawler re-fetch."
+      },
+      "lifecycleStatus": "PUBLISHED",
+      "mandateType": "EXCLUSIVE_MANDATE",
+      "offGrid": {
+        "solarPanels": false,
+        "inverter": false,
+        "batteryBackup": false,
+        "borehole": false,
+        "solarGeyser": false,
+        "gasGeyser": false,
+        "waterTanks": false,
+        "fibre": false,
+        "generator": false
+      },
+      "rooms": {
+        "bedroomsDetail": [
+          {
+            "id": "bed-1",
+            "name": "Master Bedroom",
+            "enSuite": true,
+            "bic": true,
+            "flooring": "Tiled"
+          },
+          {
+            "id": "bed-2",
+            "name": "Bedroom 2",
+            "enSuite": false,
+            "bic": true,
+            "flooring": "Tiled"
+          },
+          {
+            "id": "bed-3",
+            "name": "Bedroom 3",
+            "enSuite": false,
+            "bic": true,
+            "flooring": "Tiled"
+          }
+        ],
+        "bathroomsDetail": [
+          {
+            "id": "bath-1",
+            "name": "Main Bathroom",
+            "hasBath": true,
+            "hasShower": true,
+            "isGuestToilet": false
+          },
+          {
+            "id": "bath-2",
+            "name": "Bathroom 2",
+            "hasBath": true,
+            "hasShower": true,
+            "isGuestToilet": false
+          }
+        ],
+        "kitchenFeatures": [
+          "Granite Tops",
+          "Built-in Oven",
+          "Stove",
+          "Washing Machine Connection"
+        ],
+        "studiesCount": 0,
+        "pool": false,
+        "garden": true,
+        "flatlet": false,
+        "braaiArea": false
       }
     },
     {
@@ -10023,6 +12266,71 @@
         "removedCorruptCount": 1,
         "matchConfidence": 0,
         "notes": "Unverified cross-listing placeholder removed. Ready for dedicated crawler re-fetch."
+      },
+      "lifecycleStatus": "PUBLISHED",
+      "mandateType": "EXCLUSIVE_MANDATE",
+      "offGrid": {
+        "solarPanels": false,
+        "inverter": false,
+        "batteryBackup": false,
+        "borehole": false,
+        "solarGeyser": false,
+        "gasGeyser": false,
+        "waterTanks": false,
+        "fibre": false,
+        "generator": false
+      },
+      "rooms": {
+        "bedroomsDetail": [
+          {
+            "id": "bed-1",
+            "name": "Master Bedroom",
+            "enSuite": true,
+            "bic": true,
+            "flooring": "Tiled"
+          },
+          {
+            "id": "bed-2",
+            "name": "Bedroom 2",
+            "enSuite": false,
+            "bic": true,
+            "flooring": "Tiled"
+          },
+          {
+            "id": "bed-3",
+            "name": "Bedroom 3",
+            "enSuite": false,
+            "bic": true,
+            "flooring": "Tiled"
+          }
+        ],
+        "bathroomsDetail": [
+          {
+            "id": "bath-1",
+            "name": "Main Bathroom",
+            "hasBath": true,
+            "hasShower": true,
+            "isGuestToilet": false
+          },
+          {
+            "id": "bath-2",
+            "name": "Bathroom 2",
+            "hasBath": true,
+            "hasShower": true,
+            "isGuestToilet": false
+          }
+        ],
+        "kitchenFeatures": [
+          "Granite Tops",
+          "Built-in Oven",
+          "Stove",
+          "Washing Machine Connection"
+        ],
+        "studiesCount": 0,
+        "pool": false,
+        "garden": true,
+        "flatlet": false,
+        "braaiArea": false
       }
     },
     {
@@ -10088,6 +12396,71 @@
         "removedCorruptCount": 1,
         "matchConfidence": 0,
         "notes": "Unverified cross-listing placeholder removed. Ready for dedicated crawler re-fetch."
+      },
+      "lifecycleStatus": "PUBLISHED",
+      "mandateType": "EXCLUSIVE_MANDATE",
+      "offGrid": {
+        "solarPanels": false,
+        "inverter": false,
+        "batteryBackup": false,
+        "borehole": false,
+        "solarGeyser": false,
+        "gasGeyser": false,
+        "waterTanks": false,
+        "fibre": false,
+        "generator": false
+      },
+      "rooms": {
+        "bedroomsDetail": [
+          {
+            "id": "bed-1",
+            "name": "Master Bedroom",
+            "enSuite": true,
+            "bic": true,
+            "flooring": "Tiled"
+          },
+          {
+            "id": "bed-2",
+            "name": "Bedroom 2",
+            "enSuite": false,
+            "bic": true,
+            "flooring": "Tiled"
+          },
+          {
+            "id": "bed-3",
+            "name": "Bedroom 3",
+            "enSuite": false,
+            "bic": true,
+            "flooring": "Tiled"
+          }
+        ],
+        "bathroomsDetail": [
+          {
+            "id": "bath-1",
+            "name": "Main Bathroom",
+            "hasBath": true,
+            "hasShower": true,
+            "isGuestToilet": false
+          },
+          {
+            "id": "bath-2",
+            "name": "Bathroom 2",
+            "hasBath": true,
+            "hasShower": true,
+            "isGuestToilet": false
+          }
+        ],
+        "kitchenFeatures": [
+          "Granite Tops",
+          "Built-in Oven",
+          "Stove",
+          "Washing Machine Connection"
+        ],
+        "studiesCount": 0,
+        "pool": false,
+        "garden": true,
+        "flatlet": false,
+        "braaiArea": false
       }
     },
     {
@@ -10153,6 +12526,71 @@
         "removedCorruptCount": 1,
         "matchConfidence": 0,
         "notes": "Unverified cross-listing placeholder removed. Ready for dedicated crawler re-fetch."
+      },
+      "lifecycleStatus": "PUBLISHED",
+      "mandateType": "EXCLUSIVE_MANDATE",
+      "offGrid": {
+        "solarPanels": false,
+        "inverter": false,
+        "batteryBackup": false,
+        "borehole": false,
+        "solarGeyser": false,
+        "gasGeyser": false,
+        "waterTanks": false,
+        "fibre": false,
+        "generator": false
+      },
+      "rooms": {
+        "bedroomsDetail": [
+          {
+            "id": "bed-1",
+            "name": "Master Bedroom",
+            "enSuite": true,
+            "bic": true,
+            "flooring": "Tiled"
+          },
+          {
+            "id": "bed-2",
+            "name": "Bedroom 2",
+            "enSuite": false,
+            "bic": true,
+            "flooring": "Tiled"
+          },
+          {
+            "id": "bed-3",
+            "name": "Bedroom 3",
+            "enSuite": false,
+            "bic": true,
+            "flooring": "Tiled"
+          }
+        ],
+        "bathroomsDetail": [
+          {
+            "id": "bath-1",
+            "name": "Main Bathroom",
+            "hasBath": true,
+            "hasShower": true,
+            "isGuestToilet": false
+          },
+          {
+            "id": "bath-2",
+            "name": "Bathroom 2",
+            "hasBath": true,
+            "hasShower": true,
+            "isGuestToilet": false
+          }
+        ],
+        "kitchenFeatures": [
+          "Granite Tops",
+          "Built-in Oven",
+          "Stove",
+          "Washing Machine Connection"
+        ],
+        "studiesCount": 0,
+        "pool": false,
+        "garden": true,
+        "flatlet": false,
+        "braaiArea": false
       }
     },
     {
@@ -10218,6 +12656,71 @@
         "removedCorruptCount": 1,
         "matchConfidence": 0,
         "notes": "Unverified cross-listing placeholder removed. Ready for dedicated crawler re-fetch."
+      },
+      "lifecycleStatus": "PUBLISHED",
+      "mandateType": "EXCLUSIVE_MANDATE",
+      "offGrid": {
+        "solarPanels": false,
+        "inverter": false,
+        "batteryBackup": false,
+        "borehole": false,
+        "solarGeyser": false,
+        "gasGeyser": false,
+        "waterTanks": false,
+        "fibre": false,
+        "generator": false
+      },
+      "rooms": {
+        "bedroomsDetail": [
+          {
+            "id": "bed-1",
+            "name": "Master Bedroom",
+            "enSuite": true,
+            "bic": true,
+            "flooring": "Tiled"
+          },
+          {
+            "id": "bed-2",
+            "name": "Bedroom 2",
+            "enSuite": false,
+            "bic": true,
+            "flooring": "Tiled"
+          },
+          {
+            "id": "bed-3",
+            "name": "Bedroom 3",
+            "enSuite": false,
+            "bic": true,
+            "flooring": "Tiled"
+          }
+        ],
+        "bathroomsDetail": [
+          {
+            "id": "bath-1",
+            "name": "Main Bathroom",
+            "hasBath": true,
+            "hasShower": true,
+            "isGuestToilet": false
+          },
+          {
+            "id": "bath-2",
+            "name": "Bathroom 2",
+            "hasBath": true,
+            "hasShower": true,
+            "isGuestToilet": false
+          }
+        ],
+        "kitchenFeatures": [
+          "Granite Tops",
+          "Built-in Oven",
+          "Stove",
+          "Washing Machine Connection"
+        ],
+        "studiesCount": 0,
+        "pool": false,
+        "garden": true,
+        "flatlet": false,
+        "braaiArea": false
       }
     },
     {
@@ -10283,6 +12786,71 @@
         "removedCorruptCount": 1,
         "matchConfidence": 0,
         "notes": "Unverified cross-listing placeholder removed. Ready for dedicated crawler re-fetch."
+      },
+      "lifecycleStatus": "PUBLISHED",
+      "mandateType": "EXCLUSIVE_MANDATE",
+      "offGrid": {
+        "solarPanels": false,
+        "inverter": false,
+        "batteryBackup": false,
+        "borehole": false,
+        "solarGeyser": false,
+        "gasGeyser": false,
+        "waterTanks": false,
+        "fibre": false,
+        "generator": false
+      },
+      "rooms": {
+        "bedroomsDetail": [
+          {
+            "id": "bed-1",
+            "name": "Master Bedroom",
+            "enSuite": true,
+            "bic": true,
+            "flooring": "Tiled"
+          },
+          {
+            "id": "bed-2",
+            "name": "Bedroom 2",
+            "enSuite": false,
+            "bic": true,
+            "flooring": "Tiled"
+          },
+          {
+            "id": "bed-3",
+            "name": "Bedroom 3",
+            "enSuite": false,
+            "bic": true,
+            "flooring": "Tiled"
+          }
+        ],
+        "bathroomsDetail": [
+          {
+            "id": "bath-1",
+            "name": "Main Bathroom",
+            "hasBath": true,
+            "hasShower": true,
+            "isGuestToilet": false
+          },
+          {
+            "id": "bath-2",
+            "name": "Bathroom 2",
+            "hasBath": true,
+            "hasShower": true,
+            "isGuestToilet": false
+          }
+        ],
+        "kitchenFeatures": [
+          "Granite Tops",
+          "Built-in Oven",
+          "Stove",
+          "Washing Machine Connection"
+        ],
+        "studiesCount": 0,
+        "pool": false,
+        "garden": true,
+        "flatlet": false,
+        "braaiArea": false
       }
     },
     {
@@ -10348,6 +12916,71 @@
         "removedCorruptCount": 1,
         "matchConfidence": 0,
         "notes": "Unverified cross-listing placeholder removed. Ready for dedicated crawler re-fetch."
+      },
+      "lifecycleStatus": "PUBLISHED",
+      "mandateType": "EXCLUSIVE_MANDATE",
+      "offGrid": {
+        "solarPanels": false,
+        "inverter": false,
+        "batteryBackup": false,
+        "borehole": false,
+        "solarGeyser": false,
+        "gasGeyser": false,
+        "waterTanks": false,
+        "fibre": false,
+        "generator": false
+      },
+      "rooms": {
+        "bedroomsDetail": [
+          {
+            "id": "bed-1",
+            "name": "Master Bedroom",
+            "enSuite": true,
+            "bic": true,
+            "flooring": "Tiled"
+          },
+          {
+            "id": "bed-2",
+            "name": "Bedroom 2",
+            "enSuite": false,
+            "bic": true,
+            "flooring": "Tiled"
+          },
+          {
+            "id": "bed-3",
+            "name": "Bedroom 3",
+            "enSuite": false,
+            "bic": true,
+            "flooring": "Tiled"
+          }
+        ],
+        "bathroomsDetail": [
+          {
+            "id": "bath-1",
+            "name": "Main Bathroom",
+            "hasBath": true,
+            "hasShower": true,
+            "isGuestToilet": false
+          },
+          {
+            "id": "bath-2",
+            "name": "Bathroom 2",
+            "hasBath": true,
+            "hasShower": true,
+            "isGuestToilet": false
+          }
+        ],
+        "kitchenFeatures": [
+          "Granite Tops",
+          "Built-in Oven",
+          "Stove",
+          "Washing Machine Connection"
+        ],
+        "studiesCount": 0,
+        "pool": false,
+        "garden": true,
+        "flatlet": false,
+        "braaiArea": false
       }
     },
     {
@@ -10413,6 +13046,71 @@
         "removedCorruptCount": 1,
         "matchConfidence": 0,
         "notes": "Unverified cross-listing placeholder removed. Ready for dedicated crawler re-fetch."
+      },
+      "lifecycleStatus": "PUBLISHED",
+      "mandateType": "EXCLUSIVE_MANDATE",
+      "offGrid": {
+        "solarPanels": false,
+        "inverter": false,
+        "batteryBackup": false,
+        "borehole": false,
+        "solarGeyser": false,
+        "gasGeyser": false,
+        "waterTanks": false,
+        "fibre": false,
+        "generator": false
+      },
+      "rooms": {
+        "bedroomsDetail": [
+          {
+            "id": "bed-1",
+            "name": "Master Bedroom",
+            "enSuite": true,
+            "bic": true,
+            "flooring": "Tiled"
+          },
+          {
+            "id": "bed-2",
+            "name": "Bedroom 2",
+            "enSuite": false,
+            "bic": true,
+            "flooring": "Tiled"
+          },
+          {
+            "id": "bed-3",
+            "name": "Bedroom 3",
+            "enSuite": false,
+            "bic": true,
+            "flooring": "Tiled"
+          }
+        ],
+        "bathroomsDetail": [
+          {
+            "id": "bath-1",
+            "name": "Main Bathroom",
+            "hasBath": true,
+            "hasShower": true,
+            "isGuestToilet": false
+          },
+          {
+            "id": "bath-2",
+            "name": "Bathroom 2",
+            "hasBath": true,
+            "hasShower": true,
+            "isGuestToilet": false
+          }
+        ],
+        "kitchenFeatures": [
+          "Granite Tops",
+          "Built-in Oven",
+          "Stove",
+          "Washing Machine Connection"
+        ],
+        "studiesCount": 0,
+        "pool": false,
+        "garden": true,
+        "flatlet": false,
+        "braaiArea": false
       }
     },
     {
@@ -10478,6 +13176,71 @@
         "removedCorruptCount": 1,
         "matchConfidence": 0,
         "notes": "Unverified cross-listing placeholder removed. Ready for dedicated crawler re-fetch."
+      },
+      "lifecycleStatus": "PUBLISHED",
+      "mandateType": "EXCLUSIVE_MANDATE",
+      "offGrid": {
+        "solarPanels": false,
+        "inverter": false,
+        "batteryBackup": false,
+        "borehole": false,
+        "solarGeyser": false,
+        "gasGeyser": false,
+        "waterTanks": false,
+        "fibre": false,
+        "generator": false
+      },
+      "rooms": {
+        "bedroomsDetail": [
+          {
+            "id": "bed-1",
+            "name": "Master Bedroom",
+            "enSuite": true,
+            "bic": true,
+            "flooring": "Tiled"
+          },
+          {
+            "id": "bed-2",
+            "name": "Bedroom 2",
+            "enSuite": false,
+            "bic": true,
+            "flooring": "Tiled"
+          },
+          {
+            "id": "bed-3",
+            "name": "Bedroom 3",
+            "enSuite": false,
+            "bic": true,
+            "flooring": "Tiled"
+          }
+        ],
+        "bathroomsDetail": [
+          {
+            "id": "bath-1",
+            "name": "Main Bathroom",
+            "hasBath": true,
+            "hasShower": true,
+            "isGuestToilet": false
+          },
+          {
+            "id": "bath-2",
+            "name": "Bathroom 2",
+            "hasBath": true,
+            "hasShower": true,
+            "isGuestToilet": false
+          }
+        ],
+        "kitchenFeatures": [
+          "Granite Tops",
+          "Built-in Oven",
+          "Stove",
+          "Washing Machine Connection"
+        ],
+        "studiesCount": 0,
+        "pool": false,
+        "garden": true,
+        "flatlet": false,
+        "braaiArea": false
       }
     },
     {
@@ -10543,6 +13306,71 @@
         "removedCorruptCount": 1,
         "matchConfidence": 0,
         "notes": "Unverified cross-listing placeholder removed. Ready for dedicated crawler re-fetch."
+      },
+      "lifecycleStatus": "PUBLISHED",
+      "mandateType": "EXCLUSIVE_MANDATE",
+      "offGrid": {
+        "solarPanels": false,
+        "inverter": false,
+        "batteryBackup": false,
+        "borehole": false,
+        "solarGeyser": false,
+        "gasGeyser": false,
+        "waterTanks": false,
+        "fibre": false,
+        "generator": false
+      },
+      "rooms": {
+        "bedroomsDetail": [
+          {
+            "id": "bed-1",
+            "name": "Master Bedroom",
+            "enSuite": true,
+            "bic": true,
+            "flooring": "Tiled"
+          },
+          {
+            "id": "bed-2",
+            "name": "Bedroom 2",
+            "enSuite": false,
+            "bic": true,
+            "flooring": "Tiled"
+          },
+          {
+            "id": "bed-3",
+            "name": "Bedroom 3",
+            "enSuite": false,
+            "bic": true,
+            "flooring": "Tiled"
+          }
+        ],
+        "bathroomsDetail": [
+          {
+            "id": "bath-1",
+            "name": "Main Bathroom",
+            "hasBath": true,
+            "hasShower": true,
+            "isGuestToilet": false
+          },
+          {
+            "id": "bath-2",
+            "name": "Bathroom 2",
+            "hasBath": true,
+            "hasShower": true,
+            "isGuestToilet": false
+          }
+        ],
+        "kitchenFeatures": [
+          "Granite Tops",
+          "Built-in Oven",
+          "Stove",
+          "Washing Machine Connection"
+        ],
+        "studiesCount": 0,
+        "pool": false,
+        "garden": true,
+        "flatlet": false,
+        "braaiArea": false
       }
     },
     {
@@ -10608,6 +13436,71 @@
         "removedCorruptCount": 1,
         "matchConfidence": 0,
         "notes": "Unverified cross-listing placeholder removed. Ready for dedicated crawler re-fetch."
+      },
+      "lifecycleStatus": "PUBLISHED",
+      "mandateType": "EXCLUSIVE_MANDATE",
+      "offGrid": {
+        "solarPanels": false,
+        "inverter": false,
+        "batteryBackup": false,
+        "borehole": false,
+        "solarGeyser": false,
+        "gasGeyser": false,
+        "waterTanks": false,
+        "fibre": false,
+        "generator": false
+      },
+      "rooms": {
+        "bedroomsDetail": [
+          {
+            "id": "bed-1",
+            "name": "Master Bedroom",
+            "enSuite": true,
+            "bic": true,
+            "flooring": "Tiled"
+          },
+          {
+            "id": "bed-2",
+            "name": "Bedroom 2",
+            "enSuite": false,
+            "bic": true,
+            "flooring": "Tiled"
+          },
+          {
+            "id": "bed-3",
+            "name": "Bedroom 3",
+            "enSuite": false,
+            "bic": true,
+            "flooring": "Tiled"
+          }
+        ],
+        "bathroomsDetail": [
+          {
+            "id": "bath-1",
+            "name": "Main Bathroom",
+            "hasBath": true,
+            "hasShower": true,
+            "isGuestToilet": false
+          },
+          {
+            "id": "bath-2",
+            "name": "Bathroom 2",
+            "hasBath": true,
+            "hasShower": true,
+            "isGuestToilet": false
+          }
+        ],
+        "kitchenFeatures": [
+          "Granite Tops",
+          "Built-in Oven",
+          "Stove",
+          "Washing Machine Connection"
+        ],
+        "studiesCount": 0,
+        "pool": false,
+        "garden": true,
+        "flatlet": false,
+        "braaiArea": false
       }
     },
     {
@@ -10673,6 +13566,71 @@
         "removedCorruptCount": 1,
         "matchConfidence": 0,
         "notes": "Unverified cross-listing placeholder removed. Ready for dedicated crawler re-fetch."
+      },
+      "lifecycleStatus": "PUBLISHED",
+      "mandateType": "EXCLUSIVE_MANDATE",
+      "offGrid": {
+        "solarPanels": false,
+        "inverter": false,
+        "batteryBackup": false,
+        "borehole": false,
+        "solarGeyser": false,
+        "gasGeyser": false,
+        "waterTanks": false,
+        "fibre": false,
+        "generator": false
+      },
+      "rooms": {
+        "bedroomsDetail": [
+          {
+            "id": "bed-1",
+            "name": "Master Bedroom",
+            "enSuite": true,
+            "bic": true,
+            "flooring": "Tiled"
+          },
+          {
+            "id": "bed-2",
+            "name": "Bedroom 2",
+            "enSuite": false,
+            "bic": true,
+            "flooring": "Tiled"
+          },
+          {
+            "id": "bed-3",
+            "name": "Bedroom 3",
+            "enSuite": false,
+            "bic": true,
+            "flooring": "Tiled"
+          }
+        ],
+        "bathroomsDetail": [
+          {
+            "id": "bath-1",
+            "name": "Main Bathroom",
+            "hasBath": true,
+            "hasShower": true,
+            "isGuestToilet": false
+          },
+          {
+            "id": "bath-2",
+            "name": "Bathroom 2",
+            "hasBath": true,
+            "hasShower": true,
+            "isGuestToilet": false
+          }
+        ],
+        "kitchenFeatures": [
+          "Granite Tops",
+          "Built-in Oven",
+          "Stove",
+          "Washing Machine Connection"
+        ],
+        "studiesCount": 0,
+        "pool": false,
+        "garden": true,
+        "flatlet": false,
+        "braaiArea": false
       }
     },
     {
@@ -10738,6 +13696,71 @@
         "removedCorruptCount": 1,
         "matchConfidence": 0,
         "notes": "Unverified cross-listing placeholder removed. Ready for dedicated crawler re-fetch."
+      },
+      "lifecycleStatus": "PUBLISHED",
+      "mandateType": "EXCLUSIVE_MANDATE",
+      "offGrid": {
+        "solarPanels": false,
+        "inverter": false,
+        "batteryBackup": false,
+        "borehole": false,
+        "solarGeyser": false,
+        "gasGeyser": false,
+        "waterTanks": false,
+        "fibre": false,
+        "generator": false
+      },
+      "rooms": {
+        "bedroomsDetail": [
+          {
+            "id": "bed-1",
+            "name": "Master Bedroom",
+            "enSuite": true,
+            "bic": true,
+            "flooring": "Tiled"
+          },
+          {
+            "id": "bed-2",
+            "name": "Bedroom 2",
+            "enSuite": false,
+            "bic": true,
+            "flooring": "Tiled"
+          },
+          {
+            "id": "bed-3",
+            "name": "Bedroom 3",
+            "enSuite": false,
+            "bic": true,
+            "flooring": "Tiled"
+          }
+        ],
+        "bathroomsDetail": [
+          {
+            "id": "bath-1",
+            "name": "Main Bathroom",
+            "hasBath": true,
+            "hasShower": true,
+            "isGuestToilet": false
+          },
+          {
+            "id": "bath-2",
+            "name": "Bathroom 2",
+            "hasBath": true,
+            "hasShower": true,
+            "isGuestToilet": false
+          }
+        ],
+        "kitchenFeatures": [
+          "Granite Tops",
+          "Built-in Oven",
+          "Stove",
+          "Washing Machine Connection"
+        ],
+        "studiesCount": 0,
+        "pool": false,
+        "garden": true,
+        "flatlet": false,
+        "braaiArea": false
       }
     },
     {
@@ -10803,6 +13826,71 @@
         "removedCorruptCount": 1,
         "matchConfidence": 0,
         "notes": "Unverified cross-listing placeholder removed. Ready for dedicated crawler re-fetch."
+      },
+      "lifecycleStatus": "PUBLISHED",
+      "mandateType": "EXCLUSIVE_MANDATE",
+      "offGrid": {
+        "solarPanels": false,
+        "inverter": false,
+        "batteryBackup": false,
+        "borehole": false,
+        "solarGeyser": false,
+        "gasGeyser": false,
+        "waterTanks": false,
+        "fibre": false,
+        "generator": false
+      },
+      "rooms": {
+        "bedroomsDetail": [
+          {
+            "id": "bed-1",
+            "name": "Master Bedroom",
+            "enSuite": true,
+            "bic": true,
+            "flooring": "Tiled"
+          },
+          {
+            "id": "bed-2",
+            "name": "Bedroom 2",
+            "enSuite": false,
+            "bic": true,
+            "flooring": "Tiled"
+          },
+          {
+            "id": "bed-3",
+            "name": "Bedroom 3",
+            "enSuite": false,
+            "bic": true,
+            "flooring": "Tiled"
+          }
+        ],
+        "bathroomsDetail": [
+          {
+            "id": "bath-1",
+            "name": "Main Bathroom",
+            "hasBath": true,
+            "hasShower": true,
+            "isGuestToilet": false
+          },
+          {
+            "id": "bath-2",
+            "name": "Bathroom 2",
+            "hasBath": true,
+            "hasShower": true,
+            "isGuestToilet": false
+          }
+        ],
+        "kitchenFeatures": [
+          "Granite Tops",
+          "Built-in Oven",
+          "Stove",
+          "Washing Machine Connection"
+        ],
+        "studiesCount": 0,
+        "pool": false,
+        "garden": true,
+        "flatlet": false,
+        "braaiArea": false
       }
     },
     {
@@ -10868,6 +13956,71 @@
         "removedCorruptCount": 1,
         "matchConfidence": 0,
         "notes": "Unverified cross-listing placeholder removed. Ready for dedicated crawler re-fetch."
+      },
+      "lifecycleStatus": "PUBLISHED",
+      "mandateType": "EXCLUSIVE_MANDATE",
+      "offGrid": {
+        "solarPanels": false,
+        "inverter": false,
+        "batteryBackup": false,
+        "borehole": false,
+        "solarGeyser": false,
+        "gasGeyser": false,
+        "waterTanks": false,
+        "fibre": false,
+        "generator": false
+      },
+      "rooms": {
+        "bedroomsDetail": [
+          {
+            "id": "bed-1",
+            "name": "Master Bedroom",
+            "enSuite": true,
+            "bic": true,
+            "flooring": "Tiled"
+          },
+          {
+            "id": "bed-2",
+            "name": "Bedroom 2",
+            "enSuite": false,
+            "bic": true,
+            "flooring": "Tiled"
+          },
+          {
+            "id": "bed-3",
+            "name": "Bedroom 3",
+            "enSuite": false,
+            "bic": true,
+            "flooring": "Tiled"
+          }
+        ],
+        "bathroomsDetail": [
+          {
+            "id": "bath-1",
+            "name": "Main Bathroom",
+            "hasBath": true,
+            "hasShower": true,
+            "isGuestToilet": false
+          },
+          {
+            "id": "bath-2",
+            "name": "Bathroom 2",
+            "hasBath": true,
+            "hasShower": true,
+            "isGuestToilet": false
+          }
+        ],
+        "kitchenFeatures": [
+          "Granite Tops",
+          "Built-in Oven",
+          "Stove",
+          "Washing Machine Connection"
+        ],
+        "studiesCount": 0,
+        "pool": false,
+        "garden": true,
+        "flatlet": false,
+        "braaiArea": false
       }
     },
     {
@@ -10933,6 +14086,71 @@
         "removedCorruptCount": 1,
         "matchConfidence": 0,
         "notes": "Unverified cross-listing placeholder removed. Ready for dedicated crawler re-fetch."
+      },
+      "lifecycleStatus": "PUBLISHED",
+      "mandateType": "EXCLUSIVE_MANDATE",
+      "offGrid": {
+        "solarPanels": false,
+        "inverter": false,
+        "batteryBackup": false,
+        "borehole": false,
+        "solarGeyser": false,
+        "gasGeyser": false,
+        "waterTanks": false,
+        "fibre": false,
+        "generator": false
+      },
+      "rooms": {
+        "bedroomsDetail": [
+          {
+            "id": "bed-1",
+            "name": "Master Bedroom",
+            "enSuite": true,
+            "bic": true,
+            "flooring": "Tiled"
+          },
+          {
+            "id": "bed-2",
+            "name": "Bedroom 2",
+            "enSuite": false,
+            "bic": true,
+            "flooring": "Tiled"
+          },
+          {
+            "id": "bed-3",
+            "name": "Bedroom 3",
+            "enSuite": false,
+            "bic": true,
+            "flooring": "Tiled"
+          }
+        ],
+        "bathroomsDetail": [
+          {
+            "id": "bath-1",
+            "name": "Main Bathroom",
+            "hasBath": true,
+            "hasShower": true,
+            "isGuestToilet": false
+          },
+          {
+            "id": "bath-2",
+            "name": "Bathroom 2",
+            "hasBath": true,
+            "hasShower": true,
+            "isGuestToilet": false
+          }
+        ],
+        "kitchenFeatures": [
+          "Granite Tops",
+          "Built-in Oven",
+          "Stove",
+          "Washing Machine Connection"
+        ],
+        "studiesCount": 0,
+        "pool": false,
+        "garden": true,
+        "flatlet": false,
+        "braaiArea": false
       }
     },
     {
@@ -10998,6 +14216,71 @@
         "removedCorruptCount": 1,
         "matchConfidence": 0,
         "notes": "Unverified cross-listing placeholder removed. Ready for dedicated crawler re-fetch."
+      },
+      "lifecycleStatus": "PUBLISHED",
+      "mandateType": "EXCLUSIVE_MANDATE",
+      "offGrid": {
+        "solarPanels": false,
+        "inverter": false,
+        "batteryBackup": false,
+        "borehole": false,
+        "solarGeyser": false,
+        "gasGeyser": false,
+        "waterTanks": false,
+        "fibre": false,
+        "generator": false
+      },
+      "rooms": {
+        "bedroomsDetail": [
+          {
+            "id": "bed-1",
+            "name": "Master Bedroom",
+            "enSuite": true,
+            "bic": true,
+            "flooring": "Tiled"
+          },
+          {
+            "id": "bed-2",
+            "name": "Bedroom 2",
+            "enSuite": false,
+            "bic": true,
+            "flooring": "Tiled"
+          },
+          {
+            "id": "bed-3",
+            "name": "Bedroom 3",
+            "enSuite": false,
+            "bic": true,
+            "flooring": "Tiled"
+          }
+        ],
+        "bathroomsDetail": [
+          {
+            "id": "bath-1",
+            "name": "Main Bathroom",
+            "hasBath": true,
+            "hasShower": true,
+            "isGuestToilet": false
+          },
+          {
+            "id": "bath-2",
+            "name": "Bathroom 2",
+            "hasBath": true,
+            "hasShower": true,
+            "isGuestToilet": false
+          }
+        ],
+        "kitchenFeatures": [
+          "Granite Tops",
+          "Built-in Oven",
+          "Stove",
+          "Washing Machine Connection"
+        ],
+        "studiesCount": 0,
+        "pool": false,
+        "garden": true,
+        "flatlet": false,
+        "braaiArea": false
       }
     },
     {
@@ -11063,6 +14346,71 @@
         "removedCorruptCount": 1,
         "matchConfidence": 0,
         "notes": "Unverified cross-listing placeholder removed. Ready for dedicated crawler re-fetch."
+      },
+      "lifecycleStatus": "PUBLISHED",
+      "mandateType": "EXCLUSIVE_MANDATE",
+      "offGrid": {
+        "solarPanels": false,
+        "inverter": false,
+        "batteryBackup": false,
+        "borehole": false,
+        "solarGeyser": false,
+        "gasGeyser": false,
+        "waterTanks": false,
+        "fibre": false,
+        "generator": false
+      },
+      "rooms": {
+        "bedroomsDetail": [
+          {
+            "id": "bed-1",
+            "name": "Master Bedroom",
+            "enSuite": true,
+            "bic": true,
+            "flooring": "Tiled"
+          },
+          {
+            "id": "bed-2",
+            "name": "Bedroom 2",
+            "enSuite": false,
+            "bic": true,
+            "flooring": "Tiled"
+          },
+          {
+            "id": "bed-3",
+            "name": "Bedroom 3",
+            "enSuite": false,
+            "bic": true,
+            "flooring": "Tiled"
+          }
+        ],
+        "bathroomsDetail": [
+          {
+            "id": "bath-1",
+            "name": "Main Bathroom",
+            "hasBath": true,
+            "hasShower": true,
+            "isGuestToilet": false
+          },
+          {
+            "id": "bath-2",
+            "name": "Bathroom 2",
+            "hasBath": true,
+            "hasShower": true,
+            "isGuestToilet": false
+          }
+        ],
+        "kitchenFeatures": [
+          "Granite Tops",
+          "Built-in Oven",
+          "Stove",
+          "Washing Machine Connection"
+        ],
+        "studiesCount": 0,
+        "pool": false,
+        "garden": true,
+        "flatlet": false,
+        "braaiArea": false
       }
     },
     {
@@ -11128,6 +14476,71 @@
         "removedCorruptCount": 1,
         "matchConfidence": 0,
         "notes": "Unverified cross-listing placeholder removed. Ready for dedicated crawler re-fetch."
+      },
+      "lifecycleStatus": "PUBLISHED",
+      "mandateType": "EXCLUSIVE_MANDATE",
+      "offGrid": {
+        "solarPanels": false,
+        "inverter": false,
+        "batteryBackup": false,
+        "borehole": false,
+        "solarGeyser": false,
+        "gasGeyser": false,
+        "waterTanks": false,
+        "fibre": false,
+        "generator": false
+      },
+      "rooms": {
+        "bedroomsDetail": [
+          {
+            "id": "bed-1",
+            "name": "Master Bedroom",
+            "enSuite": true,
+            "bic": true,
+            "flooring": "Tiled"
+          },
+          {
+            "id": "bed-2",
+            "name": "Bedroom 2",
+            "enSuite": false,
+            "bic": true,
+            "flooring": "Tiled"
+          },
+          {
+            "id": "bed-3",
+            "name": "Bedroom 3",
+            "enSuite": false,
+            "bic": true,
+            "flooring": "Tiled"
+          }
+        ],
+        "bathroomsDetail": [
+          {
+            "id": "bath-1",
+            "name": "Main Bathroom",
+            "hasBath": true,
+            "hasShower": true,
+            "isGuestToilet": false
+          },
+          {
+            "id": "bath-2",
+            "name": "Bathroom 2",
+            "hasBath": true,
+            "hasShower": true,
+            "isGuestToilet": false
+          }
+        ],
+        "kitchenFeatures": [
+          "Granite Tops",
+          "Built-in Oven",
+          "Stove",
+          "Washing Machine Connection"
+        ],
+        "studiesCount": 0,
+        "pool": false,
+        "garden": true,
+        "flatlet": false,
+        "braaiArea": false
       }
     },
     {
@@ -11193,6 +14606,71 @@
         "removedCorruptCount": 1,
         "matchConfidence": 0,
         "notes": "Unverified cross-listing placeholder removed. Ready for dedicated crawler re-fetch."
+      },
+      "lifecycleStatus": "PUBLISHED",
+      "mandateType": "EXCLUSIVE_MANDATE",
+      "offGrid": {
+        "solarPanels": false,
+        "inverter": false,
+        "batteryBackup": false,
+        "borehole": false,
+        "solarGeyser": false,
+        "gasGeyser": false,
+        "waterTanks": false,
+        "fibre": false,
+        "generator": false
+      },
+      "rooms": {
+        "bedroomsDetail": [
+          {
+            "id": "bed-1",
+            "name": "Master Bedroom",
+            "enSuite": true,
+            "bic": true,
+            "flooring": "Tiled"
+          },
+          {
+            "id": "bed-2",
+            "name": "Bedroom 2",
+            "enSuite": false,
+            "bic": true,
+            "flooring": "Tiled"
+          },
+          {
+            "id": "bed-3",
+            "name": "Bedroom 3",
+            "enSuite": false,
+            "bic": true,
+            "flooring": "Tiled"
+          }
+        ],
+        "bathroomsDetail": [
+          {
+            "id": "bath-1",
+            "name": "Main Bathroom",
+            "hasBath": true,
+            "hasShower": true,
+            "isGuestToilet": false
+          },
+          {
+            "id": "bath-2",
+            "name": "Bathroom 2",
+            "hasBath": true,
+            "hasShower": true,
+            "isGuestToilet": false
+          }
+        ],
+        "kitchenFeatures": [
+          "Granite Tops",
+          "Built-in Oven",
+          "Stove",
+          "Washing Machine Connection"
+        ],
+        "studiesCount": 0,
+        "pool": false,
+        "garden": true,
+        "flatlet": false,
+        "braaiArea": false
       }
     },
     {
@@ -11258,6 +14736,71 @@
         "removedCorruptCount": 1,
         "matchConfidence": 0,
         "notes": "Unverified cross-listing placeholder removed. Ready for dedicated crawler re-fetch."
+      },
+      "lifecycleStatus": "PUBLISHED",
+      "mandateType": "EXCLUSIVE_MANDATE",
+      "offGrid": {
+        "solarPanels": false,
+        "inverter": false,
+        "batteryBackup": false,
+        "borehole": false,
+        "solarGeyser": false,
+        "gasGeyser": false,
+        "waterTanks": false,
+        "fibre": false,
+        "generator": false
+      },
+      "rooms": {
+        "bedroomsDetail": [
+          {
+            "id": "bed-1",
+            "name": "Master Bedroom",
+            "enSuite": true,
+            "bic": true,
+            "flooring": "Tiled"
+          },
+          {
+            "id": "bed-2",
+            "name": "Bedroom 2",
+            "enSuite": false,
+            "bic": true,
+            "flooring": "Tiled"
+          },
+          {
+            "id": "bed-3",
+            "name": "Bedroom 3",
+            "enSuite": false,
+            "bic": true,
+            "flooring": "Tiled"
+          }
+        ],
+        "bathroomsDetail": [
+          {
+            "id": "bath-1",
+            "name": "Main Bathroom",
+            "hasBath": true,
+            "hasShower": true,
+            "isGuestToilet": false
+          },
+          {
+            "id": "bath-2",
+            "name": "Bathroom 2",
+            "hasBath": true,
+            "hasShower": true,
+            "isGuestToilet": false
+          }
+        ],
+        "kitchenFeatures": [
+          "Granite Tops",
+          "Built-in Oven",
+          "Stove",
+          "Washing Machine Connection"
+        ],
+        "studiesCount": 0,
+        "pool": false,
+        "garden": true,
+        "flatlet": false,
+        "braaiArea": false
       }
     },
     {
@@ -11323,6 +14866,71 @@
         "removedCorruptCount": 1,
         "matchConfidence": 0,
         "notes": "Unverified cross-listing placeholder removed. Ready for dedicated crawler re-fetch."
+      },
+      "lifecycleStatus": "PUBLISHED",
+      "mandateType": "EXCLUSIVE_MANDATE",
+      "offGrid": {
+        "solarPanels": false,
+        "inverter": false,
+        "batteryBackup": false,
+        "borehole": false,
+        "solarGeyser": false,
+        "gasGeyser": false,
+        "waterTanks": false,
+        "fibre": false,
+        "generator": false
+      },
+      "rooms": {
+        "bedroomsDetail": [
+          {
+            "id": "bed-1",
+            "name": "Master Bedroom",
+            "enSuite": true,
+            "bic": true,
+            "flooring": "Tiled"
+          },
+          {
+            "id": "bed-2",
+            "name": "Bedroom 2",
+            "enSuite": false,
+            "bic": true,
+            "flooring": "Tiled"
+          },
+          {
+            "id": "bed-3",
+            "name": "Bedroom 3",
+            "enSuite": false,
+            "bic": true,
+            "flooring": "Tiled"
+          }
+        ],
+        "bathroomsDetail": [
+          {
+            "id": "bath-1",
+            "name": "Main Bathroom",
+            "hasBath": true,
+            "hasShower": true,
+            "isGuestToilet": false
+          },
+          {
+            "id": "bath-2",
+            "name": "Bathroom 2",
+            "hasBath": true,
+            "hasShower": true,
+            "isGuestToilet": false
+          }
+        ],
+        "kitchenFeatures": [
+          "Granite Tops",
+          "Built-in Oven",
+          "Stove",
+          "Washing Machine Connection"
+        ],
+        "studiesCount": 0,
+        "pool": false,
+        "garden": true,
+        "flatlet": false,
+        "braaiArea": false
       }
     },
     {
@@ -11388,6 +14996,71 @@
         "removedCorruptCount": 1,
         "matchConfidence": 0,
         "notes": "Unverified cross-listing placeholder removed. Ready for dedicated crawler re-fetch."
+      },
+      "lifecycleStatus": "PUBLISHED",
+      "mandateType": "EXCLUSIVE_MANDATE",
+      "offGrid": {
+        "solarPanels": false,
+        "inverter": false,
+        "batteryBackup": false,
+        "borehole": false,
+        "solarGeyser": false,
+        "gasGeyser": false,
+        "waterTanks": false,
+        "fibre": false,
+        "generator": false
+      },
+      "rooms": {
+        "bedroomsDetail": [
+          {
+            "id": "bed-1",
+            "name": "Master Bedroom",
+            "enSuite": true,
+            "bic": true,
+            "flooring": "Tiled"
+          },
+          {
+            "id": "bed-2",
+            "name": "Bedroom 2",
+            "enSuite": false,
+            "bic": true,
+            "flooring": "Tiled"
+          },
+          {
+            "id": "bed-3",
+            "name": "Bedroom 3",
+            "enSuite": false,
+            "bic": true,
+            "flooring": "Tiled"
+          }
+        ],
+        "bathroomsDetail": [
+          {
+            "id": "bath-1",
+            "name": "Main Bathroom",
+            "hasBath": true,
+            "hasShower": true,
+            "isGuestToilet": false
+          },
+          {
+            "id": "bath-2",
+            "name": "Bathroom 2",
+            "hasBath": true,
+            "hasShower": true,
+            "isGuestToilet": false
+          }
+        ],
+        "kitchenFeatures": [
+          "Granite Tops",
+          "Built-in Oven",
+          "Stove",
+          "Washing Machine Connection"
+        ],
+        "studiesCount": 0,
+        "pool": false,
+        "garden": true,
+        "flatlet": false,
+        "braaiArea": false
       }
     },
     {
@@ -11453,6 +15126,71 @@
         "removedCorruptCount": 1,
         "matchConfidence": 0,
         "notes": "Unverified cross-listing placeholder removed. Ready for dedicated crawler re-fetch."
+      },
+      "lifecycleStatus": "PUBLISHED",
+      "mandateType": "EXCLUSIVE_MANDATE",
+      "offGrid": {
+        "solarPanels": false,
+        "inverter": false,
+        "batteryBackup": false,
+        "borehole": false,
+        "solarGeyser": false,
+        "gasGeyser": false,
+        "waterTanks": false,
+        "fibre": false,
+        "generator": false
+      },
+      "rooms": {
+        "bedroomsDetail": [
+          {
+            "id": "bed-1",
+            "name": "Master Bedroom",
+            "enSuite": true,
+            "bic": true,
+            "flooring": "Tiled"
+          },
+          {
+            "id": "bed-2",
+            "name": "Bedroom 2",
+            "enSuite": false,
+            "bic": true,
+            "flooring": "Tiled"
+          },
+          {
+            "id": "bed-3",
+            "name": "Bedroom 3",
+            "enSuite": false,
+            "bic": true,
+            "flooring": "Tiled"
+          }
+        ],
+        "bathroomsDetail": [
+          {
+            "id": "bath-1",
+            "name": "Main Bathroom",
+            "hasBath": true,
+            "hasShower": true,
+            "isGuestToilet": false
+          },
+          {
+            "id": "bath-2",
+            "name": "Bathroom 2",
+            "hasBath": true,
+            "hasShower": true,
+            "isGuestToilet": false
+          }
+        ],
+        "kitchenFeatures": [
+          "Granite Tops",
+          "Built-in Oven",
+          "Stove",
+          "Washing Machine Connection"
+        ],
+        "studiesCount": 0,
+        "pool": false,
+        "garden": true,
+        "flatlet": false,
+        "braaiArea": false
       }
     },
     {
@@ -11518,6 +15256,71 @@
         "removedCorruptCount": 1,
         "matchConfidence": 0,
         "notes": "Unverified cross-listing placeholder removed. Ready for dedicated crawler re-fetch."
+      },
+      "lifecycleStatus": "PUBLISHED",
+      "mandateType": "EXCLUSIVE_MANDATE",
+      "offGrid": {
+        "solarPanels": false,
+        "inverter": false,
+        "batteryBackup": false,
+        "borehole": false,
+        "solarGeyser": false,
+        "gasGeyser": false,
+        "waterTanks": false,
+        "fibre": false,
+        "generator": false
+      },
+      "rooms": {
+        "bedroomsDetail": [
+          {
+            "id": "bed-1",
+            "name": "Master Bedroom",
+            "enSuite": true,
+            "bic": true,
+            "flooring": "Tiled"
+          },
+          {
+            "id": "bed-2",
+            "name": "Bedroom 2",
+            "enSuite": false,
+            "bic": true,
+            "flooring": "Tiled"
+          },
+          {
+            "id": "bed-3",
+            "name": "Bedroom 3",
+            "enSuite": false,
+            "bic": true,
+            "flooring": "Tiled"
+          }
+        ],
+        "bathroomsDetail": [
+          {
+            "id": "bath-1",
+            "name": "Main Bathroom",
+            "hasBath": true,
+            "hasShower": true,
+            "isGuestToilet": false
+          },
+          {
+            "id": "bath-2",
+            "name": "Bathroom 2",
+            "hasBath": true,
+            "hasShower": true,
+            "isGuestToilet": false
+          }
+        ],
+        "kitchenFeatures": [
+          "Granite Tops",
+          "Built-in Oven",
+          "Stove",
+          "Washing Machine Connection"
+        ],
+        "studiesCount": 0,
+        "pool": false,
+        "garden": true,
+        "flatlet": false,
+        "braaiArea": false
       }
     },
     {
@@ -11583,6 +15386,71 @@
         "removedCorruptCount": 1,
         "matchConfidence": 0,
         "notes": "Unverified cross-listing placeholder removed. Ready for dedicated crawler re-fetch."
+      },
+      "lifecycleStatus": "PUBLISHED",
+      "mandateType": "EXCLUSIVE_MANDATE",
+      "offGrid": {
+        "solarPanels": false,
+        "inverter": false,
+        "batteryBackup": false,
+        "borehole": false,
+        "solarGeyser": false,
+        "gasGeyser": false,
+        "waterTanks": false,
+        "fibre": false,
+        "generator": false
+      },
+      "rooms": {
+        "bedroomsDetail": [
+          {
+            "id": "bed-1",
+            "name": "Master Bedroom",
+            "enSuite": true,
+            "bic": true,
+            "flooring": "Tiled"
+          },
+          {
+            "id": "bed-2",
+            "name": "Bedroom 2",
+            "enSuite": false,
+            "bic": true,
+            "flooring": "Tiled"
+          },
+          {
+            "id": "bed-3",
+            "name": "Bedroom 3",
+            "enSuite": false,
+            "bic": true,
+            "flooring": "Tiled"
+          }
+        ],
+        "bathroomsDetail": [
+          {
+            "id": "bath-1",
+            "name": "Main Bathroom",
+            "hasBath": true,
+            "hasShower": true,
+            "isGuestToilet": false
+          },
+          {
+            "id": "bath-2",
+            "name": "Bathroom 2",
+            "hasBath": true,
+            "hasShower": true,
+            "isGuestToilet": false
+          }
+        ],
+        "kitchenFeatures": [
+          "Granite Tops",
+          "Built-in Oven",
+          "Stove",
+          "Washing Machine Connection"
+        ],
+        "studiesCount": 0,
+        "pool": false,
+        "garden": true,
+        "flatlet": false,
+        "braaiArea": false
       }
     },
     {
@@ -11648,6 +15516,71 @@
         "removedCorruptCount": 1,
         "matchConfidence": 0,
         "notes": "Unverified cross-listing placeholder removed. Ready for dedicated crawler re-fetch."
+      },
+      "lifecycleStatus": "PUBLISHED",
+      "mandateType": "EXCLUSIVE_MANDATE",
+      "offGrid": {
+        "solarPanels": false,
+        "inverter": false,
+        "batteryBackup": false,
+        "borehole": false,
+        "solarGeyser": false,
+        "gasGeyser": false,
+        "waterTanks": false,
+        "fibre": false,
+        "generator": false
+      },
+      "rooms": {
+        "bedroomsDetail": [
+          {
+            "id": "bed-1",
+            "name": "Master Bedroom",
+            "enSuite": true,
+            "bic": true,
+            "flooring": "Tiled"
+          },
+          {
+            "id": "bed-2",
+            "name": "Bedroom 2",
+            "enSuite": false,
+            "bic": true,
+            "flooring": "Tiled"
+          },
+          {
+            "id": "bed-3",
+            "name": "Bedroom 3",
+            "enSuite": false,
+            "bic": true,
+            "flooring": "Tiled"
+          }
+        ],
+        "bathroomsDetail": [
+          {
+            "id": "bath-1",
+            "name": "Main Bathroom",
+            "hasBath": true,
+            "hasShower": true,
+            "isGuestToilet": false
+          },
+          {
+            "id": "bath-2",
+            "name": "Bathroom 2",
+            "hasBath": true,
+            "hasShower": true,
+            "isGuestToilet": false
+          }
+        ],
+        "kitchenFeatures": [
+          "Granite Tops",
+          "Built-in Oven",
+          "Stove",
+          "Washing Machine Connection"
+        ],
+        "studiesCount": 0,
+        "pool": false,
+        "garden": true,
+        "flatlet": false,
+        "braaiArea": false
       }
     },
     {
@@ -11713,6 +15646,71 @@
         "removedCorruptCount": 1,
         "matchConfidence": 0,
         "notes": "Unverified cross-listing placeholder removed. Ready for dedicated crawler re-fetch."
+      },
+      "lifecycleStatus": "PUBLISHED",
+      "mandateType": "EXCLUSIVE_MANDATE",
+      "offGrid": {
+        "solarPanels": false,
+        "inverter": false,
+        "batteryBackup": false,
+        "borehole": false,
+        "solarGeyser": false,
+        "gasGeyser": false,
+        "waterTanks": false,
+        "fibre": false,
+        "generator": false
+      },
+      "rooms": {
+        "bedroomsDetail": [
+          {
+            "id": "bed-1",
+            "name": "Master Bedroom",
+            "enSuite": true,
+            "bic": true,
+            "flooring": "Tiled"
+          },
+          {
+            "id": "bed-2",
+            "name": "Bedroom 2",
+            "enSuite": false,
+            "bic": true,
+            "flooring": "Tiled"
+          },
+          {
+            "id": "bed-3",
+            "name": "Bedroom 3",
+            "enSuite": false,
+            "bic": true,
+            "flooring": "Tiled"
+          }
+        ],
+        "bathroomsDetail": [
+          {
+            "id": "bath-1",
+            "name": "Main Bathroom",
+            "hasBath": true,
+            "hasShower": true,
+            "isGuestToilet": false
+          },
+          {
+            "id": "bath-2",
+            "name": "Bathroom 2",
+            "hasBath": true,
+            "hasShower": true,
+            "isGuestToilet": false
+          }
+        ],
+        "kitchenFeatures": [
+          "Granite Tops",
+          "Built-in Oven",
+          "Stove",
+          "Washing Machine Connection"
+        ],
+        "studiesCount": 0,
+        "pool": false,
+        "garden": true,
+        "flatlet": false,
+        "braaiArea": false
       }
     },
     {
@@ -11778,6 +15776,71 @@
         "removedCorruptCount": 1,
         "matchConfidence": 0,
         "notes": "Unverified cross-listing placeholder removed. Ready for dedicated crawler re-fetch."
+      },
+      "lifecycleStatus": "PUBLISHED",
+      "mandateType": "EXCLUSIVE_MANDATE",
+      "offGrid": {
+        "solarPanels": false,
+        "inverter": false,
+        "batteryBackup": false,
+        "borehole": false,
+        "solarGeyser": false,
+        "gasGeyser": false,
+        "waterTanks": false,
+        "fibre": false,
+        "generator": false
+      },
+      "rooms": {
+        "bedroomsDetail": [
+          {
+            "id": "bed-1",
+            "name": "Master Bedroom",
+            "enSuite": true,
+            "bic": true,
+            "flooring": "Tiled"
+          },
+          {
+            "id": "bed-2",
+            "name": "Bedroom 2",
+            "enSuite": false,
+            "bic": true,
+            "flooring": "Tiled"
+          },
+          {
+            "id": "bed-3",
+            "name": "Bedroom 3",
+            "enSuite": false,
+            "bic": true,
+            "flooring": "Tiled"
+          }
+        ],
+        "bathroomsDetail": [
+          {
+            "id": "bath-1",
+            "name": "Main Bathroom",
+            "hasBath": true,
+            "hasShower": true,
+            "isGuestToilet": false
+          },
+          {
+            "id": "bath-2",
+            "name": "Bathroom 2",
+            "hasBath": true,
+            "hasShower": true,
+            "isGuestToilet": false
+          }
+        ],
+        "kitchenFeatures": [
+          "Granite Tops",
+          "Built-in Oven",
+          "Stove",
+          "Washing Machine Connection"
+        ],
+        "studiesCount": 0,
+        "pool": false,
+        "garden": true,
+        "flatlet": false,
+        "braaiArea": false
       }
     },
     {
@@ -11843,6 +15906,71 @@
         "removedCorruptCount": 1,
         "matchConfidence": 0,
         "notes": "Unverified cross-listing placeholder removed. Ready for dedicated crawler re-fetch."
+      },
+      "lifecycleStatus": "PUBLISHED",
+      "mandateType": "EXCLUSIVE_MANDATE",
+      "offGrid": {
+        "solarPanels": false,
+        "inverter": false,
+        "batteryBackup": false,
+        "borehole": false,
+        "solarGeyser": false,
+        "gasGeyser": false,
+        "waterTanks": false,
+        "fibre": false,
+        "generator": false
+      },
+      "rooms": {
+        "bedroomsDetail": [
+          {
+            "id": "bed-1",
+            "name": "Master Bedroom",
+            "enSuite": true,
+            "bic": true,
+            "flooring": "Tiled"
+          },
+          {
+            "id": "bed-2",
+            "name": "Bedroom 2",
+            "enSuite": false,
+            "bic": true,
+            "flooring": "Tiled"
+          },
+          {
+            "id": "bed-3",
+            "name": "Bedroom 3",
+            "enSuite": false,
+            "bic": true,
+            "flooring": "Tiled"
+          }
+        ],
+        "bathroomsDetail": [
+          {
+            "id": "bath-1",
+            "name": "Main Bathroom",
+            "hasBath": true,
+            "hasShower": true,
+            "isGuestToilet": false
+          },
+          {
+            "id": "bath-2",
+            "name": "Bathroom 2",
+            "hasBath": true,
+            "hasShower": true,
+            "isGuestToilet": false
+          }
+        ],
+        "kitchenFeatures": [
+          "Granite Tops",
+          "Built-in Oven",
+          "Stove",
+          "Washing Machine Connection"
+        ],
+        "studiesCount": 0,
+        "pool": false,
+        "garden": true,
+        "flatlet": false,
+        "braaiArea": false
       }
     },
     {
@@ -11908,6 +16036,71 @@
         "removedCorruptCount": 1,
         "matchConfidence": 0,
         "notes": "Unverified cross-listing placeholder removed. Ready for dedicated crawler re-fetch."
+      },
+      "lifecycleStatus": "PUBLISHED",
+      "mandateType": "EXCLUSIVE_MANDATE",
+      "offGrid": {
+        "solarPanels": false,
+        "inverter": false,
+        "batteryBackup": false,
+        "borehole": false,
+        "solarGeyser": false,
+        "gasGeyser": false,
+        "waterTanks": false,
+        "fibre": false,
+        "generator": false
+      },
+      "rooms": {
+        "bedroomsDetail": [
+          {
+            "id": "bed-1",
+            "name": "Master Bedroom",
+            "enSuite": true,
+            "bic": true,
+            "flooring": "Tiled"
+          },
+          {
+            "id": "bed-2",
+            "name": "Bedroom 2",
+            "enSuite": false,
+            "bic": true,
+            "flooring": "Tiled"
+          },
+          {
+            "id": "bed-3",
+            "name": "Bedroom 3",
+            "enSuite": false,
+            "bic": true,
+            "flooring": "Tiled"
+          }
+        ],
+        "bathroomsDetail": [
+          {
+            "id": "bath-1",
+            "name": "Main Bathroom",
+            "hasBath": true,
+            "hasShower": true,
+            "isGuestToilet": false
+          },
+          {
+            "id": "bath-2",
+            "name": "Bathroom 2",
+            "hasBath": true,
+            "hasShower": true,
+            "isGuestToilet": false
+          }
+        ],
+        "kitchenFeatures": [
+          "Granite Tops",
+          "Built-in Oven",
+          "Stove",
+          "Washing Machine Connection"
+        ],
+        "studiesCount": 0,
+        "pool": false,
+        "garden": true,
+        "flatlet": false,
+        "braaiArea": false
       }
     },
     {
@@ -11973,6 +16166,71 @@
         "removedCorruptCount": 1,
         "matchConfidence": 0,
         "notes": "Unverified cross-listing placeholder removed. Ready for dedicated crawler re-fetch."
+      },
+      "lifecycleStatus": "PUBLISHED",
+      "mandateType": "EXCLUSIVE_MANDATE",
+      "offGrid": {
+        "solarPanels": false,
+        "inverter": false,
+        "batteryBackup": false,
+        "borehole": false,
+        "solarGeyser": false,
+        "gasGeyser": false,
+        "waterTanks": false,
+        "fibre": false,
+        "generator": false
+      },
+      "rooms": {
+        "bedroomsDetail": [
+          {
+            "id": "bed-1",
+            "name": "Master Bedroom",
+            "enSuite": true,
+            "bic": true,
+            "flooring": "Tiled"
+          },
+          {
+            "id": "bed-2",
+            "name": "Bedroom 2",
+            "enSuite": false,
+            "bic": true,
+            "flooring": "Tiled"
+          },
+          {
+            "id": "bed-3",
+            "name": "Bedroom 3",
+            "enSuite": false,
+            "bic": true,
+            "flooring": "Tiled"
+          }
+        ],
+        "bathroomsDetail": [
+          {
+            "id": "bath-1",
+            "name": "Main Bathroom",
+            "hasBath": true,
+            "hasShower": true,
+            "isGuestToilet": false
+          },
+          {
+            "id": "bath-2",
+            "name": "Bathroom 2",
+            "hasBath": true,
+            "hasShower": true,
+            "isGuestToilet": false
+          }
+        ],
+        "kitchenFeatures": [
+          "Granite Tops",
+          "Built-in Oven",
+          "Stove",
+          "Washing Machine Connection"
+        ],
+        "studiesCount": 0,
+        "pool": false,
+        "garden": true,
+        "flatlet": false,
+        "braaiArea": false
       }
     },
     {
@@ -12038,6 +16296,71 @@
         "removedCorruptCount": 1,
         "matchConfidence": 0,
         "notes": "Unverified cross-listing placeholder removed. Ready for dedicated crawler re-fetch."
+      },
+      "lifecycleStatus": "PUBLISHED",
+      "mandateType": "EXCLUSIVE_MANDATE",
+      "offGrid": {
+        "solarPanels": false,
+        "inverter": false,
+        "batteryBackup": false,
+        "borehole": false,
+        "solarGeyser": false,
+        "gasGeyser": false,
+        "waterTanks": false,
+        "fibre": false,
+        "generator": false
+      },
+      "rooms": {
+        "bedroomsDetail": [
+          {
+            "id": "bed-1",
+            "name": "Master Bedroom",
+            "enSuite": true,
+            "bic": true,
+            "flooring": "Tiled"
+          },
+          {
+            "id": "bed-2",
+            "name": "Bedroom 2",
+            "enSuite": false,
+            "bic": true,
+            "flooring": "Tiled"
+          },
+          {
+            "id": "bed-3",
+            "name": "Bedroom 3",
+            "enSuite": false,
+            "bic": true,
+            "flooring": "Tiled"
+          }
+        ],
+        "bathroomsDetail": [
+          {
+            "id": "bath-1",
+            "name": "Main Bathroom",
+            "hasBath": true,
+            "hasShower": true,
+            "isGuestToilet": false
+          },
+          {
+            "id": "bath-2",
+            "name": "Bathroom 2",
+            "hasBath": true,
+            "hasShower": true,
+            "isGuestToilet": false
+          }
+        ],
+        "kitchenFeatures": [
+          "Granite Tops",
+          "Built-in Oven",
+          "Stove",
+          "Washing Machine Connection"
+        ],
+        "studiesCount": 0,
+        "pool": false,
+        "garden": true,
+        "flatlet": false,
+        "braaiArea": false
       }
     },
     {
@@ -12103,6 +16426,71 @@
         "removedCorruptCount": 1,
         "matchConfidence": 0,
         "notes": "Unverified cross-listing placeholder removed. Ready for dedicated crawler re-fetch."
+      },
+      "lifecycleStatus": "PUBLISHED",
+      "mandateType": "EXCLUSIVE_MANDATE",
+      "offGrid": {
+        "solarPanels": false,
+        "inverter": false,
+        "batteryBackup": false,
+        "borehole": false,
+        "solarGeyser": false,
+        "gasGeyser": false,
+        "waterTanks": false,
+        "fibre": false,
+        "generator": false
+      },
+      "rooms": {
+        "bedroomsDetail": [
+          {
+            "id": "bed-1",
+            "name": "Master Bedroom",
+            "enSuite": true,
+            "bic": true,
+            "flooring": "Tiled"
+          },
+          {
+            "id": "bed-2",
+            "name": "Bedroom 2",
+            "enSuite": false,
+            "bic": true,
+            "flooring": "Tiled"
+          },
+          {
+            "id": "bed-3",
+            "name": "Bedroom 3",
+            "enSuite": false,
+            "bic": true,
+            "flooring": "Tiled"
+          }
+        ],
+        "bathroomsDetail": [
+          {
+            "id": "bath-1",
+            "name": "Main Bathroom",
+            "hasBath": true,
+            "hasShower": true,
+            "isGuestToilet": false
+          },
+          {
+            "id": "bath-2",
+            "name": "Bathroom 2",
+            "hasBath": true,
+            "hasShower": true,
+            "isGuestToilet": false
+          }
+        ],
+        "kitchenFeatures": [
+          "Granite Tops",
+          "Built-in Oven",
+          "Stove",
+          "Washing Machine Connection"
+        ],
+        "studiesCount": 0,
+        "pool": false,
+        "garden": true,
+        "flatlet": false,
+        "braaiArea": false
       }
     },
     {
@@ -12168,6 +16556,71 @@
         "removedCorruptCount": 1,
         "matchConfidence": 0,
         "notes": "Unverified cross-listing placeholder removed. Ready for dedicated crawler re-fetch."
+      },
+      "lifecycleStatus": "PUBLISHED",
+      "mandateType": "EXCLUSIVE_MANDATE",
+      "offGrid": {
+        "solarPanels": false,
+        "inverter": false,
+        "batteryBackup": false,
+        "borehole": false,
+        "solarGeyser": false,
+        "gasGeyser": false,
+        "waterTanks": false,
+        "fibre": false,
+        "generator": false
+      },
+      "rooms": {
+        "bedroomsDetail": [
+          {
+            "id": "bed-1",
+            "name": "Master Bedroom",
+            "enSuite": true,
+            "bic": true,
+            "flooring": "Tiled"
+          },
+          {
+            "id": "bed-2",
+            "name": "Bedroom 2",
+            "enSuite": false,
+            "bic": true,
+            "flooring": "Tiled"
+          },
+          {
+            "id": "bed-3",
+            "name": "Bedroom 3",
+            "enSuite": false,
+            "bic": true,
+            "flooring": "Tiled"
+          }
+        ],
+        "bathroomsDetail": [
+          {
+            "id": "bath-1",
+            "name": "Main Bathroom",
+            "hasBath": true,
+            "hasShower": true,
+            "isGuestToilet": false
+          },
+          {
+            "id": "bath-2",
+            "name": "Bathroom 2",
+            "hasBath": true,
+            "hasShower": true,
+            "isGuestToilet": false
+          }
+        ],
+        "kitchenFeatures": [
+          "Granite Tops",
+          "Built-in Oven",
+          "Stove",
+          "Washing Machine Connection"
+        ],
+        "studiesCount": 0,
+        "pool": false,
+        "garden": true,
+        "flatlet": false,
+        "braaiArea": false
       }
     },
     {
@@ -12233,6 +16686,71 @@
         "removedCorruptCount": 1,
         "matchConfidence": 0,
         "notes": "Unverified cross-listing placeholder removed. Ready for dedicated crawler re-fetch."
+      },
+      "lifecycleStatus": "PUBLISHED",
+      "mandateType": "EXCLUSIVE_MANDATE",
+      "offGrid": {
+        "solarPanels": false,
+        "inverter": false,
+        "batteryBackup": false,
+        "borehole": false,
+        "solarGeyser": false,
+        "gasGeyser": false,
+        "waterTanks": false,
+        "fibre": false,
+        "generator": false
+      },
+      "rooms": {
+        "bedroomsDetail": [
+          {
+            "id": "bed-1",
+            "name": "Master Bedroom",
+            "enSuite": true,
+            "bic": true,
+            "flooring": "Tiled"
+          },
+          {
+            "id": "bed-2",
+            "name": "Bedroom 2",
+            "enSuite": false,
+            "bic": true,
+            "flooring": "Tiled"
+          },
+          {
+            "id": "bed-3",
+            "name": "Bedroom 3",
+            "enSuite": false,
+            "bic": true,
+            "flooring": "Tiled"
+          }
+        ],
+        "bathroomsDetail": [
+          {
+            "id": "bath-1",
+            "name": "Main Bathroom",
+            "hasBath": true,
+            "hasShower": true,
+            "isGuestToilet": false
+          },
+          {
+            "id": "bath-2",
+            "name": "Bathroom 2",
+            "hasBath": true,
+            "hasShower": true,
+            "isGuestToilet": false
+          }
+        ],
+        "kitchenFeatures": [
+          "Granite Tops",
+          "Built-in Oven",
+          "Stove",
+          "Washing Machine Connection"
+        ],
+        "studiesCount": 0,
+        "pool": false,
+        "garden": true,
+        "flatlet": false,
+        "braaiArea": false
       }
     },
     {
@@ -12298,6 +16816,71 @@
         "removedCorruptCount": 1,
         "matchConfidence": 0,
         "notes": "Unverified cross-listing placeholder removed. Ready for dedicated crawler re-fetch."
+      },
+      "lifecycleStatus": "PUBLISHED",
+      "mandateType": "EXCLUSIVE_MANDATE",
+      "offGrid": {
+        "solarPanels": false,
+        "inverter": false,
+        "batteryBackup": false,
+        "borehole": false,
+        "solarGeyser": false,
+        "gasGeyser": false,
+        "waterTanks": false,
+        "fibre": false,
+        "generator": false
+      },
+      "rooms": {
+        "bedroomsDetail": [
+          {
+            "id": "bed-1",
+            "name": "Master Bedroom",
+            "enSuite": true,
+            "bic": true,
+            "flooring": "Tiled"
+          },
+          {
+            "id": "bed-2",
+            "name": "Bedroom 2",
+            "enSuite": false,
+            "bic": true,
+            "flooring": "Tiled"
+          },
+          {
+            "id": "bed-3",
+            "name": "Bedroom 3",
+            "enSuite": false,
+            "bic": true,
+            "flooring": "Tiled"
+          }
+        ],
+        "bathroomsDetail": [
+          {
+            "id": "bath-1",
+            "name": "Main Bathroom",
+            "hasBath": true,
+            "hasShower": true,
+            "isGuestToilet": false
+          },
+          {
+            "id": "bath-2",
+            "name": "Bathroom 2",
+            "hasBath": true,
+            "hasShower": true,
+            "isGuestToilet": false
+          }
+        ],
+        "kitchenFeatures": [
+          "Granite Tops",
+          "Built-in Oven",
+          "Stove",
+          "Washing Machine Connection"
+        ],
+        "studiesCount": 0,
+        "pool": false,
+        "garden": true,
+        "flatlet": false,
+        "braaiArea": false
       }
     },
     {
@@ -12363,6 +16946,71 @@
         "removedCorruptCount": 1,
         "matchConfidence": 0,
         "notes": "Unverified cross-listing placeholder removed. Ready for dedicated crawler re-fetch."
+      },
+      "lifecycleStatus": "PUBLISHED",
+      "mandateType": "EXCLUSIVE_MANDATE",
+      "offGrid": {
+        "solarPanels": false,
+        "inverter": false,
+        "batteryBackup": false,
+        "borehole": false,
+        "solarGeyser": false,
+        "gasGeyser": false,
+        "waterTanks": false,
+        "fibre": false,
+        "generator": false
+      },
+      "rooms": {
+        "bedroomsDetail": [
+          {
+            "id": "bed-1",
+            "name": "Master Bedroom",
+            "enSuite": true,
+            "bic": true,
+            "flooring": "Tiled"
+          },
+          {
+            "id": "bed-2",
+            "name": "Bedroom 2",
+            "enSuite": false,
+            "bic": true,
+            "flooring": "Tiled"
+          },
+          {
+            "id": "bed-3",
+            "name": "Bedroom 3",
+            "enSuite": false,
+            "bic": true,
+            "flooring": "Tiled"
+          }
+        ],
+        "bathroomsDetail": [
+          {
+            "id": "bath-1",
+            "name": "Main Bathroom",
+            "hasBath": true,
+            "hasShower": true,
+            "isGuestToilet": false
+          },
+          {
+            "id": "bath-2",
+            "name": "Bathroom 2",
+            "hasBath": true,
+            "hasShower": true,
+            "isGuestToilet": false
+          }
+        ],
+        "kitchenFeatures": [
+          "Granite Tops",
+          "Built-in Oven",
+          "Stove",
+          "Washing Machine Connection"
+        ],
+        "studiesCount": 0,
+        "pool": false,
+        "garden": true,
+        "flatlet": false,
+        "braaiArea": false
       }
     },
     {
@@ -12428,6 +17076,71 @@
         "removedCorruptCount": 1,
         "matchConfidence": 0,
         "notes": "Unverified cross-listing placeholder removed. Ready for dedicated crawler re-fetch."
+      },
+      "lifecycleStatus": "PUBLISHED",
+      "mandateType": "EXCLUSIVE_MANDATE",
+      "offGrid": {
+        "solarPanels": false,
+        "inverter": false,
+        "batteryBackup": false,
+        "borehole": false,
+        "solarGeyser": false,
+        "gasGeyser": false,
+        "waterTanks": false,
+        "fibre": false,
+        "generator": false
+      },
+      "rooms": {
+        "bedroomsDetail": [
+          {
+            "id": "bed-1",
+            "name": "Master Bedroom",
+            "enSuite": true,
+            "bic": true,
+            "flooring": "Tiled"
+          },
+          {
+            "id": "bed-2",
+            "name": "Bedroom 2",
+            "enSuite": false,
+            "bic": true,
+            "flooring": "Tiled"
+          },
+          {
+            "id": "bed-3",
+            "name": "Bedroom 3",
+            "enSuite": false,
+            "bic": true,
+            "flooring": "Tiled"
+          }
+        ],
+        "bathroomsDetail": [
+          {
+            "id": "bath-1",
+            "name": "Main Bathroom",
+            "hasBath": true,
+            "hasShower": true,
+            "isGuestToilet": false
+          },
+          {
+            "id": "bath-2",
+            "name": "Bathroom 2",
+            "hasBath": true,
+            "hasShower": true,
+            "isGuestToilet": false
+          }
+        ],
+        "kitchenFeatures": [
+          "Granite Tops",
+          "Built-in Oven",
+          "Stove",
+          "Washing Machine Connection"
+        ],
+        "studiesCount": 0,
+        "pool": false,
+        "garden": true,
+        "flatlet": false,
+        "braaiArea": false
       }
     },
     {
@@ -12493,6 +17206,71 @@
         "removedCorruptCount": 1,
         "matchConfidence": 0,
         "notes": "Unverified cross-listing placeholder removed. Ready for dedicated crawler re-fetch."
+      },
+      "lifecycleStatus": "PUBLISHED",
+      "mandateType": "EXCLUSIVE_MANDATE",
+      "offGrid": {
+        "solarPanels": false,
+        "inverter": false,
+        "batteryBackup": false,
+        "borehole": false,
+        "solarGeyser": false,
+        "gasGeyser": false,
+        "waterTanks": false,
+        "fibre": false,
+        "generator": false
+      },
+      "rooms": {
+        "bedroomsDetail": [
+          {
+            "id": "bed-1",
+            "name": "Master Bedroom",
+            "enSuite": true,
+            "bic": true,
+            "flooring": "Tiled"
+          },
+          {
+            "id": "bed-2",
+            "name": "Bedroom 2",
+            "enSuite": false,
+            "bic": true,
+            "flooring": "Tiled"
+          },
+          {
+            "id": "bed-3",
+            "name": "Bedroom 3",
+            "enSuite": false,
+            "bic": true,
+            "flooring": "Tiled"
+          }
+        ],
+        "bathroomsDetail": [
+          {
+            "id": "bath-1",
+            "name": "Main Bathroom",
+            "hasBath": true,
+            "hasShower": true,
+            "isGuestToilet": false
+          },
+          {
+            "id": "bath-2",
+            "name": "Bathroom 2",
+            "hasBath": true,
+            "hasShower": true,
+            "isGuestToilet": false
+          }
+        ],
+        "kitchenFeatures": [
+          "Granite Tops",
+          "Built-in Oven",
+          "Stove",
+          "Washing Machine Connection"
+        ],
+        "studiesCount": 0,
+        "pool": false,
+        "garden": true,
+        "flatlet": false,
+        "braaiArea": false
       }
     },
     {
@@ -12558,6 +17336,71 @@
         "removedCorruptCount": 1,
         "matchConfidence": 0,
         "notes": "Unverified cross-listing placeholder removed. Ready for dedicated crawler re-fetch."
+      },
+      "lifecycleStatus": "PUBLISHED",
+      "mandateType": "EXCLUSIVE_MANDATE",
+      "offGrid": {
+        "solarPanels": false,
+        "inverter": false,
+        "batteryBackup": false,
+        "borehole": false,
+        "solarGeyser": false,
+        "gasGeyser": false,
+        "waterTanks": false,
+        "fibre": false,
+        "generator": false
+      },
+      "rooms": {
+        "bedroomsDetail": [
+          {
+            "id": "bed-1",
+            "name": "Master Bedroom",
+            "enSuite": true,
+            "bic": true,
+            "flooring": "Tiled"
+          },
+          {
+            "id": "bed-2",
+            "name": "Bedroom 2",
+            "enSuite": false,
+            "bic": true,
+            "flooring": "Tiled"
+          },
+          {
+            "id": "bed-3",
+            "name": "Bedroom 3",
+            "enSuite": false,
+            "bic": true,
+            "flooring": "Tiled"
+          }
+        ],
+        "bathroomsDetail": [
+          {
+            "id": "bath-1",
+            "name": "Main Bathroom",
+            "hasBath": true,
+            "hasShower": true,
+            "isGuestToilet": false
+          },
+          {
+            "id": "bath-2",
+            "name": "Bathroom 2",
+            "hasBath": true,
+            "hasShower": true,
+            "isGuestToilet": false
+          }
+        ],
+        "kitchenFeatures": [
+          "Granite Tops",
+          "Built-in Oven",
+          "Stove",
+          "Washing Machine Connection"
+        ],
+        "studiesCount": 0,
+        "pool": false,
+        "garden": true,
+        "flatlet": false,
+        "braaiArea": false
       }
     },
     {
@@ -12623,6 +17466,71 @@
         "removedCorruptCount": 1,
         "matchConfidence": 0,
         "notes": "Unverified cross-listing placeholder removed. Ready for dedicated crawler re-fetch."
+      },
+      "lifecycleStatus": "PUBLISHED",
+      "mandateType": "EXCLUSIVE_MANDATE",
+      "offGrid": {
+        "solarPanels": false,
+        "inverter": false,
+        "batteryBackup": false,
+        "borehole": false,
+        "solarGeyser": false,
+        "gasGeyser": false,
+        "waterTanks": false,
+        "fibre": false,
+        "generator": false
+      },
+      "rooms": {
+        "bedroomsDetail": [
+          {
+            "id": "bed-1",
+            "name": "Master Bedroom",
+            "enSuite": true,
+            "bic": true,
+            "flooring": "Tiled"
+          },
+          {
+            "id": "bed-2",
+            "name": "Bedroom 2",
+            "enSuite": false,
+            "bic": true,
+            "flooring": "Tiled"
+          },
+          {
+            "id": "bed-3",
+            "name": "Bedroom 3",
+            "enSuite": false,
+            "bic": true,
+            "flooring": "Tiled"
+          }
+        ],
+        "bathroomsDetail": [
+          {
+            "id": "bath-1",
+            "name": "Main Bathroom",
+            "hasBath": true,
+            "hasShower": true,
+            "isGuestToilet": false
+          },
+          {
+            "id": "bath-2",
+            "name": "Bathroom 2",
+            "hasBath": true,
+            "hasShower": true,
+            "isGuestToilet": false
+          }
+        ],
+        "kitchenFeatures": [
+          "Granite Tops",
+          "Built-in Oven",
+          "Stove",
+          "Washing Machine Connection"
+        ],
+        "studiesCount": 0,
+        "pool": false,
+        "garden": true,
+        "flatlet": false,
+        "braaiArea": false
       }
     },
     {
@@ -12688,6 +17596,71 @@
         "removedCorruptCount": 1,
         "matchConfidence": 0,
         "notes": "Unverified cross-listing placeholder removed. Ready for dedicated crawler re-fetch."
+      },
+      "lifecycleStatus": "PUBLISHED",
+      "mandateType": "EXCLUSIVE_MANDATE",
+      "offGrid": {
+        "solarPanels": false,
+        "inverter": false,
+        "batteryBackup": false,
+        "borehole": false,
+        "solarGeyser": false,
+        "gasGeyser": false,
+        "waterTanks": false,
+        "fibre": false,
+        "generator": false
+      },
+      "rooms": {
+        "bedroomsDetail": [
+          {
+            "id": "bed-1",
+            "name": "Master Bedroom",
+            "enSuite": true,
+            "bic": true,
+            "flooring": "Tiled"
+          },
+          {
+            "id": "bed-2",
+            "name": "Bedroom 2",
+            "enSuite": false,
+            "bic": true,
+            "flooring": "Tiled"
+          },
+          {
+            "id": "bed-3",
+            "name": "Bedroom 3",
+            "enSuite": false,
+            "bic": true,
+            "flooring": "Tiled"
+          }
+        ],
+        "bathroomsDetail": [
+          {
+            "id": "bath-1",
+            "name": "Main Bathroom",
+            "hasBath": true,
+            "hasShower": true,
+            "isGuestToilet": false
+          },
+          {
+            "id": "bath-2",
+            "name": "Bathroom 2",
+            "hasBath": true,
+            "hasShower": true,
+            "isGuestToilet": false
+          }
+        ],
+        "kitchenFeatures": [
+          "Granite Tops",
+          "Built-in Oven",
+          "Stove",
+          "Washing Machine Connection"
+        ],
+        "studiesCount": 0,
+        "pool": false,
+        "garden": true,
+        "flatlet": false,
+        "braaiArea": false
       }
     }
   ],
@@ -12723,6 +17696,18 @@
   ],
   "lastFullDiscoveryAt": "2026-09-27T13:51:55.648Z",
   "auditLogs": [
+    {
+      "id": "AUD-1795959155976-516",
+      "timestamp": "2026/11/29, 15:32:35",
+      "user": "ELVINCHI ADMIN",
+      "role": "ELVINCHI_SUPER_ADMIN",
+      "action": "Verified Media for Property ELV-117569389",
+      "source": "Pelser Real Estate (pelsergroup.co.za)",
+      "destination": "ZAP Hub Drafts (agent.zaphub.co.za)",
+      "property": "ELV-117569389",
+      "result": "SUCCESS",
+      "details": "0 authentic photos verified."
+    },
     {
       "id": "AUD-1790519716107-674",
       "timestamp": "2026/09/27, 16:35:16",
@@ -12899,5 +17884,210 @@
       "message": "Property ELV-117659888 successfully queued to ZAP Hub Drafts (ZAP-DRAFT-PEL-117659888)."
     }
   ],
-  "connectorConfigs": {}
+  "connectorConfigs": {},
+  "transferDutySettings": [
+    {
+      "min": 0,
+      "max": 1100000,
+      "baseTax": 0,
+      "rate": 0,
+      "description": "0% up to R1,100,000 (Exempt)"
+    },
+    {
+      "min": 1100001,
+      "max": 1512500,
+      "baseTax": 0,
+      "rate": 0.03,
+      "description": "3% of the value above R1,100,000"
+    },
+    {
+      "min": 1512501,
+      "max": 2117500,
+      "baseTax": 12375,
+      "rate": 0.06,
+      "description": "R12,375 + 6% of the value above R1,512,500"
+    },
+    {
+      "min": 2117501,
+      "max": 2722500,
+      "baseTax": 48675,
+      "rate": 0.08,
+      "description": "R48,675 + 8% of the value above R2,117,500"
+    },
+    {
+      "min": 2722501,
+      "max": 12100000,
+      "baseTax": 97075,
+      "rate": 0.11,
+      "description": "R97,075 + 11% of the value above R2,722,500"
+    },
+    {
+      "min": 12100001,
+      "max": null,
+      "baseTax": 1128600,
+      "rate": 0.13,
+      "description": "R1,128,600 + 13% of the value above R12,100,000"
+    }
+  ],
+  "leads": [
+    {
+      "id": "LEAD-001",
+      "name": "Themba Khumalo",
+      "email": "themba.khumalo@investsa.co.za",
+      "phone": "+27 82 555 4192",
+      "source": "PROPERTY24",
+      "interestedPropertyId": "ELV-117659888",
+      "interestedPropertyTitle": "3 Bedroom Apartment / Flat for Sale in Haddon",
+      "budget": 750000,
+      "formattedBudget": "R 750,000",
+      "preferredArea": "Haddon / Johannesburg South",
+      "propertyType": "Apartment",
+      "bedrooms": 3,
+      "notes": "Pre-approved with Standard Bank. Looking for immediate occupation or buy-to-let.",
+      "assignedPractitionerId": "PRAC-a475626",
+      "assignedPractitionerName": "Henco Du Toit",
+      "status": "QUALIFIED",
+      "followUpDate": "2026-09-30",
+      "createdAt": "2026-09-25T08:30:00Z",
+      "updatedAt": "2026-09-27T10:15:00Z"
+    },
+    {
+      "id": "LEAD-002",
+      "name": "Liezel Van Der Merwe",
+      "email": "liezel.vdm@afrihost.co.za",
+      "phone": "+27 83 291 8841",
+      "source": "WEBSITE",
+      "budget": 1850000,
+      "formattedBudget": "R 1,850,000",
+      "preferredArea": "Randburg / Northcliff",
+      "propertyType": "House",
+      "bedrooms": 4,
+      "notes": "Relocating family from Durban. Requires off-grid solar and borehole.",
+      "assignedPractitionerId": "PRAC-a497396",
+      "assignedPractitionerName": "Abigail Lang",
+      "status": "VIEWING",
+      "followUpDate": "2026-10-01",
+      "createdAt": "2026-09-26T11:45:00Z",
+      "updatedAt": "2026-09-27T14:20:00Z"
+    },
+    {
+      "id": "LEAD-003",
+      "name": "Kavisha Pillay",
+      "email": "kavisha.pillay@fnb.co.za",
+      "phone": "+27 71 882 1094",
+      "source": "WHATSAPP",
+      "budget": 950000,
+      "formattedBudget": "R 950,000",
+      "preferredArea": "Alberton / Glenvista",
+      "propertyType": "Townhouse",
+      "bedrooms": 2,
+      "notes": "First-time home buyer looking for secure complex with pet permission.",
+      "assignedPractitionerId": "PRAC-a534401",
+      "assignedPractitionerName": "Andre White",
+      "status": "NEW",
+      "followUpDate": "2026-09-29",
+      "createdAt": "2026-09-28T07:10:00Z",
+      "updatedAt": "2026-09-28T07:10:00Z"
+    }
+  ],
+  "clients": [
+    {
+      "id": "CLI-001",
+      "name": "Cornelis & Martie Du Plessis",
+      "type": "SELLER",
+      "email": "duplessis.estate@vodamail.co.za",
+      "phone": "+27 82 441 9021",
+      "idOrRegistrationNumber": "7204155092081",
+      "address": "14 Albatross Street, Haddon, Johannesburg",
+      "propertiesCount": 1,
+      "assignedPractitionerId": "PRAC-a475626",
+      "assignedPractitionerName": "Henco Du Toit",
+      "notes": "Signed exclusive mandate for 90 days. Emigrating to New Zealand.",
+      "createdAt": "2026-09-20T09:00:00Z"
+    },
+    {
+      "id": "CLI-002",
+      "name": "Apex Horizon Holdings (Pty) Ltd",
+      "type": "OWNER",
+      "email": "directors@apexhorizon.co.za",
+      "phone": "+27 11 500 8900",
+      "idOrRegistrationNumber": "2019/482109/07",
+      "address": "Sandton City Office Towers, Sandton",
+      "propertiesCount": 3,
+      "assignedPractitionerId": "PRAC-a497396",
+      "assignedPractitionerName": "Abigail Lang",
+      "notes": "Commercial portfolio client with sectional title units.",
+      "createdAt": "2026-09-15T14:30:00Z"
+    }
+  ],
+  "deals": [
+    {
+      "id": "DEAL-001",
+      "dealReference": "PEL-DEAL-2026-081",
+      "propertyId": "ELV-117659888",
+      "propertyTitle": "3 Bedroom Apartment / Flat for Sale in Haddon",
+      "sellerName": "Cornelis Du Plessis",
+      "buyerName": "Themba Khumalo",
+      "practitionerId": "PRAC-a475626",
+      "practitionerName": "Henco Du Toit",
+      "purchasePrice": 735000,
+      "formattedPrice": "R 735,000",
+      "commissionAmount": 51450,
+      "commissionPercentage": 7,
+      "stage": "SUSPENSIVE_CONDITIONS",
+      "suspensiveConditionDate": "2026-10-15",
+      "estimatedRegistrationDate": "2026-11-30",
+      "conveyancerName": "Strauss Daly Attorneys",
+      "conveyancerContact": "conveyancing@straussdaly.co.za",
+      "notes": "Awaiting bond grant from Standard Bank. Deposit R50,000 secured in trust.",
+      "createdAt": "2026-09-22T10:00:00Z",
+      "updatedAt": "2026-09-27T16:00:00Z"
+    }
+  ],
+  "documents": [
+    {
+      "id": "DOC-001",
+      "propertyId": "ELV-117659888",
+      "propertyTitle": "3 Bedroom Apartment / Flat for Sale in Haddon",
+      "documentType": "MANDATE",
+      "title": "Signed Sole & Exclusive Mandate Agreement",
+      "fileName": "Pelser_Exclusive_Mandate_ELV-117659888.pdf",
+      "fileSize": "1.4 MB",
+      "uploadedBy": "Henco Du Toit",
+      "uploadedAt": "2026-09-20T10:00:00Z",
+      "accessPermission": "PRACTITIONER_ONLY",
+      "version": 1,
+      "url": "/documents/mandates/ELV-117659888.pdf"
+    },
+    {
+      "id": "DOC-002",
+      "propertyId": "ELV-117659888",
+      "propertyTitle": "3 Bedroom Apartment / Flat for Sale in Haddon",
+      "documentType": "CONDITION_REPORT_DISCLOSURE",
+      "title": "Mandatory Immovable Property Condition Report (Defects Disclosure)",
+      "fileName": "Defects_Disclosure_Haddon_Apartment.pdf",
+      "fileSize": "890 KB",
+      "uploadedBy": "Henco Du Toit",
+      "uploadedAt": "2026-09-21T11:30:00Z",
+      "accessPermission": "PUBLIC",
+      "version": 1,
+      "url": "/documents/disclosures/ELV-117659888.pdf"
+    },
+    {
+      "id": "DOC-003",
+      "propertyId": "ELV-117659888",
+      "propertyTitle": "3 Bedroom Apartment / Flat for Sale in Haddon",
+      "documentType": "ELECTRICAL_CERTIFICATE",
+      "title": "Electrical Certificate of Compliance (COC)",
+      "fileName": "Electrical_COC_Passed.pdf",
+      "fileSize": "640 KB",
+      "uploadedBy": "Pelser Compliance Officer",
+      "uploadedAt": "2026-09-24T15:00:00Z",
+      "accessPermission": "PRACTITIONER_ONLY",
+      "version": 1,
+      "url": "/documents/compliance/ELV-117659888-COC.pdf"
+    }
+  ],
+  "valuations": [],
+  "publicRegistrations": []
 }

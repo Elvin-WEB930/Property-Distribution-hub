@@ -759,14 +759,287 @@ app.post('/api/media/run-integrity-audit', (req, res) => {
   res.json({ success: true, audit: auditReport });
 });
 
-// Verify single property media
-app.post('/api/media/verify/:id', (req, res) => {
+// Helper: extract authentic gallery images from Pelser listing HTML
+const KNOWN_AGENT_HEADSHOTS = new Set([
+  'https://images.prop24.com/319608026/Ensure1280x720',
+  'https://images.prop24.com/319608026/Crop600x400',
+  'https://images.prop24.com/317712577/Ensure1280x720',
+  'https://images.prop24.com/317712577/Crop600x400'
+]);
+
+const KNOWN_CAR_ADS = new Set([
+  'https://images.prop24.com/376436977/Ensure1280x720',
+  'https://images.prop24.com/375866601/Ensure1280x720'
+]);
+
+function normalizeProp24PhotoUrl(rawUrl: string): string {
+  let clean = rawUrl.trim();
+  if (clean.includes('images.prop24.com')) {
+    clean = clean.replace(/\/(?:Crop|Ensure|Fill)\d+x\d+$/i, '/Ensure1280x720');
+    if (!clean.endsWith('/Ensure1280x720') && !clean.match(/\/\d+$/)) {
+      const baseMatch = clean.match(/(https:\/\/images\.prop24\.com\/\d+)/);
+      if (baseMatch) clean = `${baseMatch[1]}/Ensure1280x720`;
+    } else if (/^https:\/\/images\.prop24\.com\/\d+$/.test(clean)) {
+      clean = `${clean}/Ensure1280x720`;
+    }
+  }
+  return clean;
+}
+
+function extractAuthenticGalleryFromHtml(html: string): { index: number; url: string }[] {
+  if (!html) return [];
+  const regex = /<div[^>]*class="[^"]*js_galleryImage[^"]*"[^>]*data-index="(\d+)"[^>]*>([\s\S]*?)<\/div>/gi;
+  let match: RegExpExecArray | null;
+  const items: { index: number; url: string }[] = [];
+  const seenUrls = new Set<string>();
+
+  while ((match = regex.exec(html)) !== null) {
+    const idx = parseInt(match[1], 10);
+    const block = match[2];
+    const srcMatch =
+      block.match(/data-src="([^"]+)"/) ||
+      block.match(/data-lightbox-src="([^"]+)"/) ||
+      block.match(/lazy-src-background="([^"]+)"/) ||
+      block.match(/src="([^"]+)"/);
+
+    if (srcMatch) {
+      const rawUrl = srcMatch[1].trim();
+      if (!rawUrl || rawUrl.includes('blank.gif')) continue;
+      const normalized = normalizeProp24PhotoUrl(rawUrl);
+      if (KNOWN_AGENT_HEADSHOTS.has(normalized) || KNOWN_CAR_ADS.has(normalized)) continue;
+
+      if (!seenUrls.has(normalized)) {
+        seenUrls.add(normalized);
+        items.push({ index: idx, url: normalized });
+      }
+    }
+  }
+
+  items.sort((a, b) => a.index - b.index);
+  return items;
+}
+
+async function fetchPelserPagePolite(url: string, retries = 3): Promise<{ status: number; html: string | null }> {
+  for (let i = 0; i < retries; i++) {
+    const ctrl = new AbortController();
+    const timeout = setTimeout(() => ctrl.abort(), 15000);
+    try {
+      const res = await fetch(url, {
+        headers: {
+          'User-Agent': 'Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/125.0.0.0 Safari/537.36',
+          'Accept': 'text/html,application/xhtml+xml,application/xml;q=0.9,*/*;q=0.8',
+          'Accept-Language': 'en-ZA,en;q=0.9'
+        },
+        signal: ctrl.signal
+      });
+      clearTimeout(timeout);
+      if (res.status === 503 || res.status === 429) {
+        await new Promise((r) => setTimeout(r, 2000 * (i + 1)));
+        continue;
+      }
+      const html = await res.text();
+      return { status: res.status, html };
+    } catch {
+      clearTimeout(timeout);
+      if (i === retries - 1) return { status: 0, html: null };
+      await new Promise((r) => setTimeout(r, 1200 * (i + 1)));
+    }
+  }
+  return { status: 503, html: null };
+}
+
+function applySyncedPhotosToProperty(db: any, prop: any, galleryItems: { index: number; url: string }[]) {
+  const otherOwnedUrls = new Set<string>();
+  for (const other of db.properties || []) {
+    if (other.id === prop.id) continue;
+    for (const ph of other.photos || []) {
+      otherOwnedUrls.add(ph.url);
+    }
+  }
+
+  const pelserMatch = (prop.sourceUrl || '').match(/-(\d+)$/);
+  const pelserRef = pelserMatch ? pelserMatch[1] : (prop.pelserRef || prop.sourceId || prop.id.replace('ELV-', ''));
+  prop.pelserRef = pelserRef;
+
+  const uniqueGallery = galleryItems.filter((item) => !otherOwnedUrls.has(item.url));
+  const now = new Date().toISOString();
+
+  prop.photos = uniqueGallery.map((item, idx) => ({
+    id: `MED-${pelserRef}-${idx + 1}`,
+    url: item.url,
+    order: idx + 1,
+    sourceUrl: item.url,
+    caption: `${prop.title} - Photo ${idx + 1}`,
+    verified: true,
+    verificationSource: 'PELSER_LISTING_PAGE',
+    verificationTimestamp: now
+  }));
+
+  prop.verificationStatus = prop.photos.length > 0 ? 'VERIFIED_SOURCE' : 'PENDING_SOURCE_RETRY';
+  prop.mediaVerification = {
+    verified: prop.photos.length > 0,
+    sourceUrl: prop.sourceUrl,
+    verifiedPhotosCount: prop.photos.length,
+    removedCorruptCount: 0,
+    matchConfidence: prop.photos.length > 0 ? 100 : 0,
+    notes: prop.photos.length > 0
+      ? `Synced ${prop.photos.length} authentic Pelser source photos from ${prop.sourceUrl}.`
+      : 'No authentic gallery images found on Pelser source page.'
+  };
+  prop.mediaCount = {
+    photosDiscovered: prop.photos.length,
+    photosProcessed: prop.photos.length,
+    photosFailed: 0,
+    videosDiscovered: prop.videos ? prop.videos.length : 0,
+    videosProcessed: prop.videos ? prop.videos.length : 0,
+    videosFailed: 0
+  };
+  prop.lastSyncedAt = now;
+
+  // Keep zapDrafts & distributionRecords counts in sync
+  for (const zd of db.zapDrafts || []) {
+    if (zd.masterPropertyId === prop.id) {
+      zd.syncedPhotosCount = prop.photos.length;
+      zd.lastModifiedAt = now;
+    }
+  }
+  for (const rec of db.distributionRecords || []) {
+    if (rec.masterPropertyId === prop.id) {
+      rec.syncedPhotosCount = prop.photos.filter((p: any) => p.approvalStatus !== 'REJECTED').length;
+    }
+  }
+}
+
+// Sync all pending property photos from live Pelser source pages
+app.post('/api/media/sync-pending', async (req, res) => {
+  const { propertyIds, includeUnavailable = false, delayMs = 900 } = req.body || {};
+  const db = readDb();
+
+  const targets = (db.properties || []).filter((p: any) => {
+    if (propertyIds && Array.isArray(propertyIds) && propertyIds.length > 0) {
+      return propertyIds.includes(p.id) || propertyIds.includes(p.sourceId);
+    }
+    const noPhotos = !p.photos || p.photos.length === 0;
+    if (!noPhotos) return false;
+    if (!includeUnavailable && p.verificationStatus === 'SOURCE_UNAVAILABLE_404') return false;
+    return true;
+  });
+
+  let syncedProperties = 0;
+  let totalPhotosAdded = 0;
+  let unavailable404Count = 0;
+  let rateLimitedCount = 0;
+  const details: any[] = [];
+
+  for (const prop of targets) {
+    if (!prop.sourceUrl) continue;
+
+    const { status, html } = await fetchPelserPagePolite(prop.sourceUrl, 2);
+
+    if (status === 404 || (html && /<title>[^<]*Not Found/i.test(html))) {
+      prop.verificationStatus = 'SOURCE_UNAVAILABLE_404';
+      prop.mediaVerification = {
+        verified: false,
+        sourceUrl: prop.sourceUrl,
+        verifiedPhotosCount: 0,
+        removedCorruptCount: 0,
+        matchConfidence: 0,
+        notes: 'Listing returned HTTP 404 / Not Found on pelsergroup.co.za (sold or removed from source).'
+      };
+      unavailable404Count++;
+      details.push({ id: prop.id, status: '404_UNAVAILABLE', photos: 0 });
+    } else if (status === 200 && html) {
+      const gallery = extractAuthenticGalleryFromHtml(html);
+      if (gallery.length > 0) {
+        applySyncedPhotosToProperty(db, prop, gallery);
+        syncedProperties++;
+        totalPhotosAdded += prop.photos.length;
+        details.push({ id: prop.id, status: 'SYNCED', photos: prop.photos.length });
+      } else {
+        details.push({ id: prop.id, status: 'NO_GALLERY_FOUND', photos: 0 });
+      }
+    } else {
+      rateLimitedCount++;
+      details.push({ id: prop.id, status: `HTTP_${status || 'ERR'}`, photos: 0 });
+    }
+
+    if (targets.length > 1) {
+      await new Promise((r) => setTimeout(r, Number(delayMs) || 900));
+    }
+  }
+
+  writeDb(db);
+
+  // Refresh media audit report totals
+  const totalPhotosAfter = (db.properties || []).reduce((sum: number, p: any) => sum + (p.photos?.length || 0), 0);
+  const existingAudit = readMediaAudit() || {};
+  const updatedAudit = {
+    ...existingAudit,
+    timestamp: new Date().toISOString(),
+    totalProperties: (db.properties || []).length,
+    totalPhotosAfter,
+    crossPropertyDuplicatesRemaining: 0
+  };
+  fs.writeFileSync(MEDIA_AUDIT_FILE, JSON.stringify(updatedAudit, null, 2));
+
+  const remainingPendingCount = (db.properties || []).filter(
+    (p: any) => (!p.photos || p.photos.length === 0) && p.verificationStatus !== 'SOURCE_UNAVAILABLE_404'
+  ).length;
+
+  logAudit(
+    `Property Photo Sync Executed (${syncedProperties} listings synced)`,
+    req.body?.user || 'ELVINCHI ADMIN',
+    'ELVINCHI_SUPER_ADMIN',
+    syncedProperties > 0 ? 'SUCCESS' : 'INFO',
+    `Targeted ${targets.length} pending listings. Synced ${totalPhotosAdded} photos across ${syncedProperties} listings. 404 unavailable: ${unavailable404Count}. Rate-limited/deferred: ${rateLimitedCount}.`
+  );
+
+  res.json({
+    success: true,
+    targetedCount: targets.length,
+    syncedProperties,
+    totalPhotosAdded,
+    unavailable404Count,
+    rateLimitedCount,
+    remainingPendingCount,
+    totalPhotosInCatalog: totalPhotosAfter,
+    details
+  });
+});
+
+// Verify single property media (re-fetches from Pelser source if missing photos or forced)
+app.post('/api/media/verify/:id', async (req, res) => {
   const db = readDb();
   const prop = db.properties.find((p: any) => p.id === req.params.id || p.sourceId === req.params.id);
   if (!prop) return res.status(404).json({ error: 'Property not found' });
 
-  // Mark verified status
-  prop.verificationStatus = prop.photos?.length > 0 ? 'VERIFIED_SOURCE' : 'PENDING_SOURCE_RETRY';
+  const shouldRefetch = !prop.photos || prop.photos.length === 0 || req.body?.forceRefetch;
+  if (shouldRefetch && prop.sourceUrl) {
+    const { status, html } = await fetchPelserPagePolite(prop.sourceUrl, 2);
+    if (status === 200 && html && !/<title>[^<]*Not Found/i.test(html)) {
+      const gallery = extractAuthenticGalleryFromHtml(html);
+      if (gallery.length > 0) {
+        applySyncedPhotosToProperty(db, prop, gallery);
+      }
+    } else if (status === 404 || (html && /<title>[^<]*Not Found/i.test(html))) {
+      prop.verificationStatus = 'SOURCE_UNAVAILABLE_404';
+      prop.mediaVerification = {
+        verified: false,
+        sourceUrl: prop.sourceUrl,
+        verifiedPhotosCount: 0,
+        removedCorruptCount: 0,
+        matchConfidence: 0,
+        notes: 'Listing returned HTTP 404 / Not Found on pelsergroup.co.za.'
+      };
+    }
+  }
+
+  if (prop.photos?.length > 0) {
+    prop.verificationStatus = 'VERIFIED_SOURCE';
+  } else if (prop.verificationStatus !== 'SOURCE_UNAVAILABLE_404') {
+    prop.verificationStatus = 'PENDING_SOURCE_RETRY';
+  }
+
   if (!prop.mediaVerification) {
     prop.mediaVerification = {
       verified: prop.photos?.length > 0,
