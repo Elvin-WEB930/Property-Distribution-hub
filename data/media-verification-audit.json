@@ -1,0 +1,763 @@
+{
+  "timestamp": "2026-09-27T14:22:08.842Z",
+  "totalProperties": 75,
+  "totalPhotosBefore": 394,
+  "totalPhotosAfter": 258,
+  "removedCorruptPhotos": 136,
+  "removedAgentHeadshots": 0,
+  "removedCarAds": 0,
+  "removedCrossListingDuplicates": 65,
+  "cleanedProperties": [
+    {
+      "id": "ELV-117659888",
+      "title": "3 Bedroom Apartment / Flat for Sale in Haddon",
+      "practitionerName": "Henco Du Toit",
+      "sourceUrl": "https://www.pelsergroup.co.za/3-bedroom-apartment-flat-for-sale-in-haddon-117659888",
+      "previousPhotos": 35,
+      "verifiedPhotos": 29,
+      "removedCount": 6,
+      "status": "VERIFIED_SOURCE"
+    },
+    {
+      "id": "ELV-117546190",
+      "title": "4 Bedroom Apartment / Flat for Sale in Willows",
+      "practitionerName": "Henco Du Toit",
+      "sourceUrl": "https://www.pelsergroup.co.za/4-bedroom-apartment-flat-for-sale-in-willows-117546190",
+      "previousPhotos": 19,
+      "verifiedPhotos": 11,
+      "removedCount": 8,
+      "status": "VERIFIED_SOURCE"
+    },
+    {
+      "id": "ELV-117567775",
+      "title": "2 Bedroom House for Sale in Savanna City",
+      "practitionerName": "Henco Du Toit",
+      "sourceUrl": "https://www.pelsergroup.co.za/2-bedroom-house-for-sale-in-savanna-city-117567775",
+      "previousPhotos": 24,
+      "verifiedPhotos": 17,
+      "removedCount": 7,
+      "status": "VERIFIED_SOURCE"
+    },
+    {
+      "id": "ELV-117525265",
+      "title": "Commercial Property for Sale in Carenvale",
+      "practitionerName": "Henco Du Toit",
+      "sourceUrl": "https://www.pelsergroup.co.za/commercial-property-for-sale-in-carenvale-117525265",
+      "previousPhotos": 20,
+      "verifiedPhotos": 13,
+      "removedCount": 7,
+      "status": "VERIFIED_SOURCE"
+    },
+    {
+      "id": "ELV-117552715",
+      "title": "2 Bedroom Apartment / Flat for Sale in Edleen",
+      "practitionerName": "Henco Du Toit",
+      "sourceUrl": "https://www.pelsergroup.co.za/2-bedroom-apartment-flat-for-sale-in-edleen-117552715",
+      "previousPhotos": 38,
+      "verifiedPhotos": 30,
+      "removedCount": 8,
+      "status": "VERIFIED_SOURCE"
+    },
+    {
+      "id": "ELV-117553091",
+      "title": "12 Bedroom House for Sale in Universitas Ridge",
+      "practitionerName": "Henco Du Toit",
+      "sourceUrl": "https://www.pelsergroup.co.za/12-bedroom-house-for-sale-in-universitas-ridge-117553091",
+      "previousPhotos": 36,
+      "verifiedPhotos": 28,
+      "removedCount": 8,
+      "status": "VERIFIED_SOURCE"
+    },
+    {
+      "id": "ELV-117202404",
+      "title": "Vacant Land / Plot for Sale in Mohlakeng",
+      "practitionerName": "Henco Du Toit",
+      "sourceUrl": "https://www.pelsergroup.co.za/vacant-land-plot-for-sale-in-mohlakeng-117202404",
+      "previousPhotos": 13,
+      "verifiedPhotos": 6,
+      "removedCount": 7,
+      "status": "VERIFIED_SOURCE"
+    },
+    {
+      "id": "ELV-117618301",
+      "title": "4 Bedroom House for Sale in Lombardy West",
+      "practitionerName": "Henco Du Toit",
+      "sourceUrl": "https://www.pelsergroup.co.za/4-bedroom-house-for-sale-in-lombardy-west-117618301",
+      "previousPhotos": 90,
+      "verifiedPhotos": 84,
+      "removedCount": 6,
+      "status": "VERIFIED_SOURCE"
+    },
+    {
+      "id": "ELV-117363640",
+      "title": "5 Bedroom House for Sale in Roodepoort Central",
+      "practitionerName": "Henco Du Toit",
+      "sourceUrl": "https://www.pelsergroup.co.za/5-bedroom-house-for-sale-in-roodepoort-central-117363640",
+      "previousPhotos": 28,
+      "verifiedPhotos": 21,
+      "removedCount": 7,
+      "status": "VERIFIED_SOURCE"
+    },
+    {
+      "id": "ELV-117521267",
+      "title": "Farm for Sale in Tenacre AH",
+      "practitionerName": "Henco Du Toit",
+      "sourceUrl": "https://www.pelsergroup.co.za/farm-for-sale-in-tenacre-ah-117521267",
+      "previousPhotos": 26,
+      "verifiedPhotos": 19,
+      "removedCount": 7,
+      "status": "VERIFIED_SOURCE"
+    },
+    {
+      "id": "ELV-116890001",
+      "title": "2 Bedroom Apartment Flat For Sale In Edleen",
+      "practitionerName": "Henco Du Toit",
+      "sourceUrl": "https://www.pelsergroup.co.za/2-bedroom-apartment-flat-for-sale-in-edleen-116890001",
+      "previousPhotos": 1,
+      "verifiedPhotos": 0,
+      "removedCount": 1,
+      "status": "PENDING_SOURCE_RETRY"
+    },
+    {
+      "id": "ELV-117360091",
+      "title": "2 Bedroom Apartment Flat For Sale In Kempton Park Ext 4",
+      "practitionerName": "Henco Du Toit",
+      "sourceUrl": "https://www.pelsergroup.co.za/2-bedroom-apartment-flat-for-sale-in-kempton-park-ext-4-117360091",
+      "previousPhotos": 1,
+      "verifiedPhotos": 0,
+      "removedCount": 1,
+      "status": "PENDING_SOURCE_RETRY"
+    },
+    {
+      "id": "ELV-116036817",
+      "title": "3 Bedroom House For Sale In Vanderbijlpark Cw 6",
+      "practitionerName": "Henco Du Toit",
+      "sourceUrl": "https://www.pelsergroup.co.za/3-bedroom-house-for-sale-in-vanderbijlpark-cw-6-116036817",
+      "previousPhotos": 1,
+      "verifiedPhotos": 0,
+      "removedCount": 1,
+      "status": "PENDING_SOURCE_RETRY"
+    },
+    {
+      "id": "ELV-117359890",
+      "title": "Farm For Sale In Blue Saddle Ranches",
+      "practitionerName": "Henco Du Toit",
+      "sourceUrl": "https://www.pelsergroup.co.za/farm-for-sale-in-blue-saddle-ranches-117359890",
+      "previousPhotos": 1,
+      "verifiedPhotos": 0,
+      "removedCount": 1,
+      "status": "PENDING_SOURCE_RETRY"
+    },
+    {
+      "id": "ELV-117415074",
+      "title": "3 Bedroom House For Sale In Raceway",
+      "practitionerName": "Henco Du Toit",
+      "sourceUrl": "https://www.pelsergroup.co.za/3-bedroom-house-for-sale-in-raceway-117415074",
+      "previousPhotos": 1,
+      "verifiedPhotos": 0,
+      "removedCount": 1,
+      "status": "PENDING_SOURCE_RETRY"
+    },
+    {
+      "id": "ELV-117182886",
+      "title": "6 Bedroom House For Sale In Mondeor",
+      "practitionerName": "Henco Du Toit",
+      "sourceUrl": "https://www.pelsergroup.co.za/6-bedroom-house-for-sale-in-mondeor-117182886",
+      "previousPhotos": 1,
+      "verifiedPhotos": 0,
+      "removedCount": 1,
+      "status": "PENDING_SOURCE_RETRY"
+    },
+    {
+      "id": "ELV-117269859",
+      "title": "4 Bedroom House For Sale In Eastleigh",
+      "practitionerName": "Henco Du Toit",
+      "sourceUrl": "https://www.pelsergroup.co.za/4-bedroom-house-for-sale-in-eastleigh-117269859",
+      "previousPhotos": 1,
+      "verifiedPhotos": 0,
+      "removedCount": 1,
+      "status": "PENDING_SOURCE_RETRY"
+    },
+    {
+      "id": "ELV-117202424",
+      "title": "Vacant Land Plot For Sale In Mohlakeng",
+      "practitionerName": "Henco Du Toit",
+      "sourceUrl": "https://www.pelsergroup.co.za/vacant-land-plot-for-sale-in-mohlakeng-117202424",
+      "previousPhotos": 1,
+      "verifiedPhotos": 0,
+      "removedCount": 1,
+      "status": "PENDING_SOURCE_RETRY"
+    },
+    {
+      "id": "ELV-117148101",
+      "title": "3 Bedroom House For Sale In Henley On Klip",
+      "practitionerName": "Henco Du Toit",
+      "sourceUrl": "https://www.pelsergroup.co.za/3-bedroom-house-for-sale-in-henley-on-klip-117148101",
+      "previousPhotos": 1,
+      "verifiedPhotos": 0,
+      "removedCount": 1,
+      "status": "PENDING_SOURCE_RETRY"
+    },
+    {
+      "id": "ELV-117117940",
+      "title": "5 Bedroom House For Sale In Westdene",
+      "practitionerName": "Henco Du Toit",
+      "sourceUrl": "https://www.pelsergroup.co.za/5-bedroom-house-for-sale-in-westdene-117117940",
+      "previousPhotos": 1,
+      "verifiedPhotos": 0,
+      "removedCount": 1,
+      "status": "PENDING_SOURCE_RETRY"
+    },
+    {
+      "id": "ELV-117269773",
+      "title": "2 Bedroom Townhouse For Sale In Verwoerdpark",
+      "practitionerName": "Henco Du Toit",
+      "sourceUrl": "https://www.pelsergroup.co.za/2-bedroom-townhouse-for-sale-in-verwoerdpark-117269773",
+      "previousPhotos": 1,
+      "verifiedPhotos": 0,
+      "removedCount": 1,
+      "status": "PENDING_SOURCE_RETRY"
+    },
+    {
+      "id": "ELV-117112677",
+      "title": "2 Bedroom House For Sale In Savanna City",
+      "practitionerName": "Henco Du Toit",
+      "sourceUrl": "https://www.pelsergroup.co.za/2-bedroom-house-for-sale-in-savanna-city-117112677",
+      "previousPhotos": 1,
+      "verifiedPhotos": 0,
+      "removedCount": 1,
+      "status": "PENDING_SOURCE_RETRY"
+    },
+    {
+      "id": "ELV-117179372",
+      "title": "3 Bedroom House For Sale In Mapetla",
+      "practitionerName": "Henco Du Toit",
+      "sourceUrl": "https://www.pelsergroup.co.za/3-bedroom-house-for-sale-in-mapetla-117179372",
+      "previousPhotos": 1,
+      "verifiedPhotos": 0,
+      "removedCount": 1,
+      "status": "PENDING_SOURCE_RETRY"
+    },
+    {
+      "id": "ELV-116850678",
+      "title": "2 Bedroom Apartment Flat For Sale In Universitas",
+      "practitionerName": "Henco Du Toit",
+      "sourceUrl": "https://www.pelsergroup.co.za/2-bedroom-apartment-flat-for-sale-in-universitas-116850678",
+      "previousPhotos": 1,
+      "verifiedPhotos": 0,
+      "removedCount": 1,
+      "status": "PENDING_SOURCE_RETRY"
+    },
+    {
+      "id": "ELV-117182611",
+      "title": "Farm For Sale In Blesboklaagte",
+      "practitionerName": "Henco Du Toit",
+      "sourceUrl": "https://www.pelsergroup.co.za/farm-for-sale-in-blesboklaagte-117182611",
+      "previousPhotos": 1,
+      "verifiedPhotos": 0,
+      "removedCount": 1,
+      "status": "PENDING_SOURCE_RETRY"
+    },
+    {
+      "id": "ELV-116908573",
+      "title": "1 Bedroom Apartment Flat For Sale In Brandwag",
+      "practitionerName": "Henco Du Toit",
+      "sourceUrl": "https://www.pelsergroup.co.za/1-bedroom-apartment-flat-for-sale-in-brandwag-116908573",
+      "previousPhotos": 1,
+      "verifiedPhotos": 0,
+      "removedCount": 1,
+      "status": "PENDING_SOURCE_RETRY"
+    },
+    {
+      "id": "ELV-113827558",
+      "title": "2 Bedroom Apartment Flat For Sale In Bloemfontein Central",
+      "practitionerName": "Henco Du Toit",
+      "sourceUrl": "https://www.pelsergroup.co.za/2-bedroom-apartment-flat-for-sale-in-bloemfontein-central-113827558",
+      "previousPhotos": 1,
+      "verifiedPhotos": 0,
+      "removedCount": 1,
+      "status": "PENDING_SOURCE_RETRY"
+    },
+    {
+      "id": "ELV-113824154",
+      "title": "Vacant Land Plot For Sale In Parys Golf Country Estate",
+      "practitionerName": "Henco Du Toit",
+      "sourceUrl": "https://www.pelsergroup.co.za/vacant-land-plot-for-sale-in-parys-golf-country-estate-113824154",
+      "previousPhotos": 1,
+      "verifiedPhotos": 0,
+      "removedCount": 1,
+      "status": "PENDING_SOURCE_RETRY"
+    },
+    {
+      "id": "ELV-116045159",
+      "title": "2 Bedroom House For Sale In Savanna City",
+      "practitionerName": "Henco Du Toit",
+      "sourceUrl": "https://www.pelsergroup.co.za/2-bedroom-house-for-sale-in-savanna-city-116045159",
+      "previousPhotos": 1,
+      "verifiedPhotos": 0,
+      "removedCount": 1,
+      "status": "PENDING_SOURCE_RETRY"
+    },
+    {
+      "id": "ELV-116088776",
+      "title": "3 Bedroom Townhouse For Sale In Danie Taljaard Park",
+      "practitionerName": "Henco Du Toit",
+      "sourceUrl": "https://www.pelsergroup.co.za/3-bedroom-townhouse-for-sale-in-danie-taljaard-park-116088776",
+      "previousPhotos": 1,
+      "verifiedPhotos": 0,
+      "removedCount": 1,
+      "status": "PENDING_SOURCE_RETRY"
+    },
+    {
+      "id": "ELV-116317389",
+      "title": "3 Bedroom House For Sale In Daleside",
+      "practitionerName": "Henco Du Toit",
+      "sourceUrl": "https://www.pelsergroup.co.za/3-bedroom-house-for-sale-in-daleside-116317389",
+      "previousPhotos": 1,
+      "verifiedPhotos": 0,
+      "removedCount": 1,
+      "status": "PENDING_SOURCE_RETRY"
+    },
+    {
+      "id": "ELV-113837318",
+      "title": "Farm For Sale In Lakeview",
+      "practitionerName": "Henco Du Toit",
+      "sourceUrl": "https://www.pelsergroup.co.za/farm-for-sale-in-lakeview-113837318",
+      "previousPhotos": 1,
+      "verifiedPhotos": 0,
+      "removedCount": 1,
+      "status": "PENDING_SOURCE_RETRY"
+    },
+    {
+      "id": "ELV-116908742",
+      "title": "1 Bedroom Apartment Flat For Sale In Brandwag",
+      "practitionerName": "Henco Du Toit",
+      "sourceUrl": "https://www.pelsergroup.co.za/1-bedroom-apartment-flat-for-sale-in-brandwag-116908742",
+      "previousPhotos": 1,
+      "verifiedPhotos": 0,
+      "removedCount": 1,
+      "status": "PENDING_SOURCE_RETRY"
+    },
+    {
+      "id": "ELV-116117720",
+      "title": "Commercial Property For Sale In Kempton Park Central",
+      "practitionerName": "Henco Du Toit",
+      "sourceUrl": "https://www.pelsergroup.co.za/commercial-property-for-sale-in-kempton-park-central-116117720",
+      "previousPhotos": 1,
+      "verifiedPhotos": 0,
+      "removedCount": 1,
+      "status": "PENDING_SOURCE_RETRY"
+    },
+    {
+      "id": "ELV-115421770",
+      "title": "House For Sale In Hillside",
+      "practitionerName": "Henco Du Toit",
+      "sourceUrl": "https://www.pelsergroup.co.za/house-for-sale-in-hillside-115421770",
+      "previousPhotos": 1,
+      "verifiedPhotos": 0,
+      "removedCount": 1,
+      "status": "PENDING_SOURCE_RETRY"
+    },
+    {
+      "id": "ELV-116816082",
+      "title": "Farm For Sale In Lakeview",
+      "practitionerName": "Henco Du Toit",
+      "sourceUrl": "https://www.pelsergroup.co.za/farm-for-sale-in-lakeview-116816082",
+      "previousPhotos": 1,
+      "verifiedPhotos": 0,
+      "removedCount": 1,
+      "status": "PENDING_SOURCE_RETRY"
+    },
+    {
+      "id": "ELV-116316949",
+      "title": "Vacant Land Plot For Sale In Daleside",
+      "practitionerName": "Henco Du Toit",
+      "sourceUrl": "https://www.pelsergroup.co.za/vacant-land-plot-for-sale-in-daleside-116316949",
+      "previousPhotos": 1,
+      "verifiedPhotos": 0,
+      "removedCount": 1,
+      "status": "PENDING_SOURCE_RETRY"
+    },
+    {
+      "id": "ELV-117530888",
+      "title": "3 Bedroom Townhouse For Sale In Wild Olive Estate",
+      "practitionerName": "Abigail Lang",
+      "sourceUrl": "https://www.pelsergroup.co.za/3-bedroom-townhouse-for-sale-in-wild-olive-estate-117530888",
+      "previousPhotos": 1,
+      "verifiedPhotos": 0,
+      "removedCount": 1,
+      "status": "PENDING_SOURCE_RETRY"
+    },
+    {
+      "id": "ELV-117527447",
+      "title": "2 Bedroom Apartment Flat For Sale In Hospitaalpark",
+      "practitionerName": "Abigail Lang",
+      "sourceUrl": "https://www.pelsergroup.co.za/2-bedroom-apartment-flat-for-sale-in-hospitaalpark-117527447",
+      "previousPhotos": 1,
+      "verifiedPhotos": 0,
+      "removedCount": 1,
+      "status": "PENDING_SOURCE_RETRY"
+    },
+    {
+      "id": "ELV-117407994",
+      "title": "Farm For Sale In Fairview",
+      "practitionerName": "Abigail Lang",
+      "sourceUrl": "https://www.pelsergroup.co.za/farm-for-sale-in-fairview-117407994",
+      "previousPhotos": 1,
+      "verifiedPhotos": 0,
+      "removedCount": 1,
+      "status": "PENDING_SOURCE_RETRY"
+    },
+    {
+      "id": "ELV-116923083",
+      "title": "2 Bedroom Apartment Flat For Sale In Hospitaalpark",
+      "practitionerName": "Abigail Lang",
+      "sourceUrl": "https://www.pelsergroup.co.za/2-bedroom-apartment-flat-for-sale-in-hospitaalpark-116923083",
+      "previousPhotos": 1,
+      "verifiedPhotos": 0,
+      "removedCount": 1,
+      "status": "PENDING_SOURCE_RETRY"
+    },
+    {
+      "id": "ELV-117417341",
+      "title": "2 Bedroom Apartment Flat For Sale In Pellissier",
+      "practitionerName": "Abigail Lang",
+      "sourceUrl": "https://www.pelsergroup.co.za/2-bedroom-apartment-flat-for-sale-in-pellissier-117417341",
+      "previousPhotos": 1,
+      "verifiedPhotos": 0,
+      "removedCount": 1,
+      "status": "PENDING_SOURCE_RETRY"
+    },
+    {
+      "id": "ELV-115540165",
+      "title": "2 Bedroom Apartment Flat For Sale In Langenhovenpark",
+      "practitionerName": "Abigail Lang",
+      "sourceUrl": "https://www.pelsergroup.co.za/2-bedroom-apartment-flat-for-sale-in-langenhovenpark-115540165",
+      "previousPhotos": 1,
+      "verifiedPhotos": 0,
+      "removedCount": 1,
+      "status": "PENDING_SOURCE_RETRY"
+    },
+    {
+      "id": "ELV-117386572",
+      "title": "4 Bedroom House For Sale In Dan Pienaar",
+      "practitionerName": "Andre White",
+      "sourceUrl": "https://www.pelsergroup.co.za/4-bedroom-house-for-sale-in-dan-pienaar-117386572",
+      "previousPhotos": 1,
+      "verifiedPhotos": 0,
+      "removedCount": 1,
+      "status": "PENDING_SOURCE_RETRY"
+    },
+    {
+      "id": "ELV-115453595",
+      "title": "1 Bedroom Apartment Flat For Sale In Westdene",
+      "practitionerName": "Abigail Lang",
+      "sourceUrl": "https://www.pelsergroup.co.za/1-bedroom-apartment-flat-for-sale-in-westdene-115453595",
+      "previousPhotos": 1,
+      "verifiedPhotos": 0,
+      "removedCount": 1,
+      "status": "PENDING_SOURCE_RETRY"
+    },
+    {
+      "id": "ELV-117080115",
+      "title": "4 Bedroom House For Sale In Dan Pienaar",
+      "practitionerName": "Andre White",
+      "sourceUrl": "https://www.pelsergroup.co.za/4-bedroom-house-for-sale-in-dan-pienaar-117080115",
+      "previousPhotos": 1,
+      "verifiedPhotos": 0,
+      "removedCount": 1,
+      "status": "PENDING_SOURCE_RETRY"
+    },
+    {
+      "id": "ELV-117590431",
+      "title": "4 Bedroom House For Sale In Fichardt Park",
+      "practitionerName": "Alta Louw",
+      "sourceUrl": "https://www.pelsergroup.co.za/4-bedroom-house-for-sale-in-fichardt-park-117590431",
+      "previousPhotos": 1,
+      "verifiedPhotos": 0,
+      "removedCount": 1,
+      "status": "PENDING_SOURCE_RETRY"
+    },
+    {
+      "id": "ELV-115251542",
+      "title": "3 Bedroom House For Sale In Grasslands",
+      "practitionerName": "Alta Louw",
+      "sourceUrl": "https://www.pelsergroup.co.za/3-bedroom-house-for-sale-in-grasslands-115251542",
+      "previousPhotos": 1,
+      "verifiedPhotos": 0,
+      "removedCount": 1,
+      "status": "PENDING_SOURCE_RETRY"
+    },
+    {
+      "id": "ELV-116870533",
+      "title": "4 Bedroom House For Sale In Fichardt Park",
+      "practitionerName": "Alta Louw",
+      "sourceUrl": "https://www.pelsergroup.co.za/4-bedroom-house-for-sale-in-fichardt-park-116870533",
+      "previousPhotos": 1,
+      "verifiedPhotos": 0,
+      "removedCount": 1,
+      "status": "PENDING_SOURCE_RETRY"
+    },
+    {
+      "id": "ELV-117210624",
+      "title": "2 Bedroom Apartment Flat For Sale In Universitas",
+      "practitionerName": "Ann Usher",
+      "sourceUrl": "https://www.pelsergroup.co.za/2-bedroom-apartment-flat-for-sale-in-universitas-117210624",
+      "previousPhotos": 1,
+      "verifiedPhotos": 0,
+      "removedCount": 1,
+      "status": "PENDING_SOURCE_RETRY"
+    },
+    {
+      "id": "ELV-117349537",
+      "title": "1 Bedroom Apartment Flat For Sale In Brandwag",
+      "practitionerName": "Ann Usher",
+      "sourceUrl": "https://www.pelsergroup.co.za/1-bedroom-apartment-flat-for-sale-in-brandwag-117349537",
+      "previousPhotos": 1,
+      "verifiedPhotos": 0,
+      "removedCount": 1,
+      "status": "PENDING_SOURCE_RETRY"
+    },
+    {
+      "id": "ELV-114730245",
+      "title": "1 Bedroom Apartment Flat For Sale In Vredenhof Sh",
+      "practitionerName": "Ann Usher",
+      "sourceUrl": "https://www.pelsergroup.co.za/1-bedroom-apartment-flat-for-sale-in-vredenhof-sh-114730245",
+      "previousPhotos": 1,
+      "verifiedPhotos": 0,
+      "removedCount": 1,
+      "status": "PENDING_SOURCE_RETRY"
+    },
+    {
+      "id": "ELV-116899175",
+      "title": "1 Bedroom Apartment Flat For Sale In Brandwag",
+      "practitionerName": "Ann Usher",
+      "sourceUrl": "https://www.pelsergroup.co.za/1-bedroom-apartment-flat-for-sale-in-brandwag-116899175",
+      "previousPhotos": 1,
+      "verifiedPhotos": 0,
+      "removedCount": 1,
+      "status": "PENDING_SOURCE_RETRY"
+    },
+    {
+      "id": "ELV-114712205",
+      "title": "1 Bedroom Apartment Flat For Sale In Vredenhof Sh",
+      "practitionerName": "Ann Usher",
+      "sourceUrl": "https://www.pelsergroup.co.za/1-bedroom-apartment-flat-for-sale-in-vredenhof-sh-114712205",
+      "previousPhotos": 1,
+      "verifiedPhotos": 0,
+      "removedCount": 1,
+      "status": "PENDING_SOURCE_RETRY"
+    },
+    {
+      "id": "ELV-117608086",
+      "title": "4 Bedroom House For Sale In Langenhovenpark",
+      "practitionerName": "Asemahle Nkcaza",
+      "sourceUrl": "https://www.pelsergroup.co.za/4-bedroom-house-for-sale-in-langenhovenpark-117608086",
+      "previousPhotos": 1,
+      "verifiedPhotos": 0,
+      "removedCount": 1,
+      "status": "PENDING_SOURCE_RETRY"
+    },
+    {
+      "id": "ELV-117639965",
+      "title": "2 Bedroom Apartment Flat For Sale In Pellissier",
+      "practitionerName": "Asemahle Nkcaza",
+      "sourceUrl": "https://www.pelsergroup.co.za/2-bedroom-apartment-flat-for-sale-in-pellissier-117639965",
+      "previousPhotos": 1,
+      "verifiedPhotos": 0,
+      "removedCount": 1,
+      "status": "PENDING_SOURCE_RETRY"
+    },
+    {
+      "id": "ELV-117596088",
+      "title": "2 Bedroom Apartment Flat For Sale In Navalsig",
+      "practitionerName": "Asemahle Nkcaza",
+      "sourceUrl": "https://www.pelsergroup.co.za/2-bedroom-apartment-flat-for-sale-in-navalsig-117596088",
+      "previousPhotos": 1,
+      "verifiedPhotos": 0,
+      "removedCount": 1,
+      "status": "PENDING_SOURCE_RETRY"
+    },
+    {
+      "id": "ELV-117544618",
+      "title": "5 Bedroom House For Sale In Rocklands",
+      "practitionerName": "Asemahle Nkcaza",
+      "sourceUrl": "https://www.pelsergroup.co.za/5-bedroom-house-for-sale-in-rocklands-117544618",
+      "previousPhotos": 1,
+      "verifiedPhotos": 0,
+      "removedCount": 1,
+      "status": "PENDING_SOURCE_RETRY"
+    },
+    {
+      "id": "ELV-117017372",
+      "title": "1 Bedroom Apartment Flat For Sale In Willows",
+      "practitionerName": "Asemahle Nkcaza",
+      "sourceUrl": "https://www.pelsergroup.co.za/1-bedroom-apartment-flat-for-sale-in-willows-117017372",
+      "previousPhotos": 1,
+      "verifiedPhotos": 0,
+      "removedCount": 1,
+      "status": "PENDING_SOURCE_RETRY"
+    },
+    {
+      "id": "ELV-117569397",
+      "title": "1 Bedroom Apartment Flat For Sale In Navalsig",
+      "practitionerName": "Asemahle Nkcaza",
+      "sourceUrl": "https://www.pelsergroup.co.za/1-bedroom-apartment-flat-for-sale-in-navalsig-117569397",
+      "previousPhotos": 1,
+      "verifiedPhotos": 0,
+      "removedCount": 1,
+      "status": "PENDING_SOURCE_RETRY"
+    },
+    {
+      "id": "ELV-117569389",
+      "title": "1 Bedroom Apartment Flat For Sale In Navalsig",
+      "practitionerName": "Asemahle Nkcaza",
+      "sourceUrl": "https://www.pelsergroup.co.za/1-bedroom-apartment-flat-for-sale-in-navalsig-117569389",
+      "previousPhotos": 1,
+      "verifiedPhotos": 0,
+      "removedCount": 1,
+      "status": "PENDING_SOURCE_RETRY"
+    },
+    {
+      "id": "ELV-117530879",
+      "title": "4 Bedroom House For Sale In Mdantsane Nu 10",
+      "practitionerName": "Asemahle Nkcaza",
+      "sourceUrl": "https://www.pelsergroup.co.za/4-bedroom-house-for-sale-in-mdantsane-nu-10-117530879",
+      "previousPhotos": 1,
+      "verifiedPhotos": 0,
+      "removedCount": 1,
+      "status": "PENDING_SOURCE_RETRY"
+    },
+    {
+      "id": "ELV-117569385",
+      "title": "1 Bedroom Apartment Flat For Sale In Navalsig",
+      "practitionerName": "Asemahle Nkcaza",
+      "sourceUrl": "https://www.pelsergroup.co.za/1-bedroom-apartment-flat-for-sale-in-navalsig-117569385",
+      "previousPhotos": 1,
+      "verifiedPhotos": 0,
+      "removedCount": 1,
+      "status": "PENDING_SOURCE_RETRY"
+    },
+    {
+      "id": "ELV-117513267",
+      "title": "2 Bedroom House For Sale In Lourierpark",
+      "practitionerName": "Asemahle Nkcaza",
+      "sourceUrl": "https://www.pelsergroup.co.za/2-bedroom-house-for-sale-in-lourierpark-117513267",
+      "previousPhotos": 1,
+      "verifiedPhotos": 0,
+      "removedCount": 1,
+      "status": "PENDING_SOURCE_RETRY"
+    },
+    {
+      "id": "ELV-117397829",
+      "title": "2 Bedroom House For Sale In Bloemside 3",
+      "practitionerName": "Asemahle Nkcaza",
+      "sourceUrl": "https://www.pelsergroup.co.za/2-bedroom-house-for-sale-in-bloemside-3-117397829",
+      "previousPhotos": 1,
+      "verifiedPhotos": 0,
+      "removedCount": 1,
+      "status": "PENDING_SOURCE_RETRY"
+    },
+    {
+      "id": "ELV-117342401",
+      "title": "3 Bedroom Townhouse For Sale In Willows",
+      "practitionerName": "Asemahle Nkcaza",
+      "sourceUrl": "https://www.pelsergroup.co.za/3-bedroom-townhouse-for-sale-in-willows-117342401",
+      "previousPhotos": 1,
+      "verifiedPhotos": 0,
+      "removedCount": 1,
+      "status": "PENDING_SOURCE_RETRY"
+    },
+    {
+      "id": "ELV-117007912",
+      "title": "3 Bedroom Apartment Flat For Sale In Bloemfontein Central",
+      "practitionerName": "Asemahle Nkcaza",
+      "sourceUrl": "https://www.pelsergroup.co.za/3-bedroom-apartment-flat-for-sale-in-bloemfontein-central-117007912",
+      "previousPhotos": 1,
+      "verifiedPhotos": 0,
+      "removedCount": 1,
+      "status": "PENDING_SOURCE_RETRY"
+    },
+    {
+      "id": "ELV-117293211",
+      "title": "2 Bedroom Townhouse For Sale In Douglas Valley",
+      "practitionerName": "Asemahle Nkcaza",
+      "sourceUrl": "https://www.pelsergroup.co.za/2-bedroom-townhouse-for-sale-in-douglas-valley-117293211",
+      "previousPhotos": 1,
+      "verifiedPhotos": 0,
+      "removedCount": 1,
+      "status": "PENDING_SOURCE_RETRY"
+    },
+    {
+      "id": "ELV-117380242",
+      "title": "1 Bedroom Apartment Flat For Sale In Willows",
+      "practitionerName": "Asemahle Nkcaza",
+      "sourceUrl": "https://www.pelsergroup.co.za/1-bedroom-apartment-flat-for-sale-in-willows-117380242",
+      "previousPhotos": 1,
+      "verifiedPhotos": 0,
+      "removedCount": 1,
+      "status": "PENDING_SOURCE_RETRY"
+    },
+    {
+      "id": "ELV-116952356",
+      "title": "2 Bedroom Townhouse For Sale In Fauna",
+      "practitionerName": "Asemahle Nkcaza",
+      "sourceUrl": "https://www.pelsergroup.co.za/2-bedroom-townhouse-for-sale-in-fauna-116952356",
+      "previousPhotos": 1,
+      "verifiedPhotos": 0,
+      "removedCount": 1,
+      "status": "PENDING_SOURCE_RETRY"
+    },
+    {
+      "id": "ELV-117148008",
+      "title": "4 Bedroom Townhouse For Sale In Shellyvale",
+      "practitionerName": "Asemahle Nkcaza",
+      "sourceUrl": "https://www.pelsergroup.co.za/4-bedroom-townhouse-for-sale-in-shellyvale-117148008",
+      "previousPhotos": 1,
+      "verifiedPhotos": 0,
+      "removedCount": 1,
+      "status": "PENDING_SOURCE_RETRY"
+    },
+    {
+      "id": "ELV-117174682",
+      "title": "Vacant Land Plot For Sale In Martindale",
+      "practitionerName": "Asemahle Nkcaza",
+      "sourceUrl": "https://www.pelsergroup.co.za/vacant-land-plot-for-sale-in-martindale-117174682",
+      "previousPhotos": 1,
+      "verifiedPhotos": 0,
+      "removedCount": 1,
+      "status": "PENDING_SOURCE_RETRY"
+    },
+    {
+      "id": "ELV-117243335",
+      "title": "3 Bedroom House For Sale In Lourierpark",
+      "practitionerName": "Asemahle Nkcaza",
+      "sourceUrl": "https://www.pelsergroup.co.za/3-bedroom-house-for-sale-in-lourierpark-117243335",
+      "previousPhotos": 1,
+      "verifiedPhotos": 0,
+      "removedCount": 1,
+      "status": "PENDING_SOURCE_RETRY"
+    },
+    {
+      "id": "ELV-116350032",
+      "title": "3 Bedroom Townhouse For Sale In Noordhoek",
+      "practitionerName": "Asemahle Nkcaza",
+      "sourceUrl": "https://www.pelsergroup.co.za/3-bedroom-townhouse-for-sale-in-noordhoek-116350032",
+      "previousPhotos": 1,
+      "verifiedPhotos": 0,
+      "removedCount": 1,
+      "status": "PENDING_SOURCE_RETRY"
+    },
+    {
+      "id": "ELV-116897993",
+      "title": "3 Bedroom Apartment Flat For Sale In Navalsig",
+      "practitionerName": "Asemahle Nkcaza",
+      "sourceUrl": "https://www.pelsergroup.co.za/3-bedroom-apartment-flat-for-sale-in-navalsig-116897993",
+      "previousPhotos": 1,
+      "verifiedPhotos": 0,
+      "removedCount": 1,
+      "status": "PENDING_SOURCE_RETRY"
+    }
+  ],
+  "crossPropertyDuplicatesRemaining": 0
+}

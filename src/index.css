@@ -1,0 +1,22 @@
+@import "tailwindcss";
+
+@layer utilities {
+  .bg-pelser-red {
+    background-color: #C8102E;
+  }
+  .text-pelser-red {
+    color: #C8102E;
+  }
+  .border-pelser-red {
+    border-color: #C8102E;
+  }
+  .hover\:bg-pelser-red-hover:hover {
+    background-color: #A60D26;
+  }
+  .bg-deep-slate {
+    background-color: #121820;
+  }
+  .border-deep-slate {
+    border-color: #1E2733;
+  }
+}

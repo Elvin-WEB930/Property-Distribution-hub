@@ -1,0 +1,6 @@
+{
+  "name": "ELVINCHI Property Distribution Hub",
+  "description": "Authorised Pelser Real Estate to ZAP Hub property cloning, distribution, and synchronisation engine.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
